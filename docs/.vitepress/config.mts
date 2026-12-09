@@ -129,6 +129,26 @@ export default defineConfig({
           ]
         }
       ],
+      '/ee/power-electronics/': [
+        eeParentGroup,
+        {
+          text: '电力电子技术',
+          items: [
+            { text: '课程概览', link: '/ee/power-electronics/' },
+            { text: '期末核心公式与波形速查表', link: '/ee/power-electronics/exam-cheatsheet' }
+          ]
+        },
+        {
+          text: '章节精要（第 0–4 章）',
+          items: [
+            { text: '第 0 章 绪论', link: '/ee/power-electronics/ch00-intro' },
+            { text: '第 1 章 电力电子器件', link: '/ee/power-electronics/ch01-devices' },
+            { text: '第 2 章 交流–直流（AC–DC）变换', link: '/ee/power-electronics/ch02-rectifiers' },
+            { text: '第 3 章 直流–交流（DC–AC）变换', link: '/ee/power-electronics/ch03-inverters' },
+            { text: '第 4 章 直流–直流（DC–DC）变换', link: '/ee/power-electronics/ch04-choppers' }
+          ]
+        }
+      ],
       '/ee/others/': [
         eeParentGroup,
         {

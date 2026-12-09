@@ -4,6 +4,18 @@
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-10
+
+### Added
+
+- 建立一级专业课板块《电力电子技术》（`/ee/power-electronics/`），以 13 份 2026 年授课课件为首要依据、王鲁杨《电力电子技术》（第 2 版）补充，完整编写第 0–4 章精要（绪论、电力电子器件、可控整流与有源逆变、逆变电路与 PWM 控制、直流斩波电路）、课程概览及期末核心公式与波形速查表。
+- 以 240 DPI 高清裁剪并逐张核验 46 张电路拓扑、静动态特性与整流/逆变/PWM/斩波波形原图，存至 `docs/public/images/power-electronics/ch00/` 至 `ch04/`，并在正文中规范运用 `v1.4.0` 多维度重点高亮体系与精准 Google Drive 受限预览链接。
+
+### Changed
+
+- 在全站导航数据源 `docs/.vitepress/siteNav.ts`、侧边栏 `docs/.vitepress/config.mts`（遵循「上级领域 → ← 电气工程 · 学科总览」置于最顶部）、`docs/ee/index.md`、`docs/ee/others/index.md` 与 `README.md` 中并列接入《电力电子技术》。
+- 同步更新 `sources/drive-catalog.md` 与本地 `sources/raw/drive-ids.json`，补全《电力电子技术》13 份课件与《新能源电力系统规划与运行》10 份最新课件清单。
+
 ## [1.4.0] - 2026-12-10
 
 ### Added

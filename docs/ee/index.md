@@ -7,4 +7,5 @@
 | [数字电子技术](/ee/digital-electronics/) | 数字逻辑、组合与时序电路、章节作业与样卷解析 |
 | [电机学](/ee/electric-machinery/) | 变压器、交流绕组、旋转电机与实验接线 |
 | [电力系统分析](/ee/power-system-analysis/) | 元件等值电路、标幺值、潮流计算与 ETAP 仿真 |
-| [其他专业课](/ee/others/) | 电力电子、电磁场等扩展课程的资料索引 |
+| [电力电子技术](/ee/power-electronics/) | 电力电子器件、可控整流与有源逆变、SPWM 逆变、直流斩波与期末速查 |
+| [其他专业课](/ee/others/) | 新能源规划、电磁场等扩展课程的资料索引 |

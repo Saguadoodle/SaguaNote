@@ -19,6 +19,7 @@ export const engineeringLinks: SiteNavLink[] = [
   { text: '数字电子技术', link: '/ee/digital-electronics/', hint: '第 1–9 章与速查' },
   { text: '电机学', link: '/ee/electric-machinery/', hint: '变压器与旋转电机' },
   { text: '电力系统分析', link: '/ee/power-system-analysis/', hint: '潮流、调频与调压' },
+  { text: '电力电子技术', link: '/ee/power-electronics/', hint: '整流、逆变与斩波' },
   { text: '其他专业课', link: '/ee/others/', hint: '扩展课程索引' }
 ]
 
@@ -99,6 +100,7 @@ export const breadcrumbDirectoryMap: Record<string, string> = {
   '/ee/digital-electronics/': '数字电子技术',
   '/ee/electric-machinery/': '电机学',
   '/ee/power-system-analysis/': '电力系统分析',
+  '/ee/power-electronics/': '电力电子技术',
   '/ee/others/': '其他专业课',
   '/english/': '英语学习',
   '/english/ielts/': '雅思 IELTS',
