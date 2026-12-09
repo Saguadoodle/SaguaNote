@@ -101,6 +101,17 @@ export default defineConfig({
             { text: '期末核心公式与潮流速查', link: '/ee/power-system-analysis/exam-cheatsheet' },
             { text: 'ETAP 仿真与潮流实验笔记', link: '/ee/power-system-analysis/etap-labs' }
           ]
+        },
+        {
+          text: '章节精要（第 1–6 章）',
+          items: [
+            { text: '第 1 章 电力系统基本概念', link: '/ee/power-system-analysis/ch01-basic-concepts' },
+            { text: '第 2 章 电力系统等值电路', link: '/ee/power-system-analysis/ch02-equivalent-circuits' },
+            { text: '第 3 章 简单电力系统潮流计算', link: '/ee/power-system-analysis/ch03-simple-power-flow' },
+            { text: '第 4 章 复杂电力系统潮流分布计算', link: '/ee/power-system-analysis/ch04-complex-power-flow' },
+            { text: '第 5 章 电力系统频率的特性与调整', link: '/ee/power-system-analysis/ch05-frequency-control' },
+            { text: '第 6 章 电力系统无功功率平衡与电压调整', link: '/ee/power-system-analysis/ch06-voltage-control' }
+          ]
         }
       ],
       '/ee/others/': [
