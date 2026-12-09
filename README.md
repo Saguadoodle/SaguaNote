@@ -1,6 +1,6 @@
 # SaguaNote
 
-SaguaNote 是面向课程学习与考试复习的个人知识库，涵盖上海电力大学电气工程及其自动化专业课程，以及雅思学术类和 GRE General Test 的备考资料。站点以 VitePress 发布，同一份 Markdown 与 LaTeX 源稿可用于网页查阅、编辑器预览和 PDF 打印。网页支持中文站内搜索。
+SaguaNote 是面向课程学习、考试复习与阅读沉淀的个人知识库，涵盖上海电力大学电气工程及其自动化专业课程、雅思学术类与 GRE General Test 备考资料，以及读书笔记三大一级板块。站点以 VitePress 发布，同一份 Markdown 与 LaTeX 源稿可用于网页查阅、编辑器预览和 PDF 打印。网页支持中文站内搜索、左上角徽标悬停全站导航浮层以及多维度学术重点高亮。
 
 ## 内容与建设进度
 
@@ -12,14 +12,15 @@ SaguaNote 是面向课程学习与考试复习的个人知识库，涵盖上海�
 | [其他电气工程专业课](docs/ee/others/index.md) | 提供课程与资料索引，作为后续扩展入口。 |
 | [雅思 IELTS](docs/english/ielts/index.md) | 听力、阅读、写作和口语四项均有题型或任务说明、评分与归档要点。 |
 | [GRE](docs/english/gre/index.md) | 语文推理、数量推理和分析性写作三项均有题型或任务说明、评分与归档要点。 |
+| [读书笔记](docs/reading/index.md) | 一级领域板块，用于归档专业课之外的书籍精读摘录、脉络梳理与延伸思考（待后续补充）。 |
 
 ## 仓库结构
 
 | 路径 | 用途 |
 | --- | --- |
-| `docs/ee/`、`docs/english/` | 电气工程课程笔记与英语备考笔记。 |
-| `docs/templates/` | 章节精要、期末速查表、错题与实验记录、英语专项学习笔记模板。 |
-| `docs/.vitepress/`、`docs/public/images/` | 站点导航、中文搜索、样式配置和页面配图。 |
+| `docs/ee/`、`docs/english/`、`docs/reading/` | 电气工程课程笔记、英语备考笔记与读书笔记。 |
+| `docs/templates/` | 章节精要（含多维度重点高亮用法示范）、期末速查表、错题与实验记录、英语专项学习笔记模板。 |
+| `docs/.vitepress/`、`docs/public/images/` | 站点导航数据源、徽标下拉菜单组件、中文搜索、Everforest 主题与多维度高亮样式及页面配图。 |
 | `sources/drive-catalog.md` | 资料目录与整理进度。 |
 | `scripts/` | PDF 按章切分、插图裁剪及站点页面导出。 |
 | `plans/`、`AGENTS.md`、`CHANGELOG.md` | 变更计划、协作规范和版本记录。 |

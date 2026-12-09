@@ -1,35 +1,47 @@
+import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
+import {
+  engineeringLinks,
+  englishLinks,
+  mobileNavItems,
+  readingLinks,
+  templateLinks
+} from './siteNav'
 
 const base = process.env.VITEPRESS_BASE || '/'
 
-const engineeringLinks = [
-  { text: '学科总览', link: '/ee/' },
-  { text: '数字电子技术', link: '/ee/digital-electronics/' },
-  { text: '电机学', link: '/ee/electric-machinery/' },
-  { text: '电力系统分析', link: '/ee/power-system-analysis/' },
-  { text: '其他专业课', link: '/ee/others/' }
-]
+const eeParentGroup = {
+  text: '上级领域',
+  items: [{ text: '← 电气工程 · 学科总览', link: '/ee/' }]
+}
 
-const englishLinks = [
-  { text: '板块总览', link: '/english/' },
-  { text: '雅思 IELTS', link: '/english/ielts/' },
-  { text: 'GRE', link: '/english/gre/' }
-]
-
-const templateLinks = [
-  { text: '章节精要模板', link: '/templates/chapter-note-template' },
-  { text: '期末速查表模板', link: '/templates/exam-cheatsheet-template' },
-  { text: '错题与实验记录模板', link: '/templates/problem-lab-template' },
-  { text: '英语专项学习笔记模板', link: '/templates/english-study-template' }
-]
+const englishParentGroup = {
+  text: '上级板块',
+  items: [{ text: '← 英语学习 · 板块总览', link: '/english/' }]
+}
 
 export default defineConfig({
   lang: 'zh-CN',
   title: 'SaguaNote',
-  description: '个人多领域学习知识库 · 电气工程与英语学习',
+  description: '个人多领域学习知识库 · 电气工程、英语学习与读书笔记',
   base,
   lastUpdated: true,
   cleanUrls: true,
+
+  vite: {
+    resolve: {
+      alias: [
+        {
+          find: /^.*\/VPNavBarTitle\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/BrandMenu.vue', import.meta.url))
+        },
+        {
+          find: /^.*\/VPNavBarMenu\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/EmptyNavBarMenu.vue', import.meta.url))
+        }
+      ]
+    }
+  },
 
   markdown: {
     math: true,
@@ -38,29 +50,20 @@ export default defineConfig({
 
   themeConfig: {
     siteTitle: 'SaguaNote',
-    nav: [
-      { text: '总览', link: '/' },
-      {
-        text: '电气工程',
-        items: engineeringLinks
-      },
-      {
-        text: '英语学习',
-        items: englishLinks
-      },
-      {
-        text: '编写模板',
-        items: templateLinks
-      }
-    ],
+    nav: mobileNavItems,
 
     sidebar: {
-      '/ee/': [{ text: '电气工程', items: engineeringLinks }],
+      '/ee/': [
+        {
+          text: '电气工程',
+          items: engineeringLinks.map(({ text, link }) => ({ text, link }))
+        }
+      ],
       '/ee/digital-electronics/': [
+        eeParentGroup,
         {
           text: '数字电子技术',
           items: [
-            engineeringLinks[0],
             { text: '课程概览', link: '/ee/digital-electronics/' },
             { text: '期末公式速查表', link: '/ee/digital-electronics/exam-cheatsheet' },
             { text: '样卷解析与实验接线', link: '/ee/digital-electronics/exercises-and-exams' }
@@ -82,10 +85,10 @@ export default defineConfig({
         }
       ],
       '/ee/electric-machinery/': [
+        eeParentGroup,
         {
           text: '电机学',
           items: [
-            engineeringLinks[0],
             { text: '课程概览', link: '/ee/electric-machinery/' },
             { text: '期末核心公式与对比总表', link: '/ee/electric-machinery/exam-cheatsheet' },
             { text: '模拟试题解析', link: '/ee/electric-machinery/exercises-and-exams' },
@@ -105,10 +108,10 @@ export default defineConfig({
         }
       ],
       '/ee/power-system-analysis/': [
+        eeParentGroup,
         {
           text: '电力系统分析',
           items: [
-            engineeringLinks[0],
             { text: '课程概览', link: '/ee/power-system-analysis/' },
             { text: '期末核心公式与潮流速查', link: '/ee/power-system-analysis/exam-cheatsheet' },
             { text: 'ETAP 仿真与潮流实验笔记', link: '/ee/power-system-analysis/etap-labs' }
@@ -127,21 +130,24 @@ export default defineConfig({
         }
       ],
       '/ee/others/': [
+        eeParentGroup,
         {
           text: '扩展专业课（预留）',
-          items: [
-            engineeringLinks[0],
-            { text: '学科列表与教材索引', link: '/ee/others/' }
-          ]
+          items: [{ text: '学科列表与教材索引', link: '/ee/others/' }]
         }
       ],
-      '/english/': [{ text: '英语学习', items: englishLinks }],
+      '/english/': [
+        {
+          text: '英语学习',
+          items: englishLinks.map(({ text, link }) => ({ text, link }))
+        }
+      ],
       '/english/ielts/': [
+        englishParentGroup,
         {
           text: '雅思 IELTS',
           items: [
-            englishLinks[0],
-            englishLinks[1],
+            { text: '科目概览', link: '/english/ielts/' },
             { text: '听力', link: '/english/ielts/listening' },
             { text: '阅读', link: '/english/ielts/reading' },
             { text: '写作', link: '/english/ielts/writing' },
@@ -150,18 +156,29 @@ export default defineConfig({
         }
       ],
       '/english/gre/': [
+        englishParentGroup,
         {
           text: 'GRE',
           items: [
-            englishLinks[0],
-            englishLinks[2],
+            { text: '科目概览', link: '/english/gre/' },
             { text: '语文推理', link: '/english/gre/verbal' },
             { text: '数量推理', link: '/english/gre/quantitative' },
             { text: '分析性写作', link: '/english/gre/analytical-writing' }
           ]
         }
       ],
-      '/templates/': [{ text: '编写模板', items: templateLinks }]
+      '/reading/': [
+        {
+          text: '读书笔记',
+          items: readingLinks.map(({ text, link }) => ({ text, link }))
+        }
+      ],
+      '/templates/': [
+        {
+          text: '编写模板',
+          items: templateLinks.map(({ text, link }) => ({ text, link }))
+        }
+      ]
     },
 
     outline: {

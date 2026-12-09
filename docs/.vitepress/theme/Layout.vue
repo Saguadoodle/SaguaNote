@@ -2,20 +2,18 @@
 import { computed, nextTick, provide, watch } from 'vue'
 import { useData, withBase, type DefaultTheme as Theme } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
+import { breadcrumbDirectoryMap } from '../siteNav'
 
-const { frontmatter, isDark, page, theme } = useData<Theme.Config>()
+const { frontmatter, isDark, page } = useData<Theme.Config>()
 const { Layout } = DefaultTheme
 
 const breadcrumbs = computed(() => {
   const parts = page.value.relativePath.split('/')
-  const links = (theme.value.nav ?? []).flatMap((item) =>
-    'items' in item && item.items ? item.items : [item]
-  )
   const depth = parts.at(-1) === 'index.md' ? -2 : -1
   return parts.slice(0, depth).flatMap((_, index) => {
     const path = `/${parts.slice(0, index + 1).join('/')}/`
-    const link = links.find((item) => 'link' in item && item.link === path)
-    return link && 'link' in link ? [{ text: link.text, link: link.link }] : []
+    const label = breadcrumbDirectoryMap[path]
+    return label ? [{ text: label, link: path }] : []
   })
 })
 

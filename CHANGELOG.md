@@ -4,6 +4,19 @@
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-10
+
+### Added
+
+- 新增一级领域板块「读书笔记」（`/reading/`），与「电气工程」「英语学习」在首页、Logo 导航浮层及侧边栏中均等呈现。
+- 建立全站统一导航数据源 `docs/.vitepress/siteNav.ts`，并上线定制 SVG 学院纹章与衬线艺术字标组件 `BrandMenu.vue`，支持单击 Logo 返回首页、鼠标悬停（140 ms 防抖关闭）或点击小箭头展开结构化全站导航浮层。
+- 上线适配 Everforest 浅色、深色及 PDF 打印的多字体、多色彩重点高亮体系，覆盖 `strong`、`<mark>`/`.hl-key`、`.hl-term`、`.hl-warn`、`blockquote`/`.hl-note`（楷体注疏）与升级版提示卡片，并在 `AGENTS.md` 与 `docs/templates/chapter-note-template.md` 补充规范与完整示例。
+
+### Changed
+
+- 精简桌面端顶栏右侧重复文字标签导航，仅保留站内搜索与主题切换，同时完整保留 390 px 移动端导航抽屉与 `forest-breadcrumb` 页面路径面包屑。
+- 全面修正电气工程与英语学习下全部课程/科目侧边栏的父子逻辑顺序，将「← 电气工程 · 学科总览」与「← 英语学习 · 板块总览」独立置于具体课程/科目分组之上。
+
 ## [1.3.0] - 2026-12-10
 
 ### Added
