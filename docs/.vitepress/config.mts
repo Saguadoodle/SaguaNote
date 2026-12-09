@@ -88,7 +88,19 @@ export default defineConfig({
             engineeringLinks[0],
             { text: '课程概览', link: '/ee/electric-machinery/' },
             { text: '期末核心公式与对比总表', link: '/ee/electric-machinery/exam-cheatsheet' },
-            { text: '实验接线与要点（两瓦特表/同步机并联）', link: '/ee/electric-machinery/labs' }
+            { text: '模拟试题解析', link: '/ee/electric-machinery/exercises-and-exams' },
+            { text: '实验接线与要点', link: '/ee/electric-machinery/labs' }
+          ]
+        },
+        {
+          text: '章节精要（第 1–6 章）',
+          items: [
+            { text: '第 1 章 绪论与磁路基础', link: '/ee/electric-machinery/ch01-intro' },
+            { text: '第 2 章 变压器', link: '/ee/electric-machinery/ch02-transformer' },
+            { text: '第 3 章 交流绕组的电动势与磁动势', link: '/ee/electric-machinery/ch03-ac-windings' },
+            { text: '第 4 章 同步电机', link: '/ee/electric-machinery/ch04-synchronous-machines' },
+            { text: '第 5 章 异步电机', link: '/ee/electric-machinery/ch05-asynchronous-machines' },
+            { text: '第 6 章 直流电机', link: '/ee/electric-machinery/ch06-dc-machines' }
           ]
         }
       ],
