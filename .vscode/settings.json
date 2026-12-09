@@ -1,0 +1,8 @@
+{
+  "markdown.preview.breaks": false,
+  "markdown.extension.math.enabled": true,
+  "files.exclude": {
+    "docs/.vitepress/cache": true,
+    "docs/.vitepress/dist": true
+  }
+}

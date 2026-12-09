@@ -1,0 +1,24 @@
+# Dependencies & Build Artifacts
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# Copyrighted / Private Courseware & Textbooks (Keep local + Google Drive only)
+sources/raw/
+sources/chapters/
+*.pptx
+*.ppt
+*.docx
+*.doc
+
+# Exported PDFs (regenerate locally anytime)
+exports/
+
+# OS & Editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.log
+__pycache__/
+*.pyc

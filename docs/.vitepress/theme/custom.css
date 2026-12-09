@@ -1,0 +1,165 @@
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #3b82f6;
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+/* 增强表格在知识点对比时的可读性 */
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+.vp-doc th {
+  background-color: var(--vp-c-bg-soft);
+  font-weight: 600;
+}
+
+/* MathJax 块级公式支持横向滚动，防止手机端溢出 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+}
+
+/* 专门优化浏览器 Cmd+P / 无头浏览器导出 PDF（适合 iPad 标注与打印） */
+@media print {
+  .VPNav,
+  .VPSidebar,
+  .VPLocalNav,
+  .VPDocAside,
+  .VPDocFooter,
+  .VPBackToTop {
+    display: none !important;
+  }
+
+  .VPContent,
+  .VPDoc,
+  .VPDoc .container,
+  .VPDoc .content,
+  .VPDoc .content-container {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  body {
+    font-size: 11pt !important;
+    line-height: 1.55 !important;
+    color: #000 !important;
+    background: #fff !important;
+  }
+
+  h1, h2, h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  table, pre, blockquote, .custom-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}
+
+.vp-doc figure {
+  margin: 1.25rem auto;
+  text-align: center;
+}
+
+.vp-doc figure p {
+  margin: 0 0 0.55rem;
+}
+
+.vp-doc figure img {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.vp-doc figcaption {
+  color: var(--vp-c-text-2);
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+
+@media screen and (max-width: 767px) {
+  .vp-doc table {
+    display: block;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 15mm 16mm;
+}
+
+@media print {
+  .vp-doc {
+    --vp-c-text-1: #171717;
+    --vp-c-text-2: #444;
+    --vp-c-divider: #bfc3c7;
+    --vp-c-bg: #fff;
+    --vp-c-bg-soft: #f5f6f7;
+  }
+
+  .vp-doc a[href^="https://drive.google.com/file/d/"] {
+    text-decoration: underline !important;
+    text-underline-offset: 2px;
+  }
+
+  .vp-doc .header-anchor {
+    display: none;
+  }
+
+  .vp-doc h2 {
+    margin: 1.15em 0 0.55em;
+    padding-top: 0.45em;
+  }
+
+  .vp-doc p,
+  .vp-doc li {
+    orphans: 2;
+    widows: 2;
+  }
+
+  .vp-doc table {
+    font-size: 9.5pt;
+    break-inside: auto;
+  }
+
+  .vp-doc tr,
+  .vp-doc figure,
+  .vp-doc mjx-container[display="true"] {
+    break-inside: avoid;
+  }
+
+  .vp-doc th,
+  .vp-doc td {
+    padding: 4px 7px;
+  }
+
+  .vp-doc th:first-child,
+  .vp-doc td:first-child {
+    min-width: 4.5em;
+  }
+
+  .vp-doc figure img {
+    max-height: 78mm;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .vp-doc figure:has(p + p) img {
+    max-height: 65mm;
+  }
+}
