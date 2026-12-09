@@ -149,6 +149,29 @@ export default defineConfig({
           ]
         }
       ],
+      '/ee/renewable-planning/': [
+        eeParentGroup,
+        {
+          text: '新能源电力系统规划与运行',
+          items: [
+            { text: '课程概览', link: '/ee/renewable-planning/' },
+            { text: '期末核心公式与模型速查表', link: '/ee/renewable-planning/exam-cheatsheet' }
+          ]
+        },
+        {
+          text: '章节精要（第 1–8 章）',
+          items: [
+            { text: '第 1 章 课程导引与新能源电力系统基本概念', link: '/ee/renewable-planning/ch01-foundations' },
+            { text: '第 2 章 工程数据、净负荷与功率预测', link: '/ee/renewable-planning/ch02-net-load-and-forecasting' },
+            { text: '第 3 章 电力系统经济学基本原理', link: '/ee/renewable-planning/ch03-economics' },
+            { text: '第 4 章 电力电量平衡与新能源消纳', link: '/ee/renewable-planning/ch04-power-energy-balance' },
+            { text: '第 5 章 单母线电源扩建规划', link: '/ee/renewable-planning/ch05-single-bus-gep' },
+            { text: '第 6 章 多母线发电扩展规划', link: '/ee/renewable-planning/ch06-multi-bus-gep' },
+            { text: '第 7 章 经济调度与最优潮流', link: '/ee/renewable-planning/ch07-ed-and-opf' },
+            { text: '第 8 章 新能源并网与不确定性运行', link: '/ee/renewable-planning/ch08-uncertainty-operation' }
+          ]
+        }
+      ],
       '/ee/others/': [
         eeParentGroup,
         {
