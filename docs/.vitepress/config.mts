@@ -344,8 +344,8 @@ export default defineConfig({
     },
 
     docFooter: {
-      prev: '上一节',
-      next: '下一节'
+      prev: false,
+      next: false
     },
 
     lastUpdated: {

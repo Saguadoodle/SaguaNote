@@ -824,8 +824,7 @@ body {
   }
 }
 
-.VPFeatures .VPFeature,
-.VPDocFooter .pager-link {
+.VPFeatures .VPFeature {
   position: relative;
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
@@ -863,77 +862,36 @@ body {
   background: var(--brand-gold-1);
 }
 
-.VPDocFooter .pager-link {
-  display: block;
-  min-height: 100%;
-  border-color: var(--vp-c-border);
-  box-shadow: var(--forest-card-shadow), inset 0 0 0 1px var(--forest-highlight);
-}
-
-.VPDocFooter .pager-link .desc {
-  color: var(--vp-c-text-2);
-  font-size: 0.82rem;
-  letter-spacing: 0.02em;
-}
-
-.VPDocFooter .pager-link .title {
-  color: var(--forest-ink);
-  font-weight: 700;
-}
-
-.VPDocFooter .pager-link .desc::before,
-.VPDocFooter .pager-link .desc::after {
-  display: inline-block;
-  color: var(--vp-c-brand-1);
-}
-
-.VPDocFooter .pager-link.prev .desc::before {
-  margin-inline-end: 0.45em;
-  content: "←" / "";
-}
-
-.VPDocFooter .pager-link.next .desc::after {
-  margin-inline-start: 0.45em;
-  content: "→" / "";
-}
-
-:is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link) {
+:is(.VPButton, .VPFeatures .VPFeature) {
   box-shadow: var(--forest-card-shadow);
 }
 
-:is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link) {
+:is(.VPButton, .VPFeatures .VPFeature) {
   transition: transform 220ms var(--forest-ease), box-shadow 220ms var(--forest-ease),
     border-color 180ms ease, background-color 180ms ease, color 180ms ease;
 }
 
 @media (hover: hover) {
-  :is(.VPButton, .VPFeatures a.VPFeature, .VPDocFooter .pager-link):hover {
+  :is(.VPButton, .VPFeatures a.VPFeature):hover {
     transform: translateY(-2px);
     box-shadow: var(--vp-shadow-2);
   }
 
-  :is(.VPFeatures a.VPFeature, .VPDocFooter .pager-link):hover {
+  .VPFeatures a.VPFeature:hover {
     border-color: var(--forest-accent);
   }
 
-  .VPFeatures .VPFeature:hover .link-text-icon,
-  .VPDocFooter .pager-link.next:hover .desc::after {
+  .VPFeatures .VPFeature:hover .link-text-icon {
     transform: translateX(3px);
-  }
-
-  .VPDocFooter .pager-link.prev:hover .desc::before {
-    transform: translateX(-3px);
   }
 }
 
-:is(.VPButton, .VPFeatures a.VPFeature, .VPDocFooter .pager-link):active {
+:is(.VPButton, .VPFeatures a.VPFeature):active {
   transform: translateY(1px);
   box-shadow: var(--forest-card-shadow);
 }
 
-.VPFeatures .VPFeature .link-text-icon,
-.VPDocFooter .pager-link .desc::before,
-.VPDocFooter .pager-link .desc::after {
+.VPFeatures .VPFeature .link-text-icon {
   transition: transform 220ms var(--forest-ease);
 }
 
@@ -1839,8 +1797,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link,
-    .VPFeatures .link-text-icon, .VPDocFooter .pager-link .desc,
+  :is(.VPButton, .VPFeatures .VPFeature, .VPFeatures .link-text-icon,
     .VPSidebar .VPSidebarItem > .item, .forest-breadcrumb a,
     .VPNavBarSearch .DocSearch-Button, .VPNavBarSearchButton, .VPSwitch.VPSwitchAppearance,
     .vp-doc a, .vp-doc a::after, .vp-doc details, .vp-doc details > summary,
@@ -1850,22 +1807,15 @@ body {
     transition: none;
   }
 
-  :is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link,
+  :is(.VPButton, .VPFeatures .VPFeature,
     .forest-breadcrumb a, .vp-doc a):is(:hover, :active),
   .vp-doc a:hover::after,
   .VPSidebar .group:first-of-type .VPSidebarItem.level-0 > .items > .VPSidebarItem.is-link > .item:hover,
   .VPFeatures .VPFeature:hover .link-text-icon,
-  .VPDocFooter .pager-link:hover .desc::before,
-  .VPDocFooter .pager-link:hover .desc::after,
   .brand-home-link:hover .brand-crest,
   .brand-menu.is-open .brand-crest,
   .brand-overview-link:hover .brand-overview-arrow {
     transform: none;
-  }
-
-  .VPDocFooter .pager-link .desc::before,
-  .VPDocFooter .pager-link .desc::after {
-    transition: none;
   }
 }
 
