@@ -196,11 +196,25 @@ export default defineConfig({
           ]
         }
       ],
-      '/ee/others/': [
+      '/ee/electromagnetics/': [
         eeParentGroup,
         {
-          text: '扩展专业课（预留）',
-          items: [{ text: '学科列表与教材索引', link: '/ee/others/' }]
+          text: '工程电磁场',
+          items: [
+            { text: '课程概览', link: '/ee/electromagnetics/' },
+            { text: '期末核心公式与定理速查表', link: '/ee/electromagnetics/exam-cheatsheet' },
+            { text: '期末总复习与典型习题精解', link: '/ee/electromagnetics/exercises-and-review' }
+          ]
+        },
+        {
+          text: '章节精要（第 0–4 章）',
+          items: [
+            { text: '第 0 章 绪论与矢量分析', link: '/ee/electromagnetics/ch00-vector-analysis' },
+            { text: '第 1 章 静电场', link: '/ee/electromagnetics/ch01-electrostatics' },
+            { text: '第 2 章 恒定电场', link: '/ee/electromagnetics/ch02-steady-electric-field' },
+            { text: '第 3 章 恒定磁场', link: '/ee/electromagnetics/ch03-magnetostatics' },
+            { text: '第 4 章 时变电磁场', link: '/ee/electromagnetics/ch04-time-varying-fields' }
+          ]
         }
       ],
       '/english/': [
