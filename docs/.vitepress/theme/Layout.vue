@@ -4,7 +4,7 @@ import { useData, withBase, type DefaultTheme as Theme } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import { breadcrumbDirectoryMap } from '../siteNav'
 
-const { frontmatter, isDark, page } = useData<Theme.Config>()
+const { isDark, page } = useData<Theme.Config>()
 const { Layout } = DefaultTheme
 
 const breadcrumbs = computed(() => {
@@ -53,17 +53,6 @@ watch(() => page.value.relativePath, () => {
 
 <template>
   <Layout>
-    <template #home-hero-actions-after>
-      <div v-if="page.relativePath === 'index.md' && frontmatter.features?.length" class="forest-hero-actions">
-        <a
-          v-for="(feature, index) in frontmatter.features"
-          :key="feature.link"
-          :href="withBase(feature.link)"
-          :class="['forest-button', index === 0 ? 'brand' : 'alt']"
-        >{{ feature.title }}</a>
-      </div>
-    </template>
-
     <template #doc-before>
       <nav v-if="breadcrumbs.length" aria-label="页面路径" class="forest-breadcrumb">
         <ol>

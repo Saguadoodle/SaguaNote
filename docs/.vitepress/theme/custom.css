@@ -139,15 +139,6 @@
   --btn-details-badge-open-border: #7ab89b;
   --btn-details-badge-open-text: #1c5b47;
 
-  --btn-hero-brand-bg: linear-gradient(135deg, #2f694e 0%, #4d6a14 100%);
-  --btn-hero-brand-hover: linear-gradient(135deg, #275b42 0%, #425c10 100%);
-  --btn-hero-brand-border: rgba(34, 78, 55, 0.55);
-  --btn-hero-brand-text: #fdf8e8;
-  --btn-hero-alt-bg: linear-gradient(180deg, #fffdf4 0%, #f3edd6 100%);
-  --btn-hero-alt-hover: linear-gradient(180deg, #f8f6e5 0%, #eaefd3 100%);
-  --btn-hero-alt-border: #cbc5a9;
-  --btn-hero-alt-hover-border: #8da101;
-
   --btn-back-bg: linear-gradient(180deg, #faf5e2 0%, #efe9d0 100%);
   --btn-back-hover: linear-gradient(180deg, #eef3db 0%, #e4eccb 100%);
   --btn-back-border: #cfc8ac;
@@ -289,15 +280,6 @@
   --btn-details-badge-open-bg: rgba(131, 192, 146, 0.18);
   --btn-details-badge-open-border: rgba(131, 192, 146, 0.52);
   --btn-details-badge-open-text: #a5dfba;
-
-  --btn-hero-brand-bg: linear-gradient(135deg, #83c092 0%, #a7c080 100%);
-  --btn-hero-brand-hover: linear-gradient(135deg, #95cfa3 0%, #b8cf93 100%);
-  --btn-hero-brand-border: rgba(191, 213, 154, 0.5);
-  --btn-hero-brand-text: #1e272b;
-  --btn-hero-alt-bg: linear-gradient(180deg, #3a464c 0%, #313c41 100%);
-  --btn-hero-alt-hover: linear-gradient(180deg, #435156 0%, #384549 100%);
-  --btn-hero-alt-border: #556568;
-  --btn-hero-alt-hover-border: #a7c080;
 
   --btn-back-bg: linear-gradient(180deg, #374348 0%, #303b40 100%);
   --btn-back-hover: linear-gradient(180deg, rgba(167, 192, 128, 0.22) 0%, rgba(131, 192, 146, 0.14) 100%);
@@ -810,7 +792,8 @@ body {
    Home Hero & Equal Three-Domain Feature Cards
    ========================================================================== */
 
-.VPHomeHero {
+.VPHome .VPHomeHero {
+  padding-bottom: clamp(28px, 4vw, 48px);
   background: radial-gradient(ellipse at 21% 25%, var(--vp-c-brand-soft), transparent 66%);
 }
 
@@ -829,74 +812,16 @@ body {
   letter-spacing: 0.02em;
 }
 
-.forest-hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 26px;
-}
+@media (max-width: 767px) {
+  .VPHomeFeatures .items {
+    display: grid;
+    grid-auto-rows: 1fr;
+    margin-block: -6px;
+  }
 
-.forest-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.45em;
-  min-height: 44px;
-  padding: 8px 22px;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  font-weight: 700;
-  letter-spacing: 0.015em;
-  text-decoration: none;
-}
-
-.forest-button::after {
-  display: inline-block;
-  font-size: 0.92em;
-  line-height: 1;
-  opacity: 0.84;
-  transition: transform 200ms var(--forest-ease), opacity 180ms ease;
-  content: "→" / "";
-}
-
-.forest-button:hover::after {
-  transform: translateX(3px);
-  opacity: 1;
-}
-
-.forest-button.brand {
-  border-color: var(--btn-hero-brand-border);
-  color: var(--btn-hero-brand-text);
-  background: var(--btn-hero-brand-bg);
-  box-shadow: 0 2px 6px var(--forest-shadow), inset 0 1px rgba(255, 255, 255, 0.28);
-}
-
-.forest-button.brand:hover {
-  color: var(--btn-hero-brand-text);
-  background: var(--btn-hero-brand-hover);
-}
-
-.forest-button.brand:active {
-  background: var(--btn-hero-brand-bg);
-}
-
-.forest-button.alt {
-  border-color: var(--btn-hero-alt-border);
-  color: var(--forest-ink);
-  background: var(--btn-hero-alt-bg);
-  box-shadow: var(--forest-card-shadow), inset 0 0 0 1px var(--forest-highlight);
-}
-
-.forest-button.alt:hover {
-  border-color: var(--btn-hero-alt-hover-border);
-  color: var(--vp-c-brand-1);
-  background: var(--btn-hero-alt-hover);
-}
-
-.forest-button.alt:active {
-  border-color: var(--vp-c-brand-1);
-  background: var(--btn-hero-alt-bg);
+  .VPHomeFeatures .item {
+    padding-block: 6px;
+  }
 }
 
 .VPFeatures .VPFeature,
@@ -972,17 +897,17 @@ body {
   content: "→" / "";
 }
 
-:is(.VPButton, .forest-button:not(.brand), .VPFeatures .VPFeature, .VPDocFooter .pager-link) {
+:is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link) {
   box-shadow: var(--forest-card-shadow);
 }
 
-:is(.VPButton, .forest-button, .VPFeatures .VPFeature, .VPDocFooter .pager-link) {
+:is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link) {
   transition: transform 220ms var(--forest-ease), box-shadow 220ms var(--forest-ease),
     border-color 180ms ease, background-color 180ms ease, color 180ms ease;
 }
 
 @media (hover: hover) {
-  :is(.VPButton, .forest-button, .VPFeatures a.VPFeature, .VPDocFooter .pager-link):hover {
+  :is(.VPButton, .VPFeatures a.VPFeature, .VPDocFooter .pager-link):hover {
     transform: translateY(-2px);
     box-shadow: var(--vp-shadow-2);
   }
@@ -1001,7 +926,7 @@ body {
   }
 }
 
-:is(.VPButton, .forest-button, .VPFeatures a.VPFeature, .VPDocFooter .pager-link):active {
+:is(.VPButton, .VPFeatures a.VPFeature, .VPDocFooter .pager-link):active {
   transform: translateY(1px);
   box-shadow: var(--forest-card-shadow);
 }
@@ -1901,12 +1826,6 @@ body {
   }
 }
 
-@media (min-width: 960px) {
-  .forest-hero-actions {
-    justify-content: flex-start;
-  }
-}
-
 @media screen and (prefers-reduced-motion: no-preference) {
   ::view-transition-old(root),
   ::view-transition-new(root) {
@@ -1916,7 +1835,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :is(.VPButton, .forest-button, .forest-button::after, .VPFeatures .VPFeature, .VPDocFooter .pager-link,
+  :is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link,
     .VPFeatures .link-text-icon, .VPDocFooter .pager-link .desc,
     .VPSidebar .VPSidebarItem > .item, .forest-breadcrumb a,
     .VPNavBarSearch .DocSearch-Button, .VPNavBarSearchButton, .VPSwitch.VPSwitchAppearance,
@@ -1927,9 +1846,8 @@ body {
     transition: none;
   }
 
-  :is(.VPButton, .forest-button, .VPFeatures .VPFeature, .VPDocFooter .pager-link,
+  :is(.VPButton, .VPFeatures .VPFeature, .VPDocFooter .pager-link,
     .forest-breadcrumb a, .vp-doc a):is(:hover, :active),
-  .forest-button:hover::after,
   .vp-doc a:hover::after,
   .VPSidebar .group:first-of-type .VPSidebarItem.level-0 > .items > .VPSidebarItem.is-link > .item:hover,
   .VPFeatures .VPFeature:hover .link-text-icon,

@@ -18,7 +18,3 @@ features:
     link: /reading/
     linkText: 领域总览
 ---
-
-## 编写模板
-
-[章节精要](/templates/chapter-note-template) · [期末速查表](/templates/exam-cheatsheet-template) · [错题与实验记录](/templates/problem-lab-template) · [英语专项学习](/templates/english-study-template)
