@@ -16,7 +16,7 @@ const eeParentGroup = {
 }
 
 const englishParentGroup = {
-  text: '上级板块',
+  text: '上级领域',
   items: [{ text: '← 英语学习 · 板块总览', link: '/english/' }]
 }
 
@@ -212,16 +212,33 @@ export default defineConfig({
         {
           text: '雅思 IELTS',
           items: [
-            { text: '科目概览', link: '/english/ielts/' },
+            { text: '备考总览', link: '/english/ielts/' },
+            { text: '剑桥真题 C01–C21 索引', link: '/english/ielts/cambridge-index' }
+          ]
+        },
+        {
+          text: '四科精研与笔记',
+          items: [
             { text: '听力', link: '/english/ielts/listening' },
             { text: '阅读', link: '/english/ielts/reading' },
             { text: '写作', link: '/english/ielts/writing' },
-            { text: '口语', link: '/english/ielts/speaking' }
+            { text: '口语', link: '/english/ielts/speaking' },
+            { text: '个人口语 Part 2 事件类笔记', link: '/english/ielts/speaking-part2-notes' }
+          ]
+        },
+        {
+          text: '专项词库与自测',
+          items: [
+            { text: '听力词库', link: '/english/ielts/vocab-listening' },
+            { text: '阅读冲刺词库', link: '/english/ielts/vocab-reading-sprint' },
+            { text: '阅读 C13–16 词库', link: '/english/ielts/vocab-reading-c13-16' },
+            { text: '阅读 C17–20 词库', link: '/english/ielts/vocab-reading-c17-20' },
+            { text: '写作冲刺词库', link: '/english/ielts/vocab-writing' }
           ]
         }
       ],
       '/english/gre/': [
-        englishParentGroup,
+        { ...englishParentGroup, text: '上级板块' },
         {
           text: 'GRE',
           items: [

@@ -4,7 +4,7 @@
 
 | 考试 | 专项 |
 | --- | --- |
-| [雅思 IELTS](/english/ielts/) | 听力、阅读、写作、口语 |
+| [雅思 IELTS](/english/ielts/) | 四科精研、[剑桥真题索引](/english/ielts/cambridge-index)、[专项词库](/english/ielts/vocab-listening)及[个人口语笔记](/english/ielts/speaking-part2-notes) |
 | [GRE General Test](/english/gre/) | 语文推理、数量推理、分析性写作 |
 
 词汇、长难句、写作论证和错题复盘可使用[英语专项学习笔记模板](/templates/english-study-template)。
