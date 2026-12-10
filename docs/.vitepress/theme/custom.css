@@ -1776,6 +1776,10 @@ body {
   padding-inline: 12px;
 }
 
+.gre-vocabulary .vp-doc tr:has(> :nth-child(5)) > :last-child {
+  white-space: nowrap;
+}
+
 .vp-doc :is(th, td):first-child {
   min-width: 5.5em;
 }
@@ -2104,6 +2108,31 @@ mjx-container[display="true"] {
 @media screen and (max-width: 767px) {
   .vp-doc table {
     display: block;
+  }
+
+  .gre-vocabulary .vp-doc table:has(th:nth-child(5)) {
+    display: table;
+    table-layout: fixed;
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
+
+  .gre-vocabulary .vp-doc tr:has(> :nth-child(5)) > :is(th, td) {
+    min-width: 0;
+    padding-inline: 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .gre-vocabulary .vp-doc tr:has(> th:nth-child(5)) > th:first-child {
+    width: 22%;
+  }
+
+  .gre-vocabulary .vp-doc tr:has(> th:nth-child(5)) > th:nth-child(2) {
+    width: 21%;
+  }
+
+  .gre-vocabulary .vp-doc th:nth-child(5) {
+    width: 2.75rem;
   }
 
   .VPNavBarSearch .DocSearch-Button,
