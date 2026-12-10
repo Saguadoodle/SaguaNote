@@ -21,6 +21,7 @@ export const engineeringLinks: SiteNavLink[] = [
   { text: '电力系统分析', link: '/ee/power-system-analysis/', hint: '潮流、调频与调压' },
   { text: '电力电子技术', link: '/ee/power-electronics/', hint: '整流、逆变与斩波' },
   { text: '新能源电力系统规划与运行', link: '/ee/renewable-planning/', hint: '净负荷、规划与运行' },
+  { text: '电力系统分析的计算机基础', link: '/ee/power-system-computing/', hint: '网络建模、故障与稳定计算' },
   { text: '其他专业课', link: '/ee/others/', hint: '扩展课程索引' }
 ]
 
@@ -103,6 +104,7 @@ export const breadcrumbDirectoryMap: Record<string, string> = {
   '/ee/power-system-analysis/': '电力系统分析',
   '/ee/power-electronics/': '电力电子技术',
   '/ee/renewable-planning/': '新能源电力系统规划与运行',
+  '/ee/power-system-computing/': '电力系统分析的计算机基础',
   '/ee/others/': '其他专业课',
   '/english/': '英语学习',
   '/english/ielts/': '雅思 IELTS',

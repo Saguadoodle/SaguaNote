@@ -172,6 +172,28 @@ export default defineConfig({
           ]
         }
       ],
+      '/ee/power-system-computing/': [
+        eeParentGroup,
+        {
+          text: '电力系统分析的计算机基础',
+          items: [
+            { text: '课程概览', link: '/ee/power-system-computing/' },
+            { text: '期末复习课脉络与综合自测', link: '/ee/power-system-computing/review-lecture-notes' },
+            { text: '期末核心公式与算法速查表', link: '/ee/power-system-computing/exam-cheatsheet' }
+          ]
+        },
+        {
+          text: '章节精要（第 1–6 章）',
+          items: [
+            { text: '第 1 章 电力网络的数学模型及求解方法', link: '/ee/power-system-computing/ch01-network-models' },
+            { text: '第 2 章 电力系统潮流计算', link: '/ee/power-system-computing/ch02-power-flow' },
+            { text: '第 3 章 电力系统故障分析的计算机算法', link: '/ee/power-system-computing/ch03-fault-analysis' },
+            { text: '第 4 章 发电机组和负荷的数学模型', link: '/ee/power-system-computing/ch04-generator-load-models' },
+            { text: '第 5 章 电力系统暂态稳定计算', link: '/ee/power-system-computing/ch05-transient-stability' },
+            { text: '第 6 章 电力系统小干扰稳定分析', link: '/ee/power-system-computing/ch06-small-signal-stability' }
+          ]
+        }
+      ],
       '/ee/others/': [
         eeParentGroup,
         {
