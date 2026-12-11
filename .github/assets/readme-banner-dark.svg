@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
+  <title id="title">SaguaNote</title>
+  <desc id="description">个人学习知识库 · 电气工程、英语学习与读书笔记。95 篇文档，270 张原图，16,280 条词汇。</desc>
+  <defs>
+    <linearGradient id="paper" x2="100%" y2="100%">
+      <stop stop-color="#2d353b" />
+      <stop offset="1" stop-color="#232a2e" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#paper)" stroke="#a7c080" stroke-opacity=".65" stroke-width="2" />
+  <rect x="14" y="14" width="1172" height="232" rx="10" fill="none" stroke="#a7c080" stroke-opacity=".30" />
+  <path d="M42 68V42h26m1064 0h26v26M42 192v26h26m1064 0h26v-26" fill="none" stroke="#b69d63" stroke-width="1.5" />
+  <g transform="translate(135 43) scale(4.35)" fill="none">
+    <defs>
+      <linearGradient id="sg-crest-gold" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#e8d6a2" />
+        <stop offset="55%" stop-color="#d1b274" />
+        <stop offset="100%" stop-color="#ae8747" />
+      </linearGradient>
+      <linearGradient id="sg-crest-forest" x1="8" y1="32" x2="32" y2="8" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#c1d59b" />
+        <stop offset="100%" stop-color="#8ba674" />
+      </linearGradient>
+      <radialGradient id="sg-crest-surface" cx="38%" cy="30%" r="72%">
+        <stop offset="0%" stop-color="#394541" />
+        <stop offset="100%" stop-color="#283431" />
+      </radialGradient>
+    </defs>
+
+    <!-- 学院八角纹章外盾 -->
+    <path
+      d="M14.2 3.2H25.8L36.8 14.2V25.8L25.8 36.8H14.2L3.2 25.8V14.2L14.2 3.2Z"
+      fill="url(#sg-crest-surface)"
+      stroke="url(#sg-crest-gold)"
+      stroke-width="1.35"
+      stroke-linejoin="round"
+    />
+    <!-- 内层细线环 -->
+    <path
+      d="M15.4 6.2H24.6L33.8 15.4V24.6L24.6 33.8H15.4L6.2 24.6V15.4L15.4 6.2Z"
+      stroke="url(#sg-crest-forest)"
+      stroke-opacity="0.42"
+      stroke-width="0.8"
+      stroke-linejoin="round"
+    />
+
+    <!-- 四向星点饰钉 -->
+    <circle cx="20" cy="4.7" r="1.05" fill="url(#sg-crest-gold)" />
+    <circle cx="20" cy="35.3" r="1.05" fill="url(#sg-crest-gold)" />
+    <circle cx="4.7" cy="20" r="1.05" fill="url(#sg-crest-gold)" />
+    <circle cx="35.3" cy="20" r="1.05" fill="url(#sg-crest-gold)" />
+
+    <!-- 翻开的精装书页 -->
+    <path
+      d="M20 28.4C17.4 26.8 13.7 26.4 10.6 27.1V19.6C13.7 18.9 17.4 19.5 20 21.4C22.6 19.5 26.3 18.9 29.4 19.6V27.1C26.3 26.4 22.6 26.8 20 28.4Z"
+      stroke="url(#sg-crest-forest)"
+      stroke-width="1.45"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M20 21.4V28.4"
+      stroke="url(#sg-crest-gold)"
+      stroke-width="1.25"
+      stroke-linecap="round"
+    />
+    <!-- 书页内细金饰弧 -->
+    <path
+      d="M13.2 22.1C15 21.9 16.9 22.2 18.2 23.1M26.8 22.1C25 21.9 23.1 22.2 21.8 23.1"
+      stroke="url(#sg-crest-gold)"
+      stroke-opacity="0.78"
+      stroke-width="0.95"
+      stroke-linecap="round"
+    />
+
+    <!-- 叶脉与微电路节点对称升腾 -->
+    <path
+      d="M20 19.6V12.8"
+      stroke="url(#sg-crest-forest)"
+      stroke-width="1.25"
+      stroke-linecap="round"
+    />
+    <path
+      d="M20 17.6C18 15.6 15.8 14.9 13.4 15.1M20 17.6C22 15.6 24.2 14.9 26.6 15.1"
+      stroke="url(#sg-crest-forest)"
+      stroke-width="1.15"
+      stroke-linecap="round"
+    />
+    <circle cx="12.6" cy="15.1" r="1.35" fill="url(#sg-crest-gold)" />
+    <circle cx="27.4" cy="15.1" r="1.35" fill="url(#sg-crest-gold)" />
+
+    <!-- 顶端四芒启明星 -->
+    <path
+      d="M20 7.7L21.05 10.25L23.6 11.3L21.05 12.35L20 14.9L18.95 12.35L16.4 11.3L18.95 10.25L20 7.7Z"
+      fill="url(#sg-crest-gold)"
+    />
+  </g>
+  <path d="M365 50v160" stroke="#a7c080" stroke-opacity=".38" />
+  <text x="426" y="108" fill="#e5ddc4" font-family="Georgia, 'Times New Roman', serif" font-size="73" font-weight="700" letter-spacing="-2">Sagua<tspan fill="#c3d5a1">Note</tspan></text>
+  <text x="430" y="152" fill="#e5ddc4" font-family="'Songti SC', 'Noto Serif CJK SC', 'SimSun', 'PingFang SC', 'Microsoft YaHei', serif" font-size="29" letter-spacing="1">电气工程 · 英语学习 · 读书笔记</text>
+  <path d="M430 171h545" stroke="#a7c080" stroke-opacity=".40" />
+  <text x="430" y="207" fill="#c3cbbf" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', 'SimSun', 'PingFang SC', 'Microsoft YaHei', serif" font-size="22" letter-spacing=".65">95 篇文档<tspan fill="#b69d63">　·　</tspan>270 张原图<tspan fill="#b69d63">　·　</tspan>16,280 条词汇</text>
+</svg>
