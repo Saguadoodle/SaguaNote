@@ -80,9 +80,9 @@ export default defineConfig({
             { text: '第4章 组合逻辑电路', link: '/ee/digital-electronics/ch04-combinational-logic' },
             { text: '第5章 锁存器和触发器', link: '/ee/digital-electronics/ch05-latches-flipflops' },
             { text: '第6章 时序逻辑电路', link: '/ee/digital-electronics/ch06-sequential-logic' },
-            { text: '第7章 半导体存储器（待授课后补充）', link: '/ee/digital-electronics/ch07-memory' },
-            { text: '第8章 555 定时器与脉冲电路（待授课后补充）', link: '/ee/digital-electronics/ch08-555-timer' },
-            { text: '第9章 DAC 与 ADC（待授课后补充）', link: '/ee/digital-electronics/ch09-dac-adc' }
+            { text: '第7章 半导体存储器', link: '/ee/digital-electronics/ch07-memory' },
+            { text: '第8章 555 定时器与脉冲电路', link: '/ee/digital-electronics/ch08-555-timer' },
+            { text: '第9章 DAC 与 ADC', link: '/ee/digital-electronics/ch09-dac-adc' }
           ]
         }
       ],
