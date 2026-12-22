@@ -29,4 +29,6 @@
 ## 复习与实验
 
 - [期末公式速查表](./exam-cheatsheet)
-- [样卷解析与实验接线](./exercises-and-exams)
+- [题型拆解](./problem-patterns)
+- [样卷解析](./exam-papers)
+- [实验接线](./labs)

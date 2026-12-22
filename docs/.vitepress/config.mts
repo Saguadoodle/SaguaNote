@@ -68,7 +68,9 @@ export default defineConfig({
           items: [
             { text: '课程概览', link: '/ee/digital-electronics/' },
             { text: '期末公式速查表', link: '/ee/digital-electronics/exam-cheatsheet' },
-            { text: '样卷解析与实验接线', link: '/ee/digital-electronics/exercises-and-exams' }
+            { text: '题型拆解', link: '/ee/digital-electronics/problem-patterns' },
+            { text: '样卷解析', link: '/ee/digital-electronics/exam-papers' },
+            { text: '实验接线', link: '/ee/digital-electronics/labs' }
           ]
         },
         {

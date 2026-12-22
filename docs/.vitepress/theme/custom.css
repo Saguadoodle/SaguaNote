@@ -2116,3 +2116,80 @@ mjx-container[display="true"] {
   size: A4;
   margin: 15mm 16mm;
 }
+
+/* Digital electronics exam question cards */
+.vp-doc details.exam-item > summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 12px;
+}
+.vp-doc details.exam-item > summary::before {
+  display: none;
+}
+.vp-doc details.exam-item > summary::after {
+  grid-row: 1;
+  grid-column: 2;
+  content: "点击题干展开精讲";
+  white-space: normal;
+  text-align: center;
+}
+.vp-doc details.exam-item[open] > summary::after {
+  content: "收起精讲";
+}
+.vp-doc .exam-item-bar {
+  grid-column: 1;
+  min-width: 0;
+}
+.vp-doc .exam-stem-frame {
+  display: block;
+  grid-column: 1 / -1;
+  grid-row: 2;
+  background: #fff;
+  padding: 6px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  min-width: 0;
+}
+.dark .vp-doc .exam-stem-frame {
+  background: #fdf6e3;
+  border-color: #a7a08d;
+}
+.vp-doc .exam-stem-frame img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+.vp-doc .exam-item-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media screen and (max-width: 767px) {
+  .vp-doc .exam-item-body {
+    overflow-x: auto;
+  }
+  .vp-doc .exam-item-body :is(mjx-container, table) {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .vp-doc .exam-item-body table {
+    display: block;
+  }
+  .vp-doc .exam-item-body mjx-container[display="true"] > svg {
+    display: block;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 480px) {
+  .vp-doc details.exam-item > summary { padding: 8px; }
+  .vp-doc details.exam-item > summary::after { font-size: .68rem; padding: 2px 5px; }
+  .vp-doc details.exam-item > .exam-item-body { margin-inline: 10px; }
+}
+@media print {
+  .vp-doc details.exam-item { break-inside: auto; }
+  .vp-doc details.exam-item > summary { break-inside: avoid; }
+  .vp-doc .exam-stem-frame { background: #fff !important; border: none; }
+}

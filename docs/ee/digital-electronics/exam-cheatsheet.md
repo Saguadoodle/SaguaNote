@@ -1,5 +1,7 @@
 # 数字电子技术 · 期末公式速查表
 
+[题型拆解](./problem-patterns) · [两份样卷解析](./exam-papers) · [实验接线](./labs)
+
 汇总教学大纲与样卷涉及的常用公式。可使用 `Cmd + P` 导出 PDF。
 
 [数字电子技术教学大纲 PDF p.1–3](https://drive.google.com/file/d/1854_WRNDSyCJkVxOqjj1-zddFe31OpQI/view) · [2.5 学分样卷 PDF p.1–2](https://drive.google.com/file/d/1MxDEuctd6aNg9xHUL2rmQsOGsYAoAk2E/view) · [3 学分样卷 PDF p.1–3](https://drive.google.com/file/d/1HeZQ51veV8xolgcVkhXxEnkcHutlXW1O/view)
