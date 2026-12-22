@@ -15,8 +15,21 @@
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+C
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `C`（正逻辑仅规定高电平表示 1、低电平表示 0，电平值可正可负）
+
+</div>
 
 </div>
 
@@ -29,8 +42,21 @@
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+1B7A
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `1B7A`（$(1101101111010)_2 = (0001\ 1011\ 0111\ 1010)_2 = \text{1B7A}_{\text{HEX}}$）
+
+</div>
 
 </div>
 
@@ -43,8 +69,21 @@
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+B
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `B`（与 $W\overline X Y\overline Z$ 仅差一个变量 $Y$ 的相邻项为 $W\overline X\,\overline Y\,\overline Z$）
+
+</div>
 
 </div>
 
@@ -57,8 +96,21 @@
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+×
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `×`（错误；逻辑代数无消去律，例如 $A=B=1$ 时等式成立但 $AB=1\ne 0$）
+
+</div>
 
 </div>
 
@@ -71,8 +123,21 @@
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+D
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `D`（异步置 1/置 0 优先级最高，$D$ 与 $CP$ 可任意或维持原接法）
+
+</div>
 
 </div>
 
@@ -85,8 +150,21 @@
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+C
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `C`（$\overline S + \overline R = 1$；与非门基本 RS 触发器低电平有效，禁止 $\overline S=\overline R=0$）
+
+</div>
 
 </div>
 
@@ -99,8 +177,21 @@
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$2N$
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
+
+</div>
 
 </div>
 
@@ -113,8 +204,21 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+32K×4 位（128K 位）
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `32K×4 位`（或 `128K 位`；$A_{14}\sim A_0$ 共 15 根地址线，$2^{15}=32\text{K}$ 字，$D_3\sim D_0$ 共 4 位数据线）
+
+</div>
 
 </div>
 
@@ -127,8 +231,21 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+施密特触发器
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `施密特触发器`。将 2、6 脚并接为输入，利用两个比较阈值构成回差，可将慢变波形整形为矩形波。
+
+</div>
 
 </div>
 
@@ -141,8 +258,21 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+量化
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `量化`。采样与保持给出离散时刻的模拟电压，量化把幅值归入有限等级，编码再将等级转为数字码。
+
+</div>
 
 </div>
 
@@ -155,8 +285,21 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
 
 `D`（OC 门，集电极开路门，外接上拉电阻可实现线与）
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
+
+`D`（OC 门，集电极开路门，外接上拉电阻可实现线与）
+
+</div>
 
 </div>
 
@@ -169,8 +312,21 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+(1) D（或非运算）；(2) A（与运算）。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 图示为两只同或门（输入 $A,S_1$ 与 $B,S_1$）接与非门再与 $S_0$ 异或：$L = \overline{(A\odot S_1)(B\odot S_1)}\oplus S_0$。`(1)` $S_1S_0=01 \Rightarrow L=\overline{A+B}$，选 `D`（或非运算）；`(2)` $S_1S_0=11 \Rightarrow L=AB$，选 `A`（与运算）
+
+</div>
 
 </div>
 
@@ -183,8 +339,21 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+200H–2FFH；A400H–A7FFH。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 图(a) SRAM2112-2（与 2112-1 共接 2 线-4 线译码器 $\overline Y_2$，$A_9A_8=10$，片内 $A_7\sim A_0$）：`(1) 200H` ~ `(2) 2FFH`；图(b) SRAM2114-1（74LS138 使能端 **$A_{15}$ 经反相器接 $\overline S_3$**，故 $A_{15}=1$，$A_{14}=0$，$A_{13}=1$；$\overline Y_1$ 对应 $A_{12}A_{11}A_{10}=001$；片内 $A_9\sim A_0$）：`1010 0100 0000 0000` ~ `1010 0111 1111 1111`，即 `(3) A400H` ~ `(4) A7FFH`
+
+</div>
 
 </div>
 
@@ -197,8 +366,21 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+反馈置数，模 5；0100、0101。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 74LVC161（$\overline{CR}=1$，$CET=CEP=1$，$\overline{PE}=\overline{Q_3}$，$D_3D_2D_1D_0=010Q_0$）：`(1) 反馈置数法`（或同步置数法）。主循环为 `0100 → 0101 → 0110 → 0111 → 1000 → 0100`（模 5，且 `1000` 时 $Q_0=0$ 同步置入 `0100`），故初态 `0100` 经 5 个 CP 后为 `(2) 0100`，初态 `0101` 经 5 个 CP 后为 `(3) 0101`
+
+</div>
 
 </div>
 
@@ -213,6 +395,17 @@ $2N$（$N$ 个触发器组成的扭环计数器有效状态数为 $2N$）
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$L=A\overline C+\overline ABD+\overline BCD$；$F_2=\overline AD+\overline A\overline C+B\overline D$。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - `(1)` 代数法：$L = A\overline C + \overline A B D + \overline B C D$（逐步推导见下方）
 - `(2)` 卡诺图：$F_2(A,B,C,D)=\sum m(0,1,3,4,5,7,12)$，约束 $BC\overline D + A\overline B D = 0 \Rightarrow \sum d(6,9,11,14)$。最简与或式 $F_2 = \overline A D + \overline A\,\overline C + B\overline D$
@@ -237,6 +430,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 三、计算与分析
@@ -248,6 +443,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$F=A\oplus C$，逐段输出 1,0,1,0,0,1,0,1,1。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - $\overline E=0$ 使能，$S_1=A, S_0=B$，$D_0=D_1=C$，$D_2=D_3=\overline C$，故 $F = \overline A C + A\overline C = A\oplus C$；给定波形下 $F$ 按跳变分段电平序列为 `1,0,1,0,0,1,0,1,1`
 
@@ -273,6 +479,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 四、计算与分析
@@ -284,6 +492,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+异步六进制加法计数器，具有自启动能力。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - 全部为下降沿触发，$CP_1=CP$，$CP_2=CP_3=Q_1$（$Q_1\downarrow$ 触发 FF2、FF3）；激励方程 $J_1=K_1=1$，$J_2=\overline{Q_3}, K_2=1$，$J_3=Q_2, K_3=1$。
 - 状态转换表（含 $Q_3Q_2Q_1$ 现态、$cp_2=cp_3$、次态）：有效循环 `000 → 001 → 010 → 011 → 100 → 101 → 000`，无效状态 `110 → 111 → 000`。结论：**异步六进制加法计数器（模 6），具有自启动能力**
@@ -307,6 +526,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 五、计算与分析
@@ -318,10 +539,23 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+二极管导向可调占空比多谐振荡器；默认频率 1.075 kHz，外接 4 V 时约 888 Hz。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - `(1)` 占空比可调的多谐振荡器；两只二极管起导向（单向导通）作用，将电容充电支路（经 $R_1$）与放电支路（经 $R_2$）分离，从而独立调节高、低电平时间与占空比。
 - `(2)` 5 脚悬空（经电容接地）默认阈值 $V_{CC}/3, 2V_{CC}/3$：$t_{PH}=R_1 C\ln 2 \approx 0.3355\,\text{ms}$，$t_{PL}=R_2 C\ln 2 \approx 0.5947\,\text{ms}$，$T=t_{PH}+t_{PL}\approx 0.9302\,\text{ms}$，$f=1/T\approx 1.075\,\text{kHz}$（亦注明课件近似常数 $0.7$ 得 $T\approx 0.9394\,\text{ms},\ f\approx 1.065\,\text{kHz}$ 供对照）。
 - `(3)` 5 脚接 $V_R=4\,\text{V}$ 时阈值变为 $V_{TH}=4\,\text{V}, V_{TL}=2\,\text{V}$：$t_{PH}=R_1 C\ln\frac{5-2}{5-4}=R_1 C\ln 3 \approx 0.5317\,\text{ms}$，$t_{PL}=R_2 C\ln\frac{4}{2}=R_2 C\ln 2 \approx 0.5947\,\text{ms}$，$T\approx 1.1264\,\text{ms}$，$f\approx 888\,\text{Hz}$（$0.888\,\text{kHz}$）。
+
+</div>
 
 </div>
 
@@ -336,6 +570,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+同步六进制计数器，三只 JK 触发器。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - 3 个触发器 $Q_2Q_1Q_0$，有效循环 `000 → 001 → 010 → 011 → 100 → 101 → 000`，`110, 111` 为无关项；列状态转换真值表与 JK 激励表、画 $J_2,K_2,J_1,K_1,J_0,K_0$ 卡诺图得最简激励方程：$J_0=1,\ K_0=1$；$J_1=\overline{Q_2}Q_0,\ K_1=Q_0$；$J_2=Q_1Q_0,\ K_2=Q_0$。
 
@@ -375,6 +620,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ## 3 学分样卷
@@ -388,8 +635,21 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+5421BCD 或 2421BCD
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `5421BCD`（或 `2421BCD`，均属有权码）
+
+</div>
 
 </div>
 
@@ -402,8 +662,21 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$u_1$
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 $u_1$（$F_2$ 最小项全含于 $F_1$ 时，并集最小项数最少为 $\max(u_1,u_2)=u_1$）
+
+</div>
 
 </div>
 
@@ -416,8 +689,21 @@ $u_1$（$F_2$ 最小项全含于 $F_1$ 时，并集最小项数最少为 $\max(u
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+A
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `A`（真值表唯一，表达式/电路图/符号不唯一）
+
+</div>
 
 </div>
 
@@ -430,8 +716,21 @@ $u_1$（$F_2$ 最小项全含于 $F_1$ 时，并集最小项数最少为 $\max(u
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+或门或异或门
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `或`（或 `异或`；正逻辑输入 `1, 0` 输出 `1` 的二输入基本门包括与非门、或门和异或门，代入 $A=1,B=0$，与非 $\overline{AB}=1$、或 $A+B=1$、异或 $A\oplus B=1$）
+
+</div>
 
 </div>
 
@@ -444,8 +743,21 @@ $u_1$（$F_2$ 最小项全含于 $F_1$ 时，并集最小项数最少为 $\max(u
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+3
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `3`（$A>B$、$A=B$、$A<B$）
+
+</div>
 
 </div>
 
@@ -458,8 +770,21 @@ $u_1$（$F_2$ 最小项全含于 $F_1$ 时，并集最小项数最少为 $\max(u
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+4
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `4`（有效循环 $S_1\to S_2\to S_3\to S_4\to S_1$ 含 4 个状态，$S_0$ 自锁不计入有效计数长度）
+
+</div>
 
 </div>
 
@@ -472,8 +797,23 @@ $u_1$（$F_2$ 最小项全含于 $F_1$ 时，并集最小项数最少为 $\max(u
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
 
 $N$；$2N$
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
+
+$N$；$2N$
+
+普通环形计数器每移一位恢复原初态需 $N$ 拍；扭环计数器反馈反相，需两轮共 $2N$ 拍。
+
+</div>
 
 </div>
 
@@ -486,8 +826,23 @@ $N$；$2N$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+D（多谐振荡器）
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `D`（多谐振荡器）
+
+多谐振荡器没有稳定状态，电容周期性充放电使输出自行翻转。
+
+</div>
 
 </div>
 
@@ -500,8 +855,23 @@ $N$；$2N$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+电阻解码网络
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `电阻解码网络`（或权电阻网络 / 倒 T 型电阻网络）
+
+各位开关控制对应权重，电阻网络将各位数字量转换为加权电流或电压，再由求和电路输出模拟量。
+
+</div>
 
 </div>
 
@@ -514,8 +884,21 @@ $N$；$2N$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+A、A、C、C
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `A`（1 态）、`A`（1 态）、`C`（不定）、`C`（不定）。两个低有效端同时为 0 时，两个与非门各有一个低输入，故两输出均为 1。同步撤销后，反馈竞争使最终互补状态无法确定。
+
+</div>
 
 </div>
 
@@ -528,8 +911,21 @@ $N$；$2N$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+C、D
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 `C、D`（多选：A 错在不能呈对角线；B 错在四角也循环相邻）
+
+</div>
 
 </div>
 
@@ -544,6 +940,17 @@ $N$；$2N$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$L=A\overline C+\overline ABD+\overline BCD$；$F=A+BC$。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - `(1)` $L = A\overline C + \overline A B D + \overline B C D$
 - `(2)` 卡诺图：$F=\sum m(3,4,5,6)$，约束 $AB+AC=0 \Rightarrow \sum d(5,6,7)$；有效域 1 为 $3,4$，无关项 $5,6,7$，最简式 $F = A + BC$
@@ -566,6 +973,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 三、计算与分析
@@ -577,6 +986,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$F=\overline A\overline B+AB$；仅有原变量时最少 5 只二输入与非门。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - 先化简：$F = \overline A\,\overline B + A B = A\odot B$（$C, D$ 消去，逐步推导见下方）。
 - 仅提供原变量 $A, B$ 时，以四位真值表掩码完备搜索验证实现 $A\odot B$ 的最少与非门数为 **5 个**（给出标准 5 门方案：$G_1=\overline A$，$G_2=\overline B$，$G_3=\overline{AB}$，$G_4=\overline{\overline A\,\overline B}$，$F=\overline{G_3 G_4}$，同时给出 4 门异或 + 1 门反相的等效 5 门方案；并注明若题设允许直接提供 $\overline A, \overline B$ 反变量输入，则仅需 3 个与非门）。
@@ -614,6 +1034,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 四、计算与分析
@@ -625,6 +1047,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$F=A\oplus C$，逐段输出 1,0,1,0,0,1,0,1,1。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - $F = A\oplus C$，波形分段电平 `1,0,1,0,0,1,0,1,1`。
 
@@ -650,6 +1083,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 五、计算与分析
@@ -661,6 +1096,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+混合时钟异步六进制计数器，可自启动。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - 均为下降沿触发 JK 触发器（悬空端 $K_0,K_1,J_2,K_2$ 按 TTL 默认接高电平 `1`）：$CP_0=CP_1=CP$（FF0、FF1 同步），$CP_2=Q_1$（$Q_1\downarrow$ 触发 FF2）；激励方程 $J_0=\overline{Q_1}, K_0=1$，$J_1=Q_0, K_1=1$，$J_2=K_2=1$。
 - 状态方程：$Q_0^{n+1}=\overline{Q_1^n}\,\overline{Q_0^n}$，$Q_1^{n+1}=Q_0^n\overline{Q_1^n}$，$Q_2^{n+1}=\overline{Q_2^n}\cdot cp_2 + Q_2^n\cdot\overline{cp_2}$（$cp_2=1$ 当且仅当 $Q_1:1\to 0$）。
@@ -685,6 +1131,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 六、计算与分析
@@ -696,6 +1144,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+四进制环形计数器，主环 0011 → 0110 → 1100 → 1001 → 0011。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - $\overline{CR}=1$，$S_1S_0=01$（右移模式：$Q_0^+Q_1^+Q_2^+Q_3^+ = D_{SR}Q_0Q_1Q_2$），$D_{SR}=Q_3$。
 - 特别强调题面要求按 **$Q_3Q_2Q_1Q_0$** 书写（与功能表 $Q_0Q_1Q_2Q_3$ 顺序相反！）：$Q_3^+=Q_2, Q_2^+=Q_1, Q_1^+=Q_0, Q_0^+=Q_3$。
@@ -710,6 +1169,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ### 七、计算与分析
@@ -721,9 +1182,22 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+3K×8 位（3072 B）；2400H–27FFH。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - `(1)` 每两片位扩展为 $1\text{K}\times 8$ 位，共三组（接 $\overline Y_1,\overline Y_4,\overline Y_6$）字扩展，总容量 $3\text{K}\times 8$ 位（$3072\text{ B}$）。
 - `(2)` SRAM2114-1、2 接 $\overline Y_1$：74LS138 使能 $A_{15}=0, A_{14}=0, A_{13}=1$（注意此处 $A_{15}$ 无反相器！），地址输入 $A_{12}A_{11}A_{10}=001$，片内 $A_9\sim A_0$ 从全 0 到全 1：`0010 0100 0000 0000` ~ `0010 0111 1111 1111`，即 **`2400H ~ 27FFH`**。
+
+</div>
 
 </div>
 
@@ -738,10 +1212,23 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+$R_B=2\,\text{k}\Omega$，$C\approx28.85\,\text{nF}$。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - 已知 $R_A=1\,\text{k}\Omega, f=10\,\text{kHz}, q=0.6$。
 - $q = \frac{R_A+R_B}{R_A+2R_B}=0.6 \Rightarrow R_B = 2R_A = 2\,\text{k}\Omega$。
 - $T = \frac{1}{f} = (R_A+2R_B)C\ln 2 \Rightarrow C = \frac{1}{10^4 \times 5\times 10^3 \times \ln 2} \approx 28.85\,\text{nF} \approx 0.0289\,\mu\text{F}$（同时注明按课件近似式 $0.7$ 得 $C\approx 28.57\,\text{nF}\approx 0.0286\,\mu\text{F}$）。
+
+</div>
 
 </div>
 
@@ -756,6 +1243,17 @@ $$
 </summary>
 
 <div class="exam-item-body">
+<div class="sol-conclusion">
+
+**结论速览**
+
+同步五进制计数器，三只 JK 触发器和一只二输入与门。
+
+</div>
+
+<div class="sol-steps">
+
+**分步推导**
 
 - 3 个触发器 $Q_2Q_1Q_0$，有效循环 `000 → 001 → 010 → 011 → 100 → 000`，未用状态 `101, 110, 111` 为无关项；列状态转换与激励表、画卡诺图得最简激励方程：$J_2=Q_1Q_0,\ K_2=1$；$J_1=Q_0,\ K_1=Q_0$；$J_0=\overline{Q_2},\ K_0=1$（仅需 1 只二输入与门；附标准逻辑电路图）。
 
@@ -795,6 +1293,8 @@ $$
 
 </div>
 
+</div>
+
 </details>
 
 ## 期末题型押题判断（仅供参考）
@@ -809,28 +1309,29 @@ $$
 
 | 题型 | 2.5 学分 | 3 学分 | 判断依据 |
 | --- | --- | --- | --- |
-| [代数化简](./problem-patterns#pattern-2-boolean-algebra)、[卡诺图](./problem-patterns#pattern-3-kmap) | 二 12 分 | 二 10 分、三 10 分 | 两卷同考化简及约束 |
-| [组合 MSI](./problem-patterns#pattern-6-comb-msi-design) | 三 12 分 | 四 10 分 | 两卷重复 MUX |
-| [时序分析](./problem-patterns#pattern-8-seq-analysis) | 四 12 分 | 五 12 分 | 两卷均要求状态图 |
-| [时序设计](./problem-patterns#pattern-9-seq-design) | 六 14 分 | 九 12 分 | 同为 JK 模 N |
-| [脉冲与转换](./problem-patterns#pattern-12-pulse-adc) | 五 10 分 | 八 10 分 | 均考 555 频率 |
+| [代数化简](./problem-patterns#t04-algebraic-simplify)、[卡诺图](./problem-patterns#t05-kmap) | 二 12 分 | 二 10 分、三 10 分 | 两卷同考化简及约束，3 学分三另考[限定门实现](./problem-patterns#t06-nand-realize) |
+| [译码器](./problem-patterns#t10-decoder-138)、[数据选择器](./problem-patterns#t11-mux) | 三 12 分 | 四 10 分 | 两卷重复 MUX |
+| [同步分析](./problem-patterns#t13-sync-seq-analysis)、[异步分析](./problem-patterns#t14-async-seq-analysis) | 四 12 分 | 五 12 分 | 两卷均要求状态图 |
+| [时序设计](./problem-patterns#t15-sync-seq-design) | 六 14 分 | 九 12 分 | 同为 JK 模 N |
+| [555 脉冲](./problem-patterns#t19-555-timer)、[DAC/ADC](./problem-patterns#t20-dac-adc) | 五 10 分 | 八 10 分 | 均考 555 频率 |
 
 ### 高频变式题型（中高概率）
 
 | 题型 | 2.5 学分 | 3 学分 | 复习方向 |
 | --- | --- | --- | --- |
-| [存储器](./problem-patterns#pattern-11-memory) | 一(8)(13) | 七 10 分 | 容量及译码 |
-| [中规模时序器件](./problem-patterns#pattern-10-msi-sequential) | 一(14) | 六 10 分 | 161 反馈置数和 194 移位 |
-| [组合分析](./problem-patterns#pattern-5-comb-analysis) | 一(12)、三 | 四 | 结构到函数 |
+| [存储器](./problem-patterns#t18-memory-address) | 一(8)(13) | 七 10 分 | 容量及译码 |
+| [161 计数](./problem-patterns#t16-counter-161)、[194 移位](./problem-patterns#t17-shift-194) | 一(14) | 六 10 分 | 161 反馈置数和 194 移位 |
+| [组合分析](./problem-patterns#t08-comb-analysis)、[常规设计](./problem-patterns#t09-comb-design) | 一(12)、三 | 四 | 结构到函数 |
 
 ### 概念填空/选择高频覆盖点
 
 | 题型 | 2.5 学分 | 3 学分 |
 | --- | --- | --- |
-| [数制与码制](./problem-patterns#pattern-1-number-codes) | 一(1)(2) | 一(1)(4) |
-| [门电路](./problem-patterns#pattern-4-logic-gates) | 一(11) | 一(4) |
-| [触发器](./problem-patterns#pattern-7-flipflops) | 一(5)(6)(7) | 一(6)(7)(10) |
-| [转换器](./problem-patterns#pattern-12-pulse-adc) | 一(9)(10) | 一(8)(9) |
+| [数制](./problem-patterns#t01-radix-conversion)、[码制](./problem-patterns#t02-codes-waveform) | 一(1)(2) | 一(1)(4) |
+| [最小项与对偶](./problem-patterns#t03-dual-minterm) | 一(3)(4) | 一(2)(11) |
+| [门电路](./problem-patterns#t07-mos-ttl-level) | 一(11) | 一(4) |
+| [触发器](./problem-patterns#t12-latch-ff-wave) | 一(5)(6)(7) | 一(6)(7)(10) |
+| [转换器](./problem-patterns#t20-dac-adc) | 一(9)(10) | 一(8)(9) |
 
 样本仅两份，不能据此估计统计概率。相关章节均应独立复习。
 

@@ -46,13 +46,6 @@ def main():
         with pymupdf.open(RAW / filename) as doc:
             for name, page, *box in rows:
                 images.append(crop(doc, name, page, box))
-    # Reference-answer diagrams, measured on the 0.5x reference pages.
-    with pymupdf.open(RAW / "数字电子技术_作业题汇编（含参考答案）.pdf") as doc:
-        for name, page, box in [
-            ("hw-2-4-3-kmap",12,(107,258,184,326)),
-            ("hw-7-2-5-sram",27,(79,171,219,309)),
-        ]:
-            images.append(crop(doc, name, page, box, .5))
     # Width-preserving overview, variable row height.
     width = 600
     rows = []

@@ -8,11 +8,13 @@ from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Rectangl
 import numpy as np
 
 OUT = Path(__file__).resolve().parents[1] / "docs/public/images/digital-electronics/exams"
-COLORS = ["#326b63", "#b47738", "#775b98"]
+COLORS = ["#326b63", "#b47738", "#775b98", "#a94943"]
 plt.rcParams.update({"font.size": 12, "mathtext.fontset": "stix", "font.family": "DejaVu Sans"})
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.png", dpi=240, bbox_inches="tight", pad_inches=.16, facecolor="white")
+    destination = OUT.parent / "patterns" if name.startswith("sol-") else OUT
+    destination.mkdir(exist_ok=True)
+    fig.savefig(destination / f"{name}.png", dpi=240, bbox_inches="tight", pad_inches=.16, facecolor="white")
     plt.close(fig)
 
 def kmap(name, rows, ones, dc, groups):
@@ -116,6 +118,60 @@ def nand():
     ax.set(xlim=(.3,7.5),ylim=(0,3.2),aspect="equal");ax.axis("off")
     save(fig,"e30-sol-nand5")
 
+def connection_diagram(name, devices, title, width=10, height=4):
+    """Named nets identify electrical connections across blocks."""
+    fig, ax = plt.subplots(figsize=(width, height))
+    ax.set(xlim=(0, width), ylim=(0, height))
+    ax.axis("off")
+    ax.text(width/2, height-.25, title, ha="center", fontsize=14, color=COLORS[0])
+    for x, y, w, h, label, inputs, outputs in devices:
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=.05",
+                                   fc="#eef3e9", ec=COLORS[0], lw=1.5))
+        ax.text(x+w/2, y+h/2, label, ha="center", va="center")
+        for side, pins in [("in", inputs), ("out", outputs)]:
+            for i, (pin, net) in enumerate(pins):
+                py = y+h-(i+1)*h/(len(pins)+1)
+                px = x if side == "in" else x+w
+                direction = -1 if side == "in" else 1
+                ax.plot([px, px+direction*.45], [py, py], color=COLORS[0], lw=1.4)
+                ax.text(px-direction*.08, py, pin, ha="left" if side == "in" else "right", va="center", fontsize=10)
+                ax.text(px+direction*.52, py, net, ha="right" if side == "in" else "left", va="center", fontsize=11)
+    ax.text(width/2, .13, "Identical net labels are electrically connected.", ha="center", fontsize=9)
+    save(fig, name)
+
+
+def homework_diagrams():
+    rows = ["00", "01", "11", "10"]
+    kmap("sol-2-4-3-kmap", rows, {0,4,6,13,14,15}, {1,2,3,5,7,9,10,11}, [
+        ([(0,0,4,2)], r"$\overline{A}$"),
+        ([(2,0,2,4)], "$C$"),
+        ([(1,0,2,4)], "$D$")])
+    kmap("sol-4-2-1-kmap", rows, {2,3,5,7,11,13}, set(), [
+        ([(2,0,2,1)], r"$\overline{A}\overline{B} C$"),
+        ([(2,0,1,1),(2,3,1,1)], r"$\overline{B} CD$"),
+        ([(1,1,1,2)], r"$B\overline{C} D$"),
+        ([(2,0,1,2)], r"$\overline{A} CD$")])
+    connection_diagram("sol-4-4-8-138", [
+        (1.8,.55,2.2,3.0,"74HC138", [("A2","A"),("A1","B"),("A0","C"),("G1","1"),("/G2A","0"),("/G2B","0")],
+         [(r"$\overline{Y}_0$", "N0"),(r"$\overline{Y}_4$", "N4"),(r"$\overline{Y}_6$", "N6"),(r"$\overline{Y}_7$", "N7")]),
+        (6.6,1,1.9,2.05,"NAND", [("1","N0"),("2","N4"),("3","N6"),("4","N7")],[("Y","F")])],
+        "Active-low decoder outputs", height=4.3)
+    connection_diagram("sol-4-4-20-mux", [
+        (1.55,.55,2.15,3.0,"4:1\n(a)", [("S1","A"),("S0","B"),("/E","0"),("D0","1"),("D1","0"),("D2","0"),("D3","1")],[("Y","L1")]),
+        (6.55,.55,2.15,3.0,"4:1\n(b)", [("S1","A"),("S0","B"),("/E","0"),("D0","C"),("D1",r"$\overline{C}$"),("D2","0"),("D3","1")],[("Y","L2")])],
+        "Non-inverting multiplexer outputs", height=4.3)
+    devices = []
+    for bank in range(2):
+        for byte in range(2):
+            devices.append((2.3+byte*5.9, .55+(1-bank)*2.7, 2.2, 2.3,
+                            f"U{bank*2+byte}\n8K x 8",
+                            [("A",r"$A_0-A_{12}$"),(r"$\overline{CE}$",r"$A_{13}$" if bank==0 else r"$\overline{A_{13}}$"),
+                             (r"$\overline{OE}$",r"$\overline{OE}$"),(r"$\overline{WE}$",r"$\overline{WE}$")],
+                            [("I/O",r"$D_0-D_7$" if byte==0 else r"$D_8-D_{15}$")]))
+    connection_diagram("sol-7-2-5-sram", devices,
+                       r"16K x 16 SRAM: $A_{13}$ and inverted $A_{13}$ select banks", width=12.5, height=6.3)
+
+
 def main():
     kmap("e25-sol-kmap",["00","01","11","10"],{0,1,3,4,5,7,12},{6,9,11,14},[
         ([(1,0,2,2)],r"$\overline{A} D$"),
@@ -140,6 +196,7 @@ def main():
     circuit("e25-sol-mod6-circuit",[("$1$","$1$"),("$U$","$Q_0$"),("$V$","$Q_0$")],[(r"$\overline{Q_2}$","$Q_0$","$U$"),("$Q_1$","$Q_0$","$V$")])
     circuit("e30-sol-mod5-circuit",[(r"$\overline{Q_2}$","$1$"),("$Q_0$","$Q_0$"),("$V$","$1$")],[("$Q_1$","$Q_0$","$V$")])
     nand()
+    homework_diagrams()
 
 if __name__=="__main__":
     main()

@@ -44,6 +44,10 @@ mjx-container { max-width: 100%; }
 mjx-container[display="true"] { display: block; text-align: center; margin: 8pt auto; }
 mjx-container svg { max-width: 100%; }
 code { font-family: "Times New Roman","Songti SC",serif; background: #f1f3ee; }
+.sol-conclusion { background: #edf3e9; border: 1px solid #7e967a; border-left: 3pt solid #526840; padding: 5pt 8pt; border-radius: 4pt; margin: 6pt 0; break-inside: avoid; }
+.sol-conclusion > p:first-child, .sol-steps > p:first-child { margin-top: 0; color: #38564a; }
+.sol-steps { padding: 3pt 0; }
+.sol-steps > p:first-child { break-after: avoid; }
 * { print-color-adjust: exact; }
 """
 

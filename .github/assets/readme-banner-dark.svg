@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
   <title id="title">SaguaNote</title>
-  <desc id="description">个人学习知识库 · 电气工程、英语学习与读书笔记。97 篇文档，348 张配图，16,280 条词汇。版本 v1.13.0。</desc>
+  <desc id="description">个人学习知识库 · 电气工程、英语学习与读书笔记。97 篇文档，382 张配图，16,280 条词汇。版本 v1.13.1。</desc>
   <defs>
     <linearGradient id="paper" x2="100%" y2="100%">
       <stop stop-color="#2d353b" />
@@ -99,6 +99,6 @@
   <text x="426" y="108" fill="#e5ddc4" font-family="Georgia, 'Times New Roman', serif" font-size="73" font-weight="700" letter-spacing="-2">Sagua<tspan fill="#c3d5a1">Note</tspan></text>
   <text x="430" y="152" fill="#e5ddc4" font-family="'Songti SC', 'Noto Serif CJK SC', 'SimSun', 'PingFang SC', 'Microsoft YaHei', serif" font-size="29" letter-spacing="1">电气工程 · 英语学习 · 读书笔记</text>
   <path d="M430 171h545" stroke="#a7c080" stroke-opacity=".40" />
-  <text x="430" y="207" fill="#c3cbbf" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', 'SimSun', 'PingFang SC', 'Microsoft YaHei', serif" font-size="22" letter-spacing=".65">97 篇文档<tspan fill="#b69d63">　·　</tspan>348 张配图<tspan fill="#b69d63">　·　</tspan>16,280 条词汇</text>
-  <text x="1150" y="44" text-anchor="end" fill="#c3cbbf" font-family="Georgia, serif" font-size="16">v1.13.0</text>
+  <text x="430" y="207" fill="#c3cbbf" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', 'SimSun', 'PingFang SC', 'Microsoft YaHei', serif" font-size="22" letter-spacing=".65">97 篇文档<tspan fill="#b69d63">　·　</tspan>382 张配图<tspan fill="#b69d63">　·　</tspan>16,280 条词汇</text>
+  <text x="1150" y="44" text-anchor="end" fill="#c3cbbf" font-family="Georgia, serif" font-size="16">v1.13.1</text>
 </svg>

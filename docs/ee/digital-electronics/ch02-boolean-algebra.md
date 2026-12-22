@@ -105,5 +105,17 @@
 
 ### 2.4.3 用卡诺图化简指定小题
 
-- **(2)** 原式 $ABCD+D(B\overline CD)+(\overline A+\overline C)\overline B\,\overline D+\overline A\overline{(\overline B+C)}$。第一项的 $B$ 和第二项括号内的 $B$ 在原题均为双重反相，已还原。展开后填 $1$ 的编号为 $0,2,4,5,8,13,15$。圈 $(0,2),(0,8),(4,5),(13,15)$，得 $\overline A\,\overline B\,\overline D+\overline B\,\overline C\,\overline D+\overline A B\overline C+ABD$。
+- **(2)** 扫描版上方横线略有偏移，按以下原式的反变量及括号范围读取。利用幂等律、分配律和德摩根律展开。
+
+  $$
+  \begin{aligned}
+  L&=A\overline BCD+D(\overline B\,\overline CD)\\
+   &\quad+(A+C)B\overline D+\overline A\overline{(\overline B+C)}\\
+   &=A\overline BCD+\overline B\,\overline CD+AB\overline D\\
+   &\quad+BC\overline D+\overline AB\overline C\\
+   &=\sum m(1,4,5,6,9,11,12,14)
+  \end{aligned}
+  $$
+
+  按 $AB$ 行、$CD$ 列的格雷码顺序 $00,01,11,10$ 填图。圈 $(4,6,12,14)$（跨左右边）得 $B\overline D$，圈 $(9,11)$ 得 $A\overline BD$，圈 $(1,5)$ 得 $\overline A\,\overline CD$。三圈覆盖全部为 $1$ 的格，最简与或式为 $L=B\overline D+A\overline BD+\overline A\,\overline CD$。
 - **(4)** 已知 $L=\sum m(0,4,6,13,14,15)+\sum d(1,2,3,5,7,9,10,11)$。仅编号 $8,12$ 是必为 $0$ 的格。将 $0$ 至 $7$ 圈为 $\overline A$，将 $2,3,6,7,10,11,14,15$ 圈为 $C$，将全部奇数编号圈为 $D$。故 $L=\overline A+C+D$。
