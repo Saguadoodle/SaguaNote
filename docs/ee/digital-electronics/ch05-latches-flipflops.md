@@ -1,32 +1,65 @@
 # 第 5 章 锁存器和触发器
 
-锁存器和触发器可保存一位状态。两个反相环节首尾相连构成正反馈，$Q=1$、$\overline Q=0$ 和 $Q=0$、$\overline Q=1$ 可以各自维持。控制输入决定何时将电路从一个稳定状态切换到另一状态。以下用 $Q$ 表示旧状态，用 $Q^+$ 表示动作后的状态。
+$Q^n$ 为现态，$Q^{n+1}$ 为次态。
+锁存器对电平敏感，触发器在有效时钟沿更新状态（非有效沿保持）。
 
-## 基本 SR 锁存器
+## 1. RS 锁存器
 
-SR 即置位（Set）与复位（Reset）。交叉耦合的两个或非门满足 $Q=\overline{R+\overline Q}$、$\overline Q=\overline{S+Q}$，故任一有效复位会把 $Q$ 拉低。与非结构输入为低有效，需要按引脚有效电平解释。
+### 电路图
 
-| 功能 | 或非门 $SR$ | 与非门低有效输入 $\overline S\,\overline R$ | $Q^+$ |
-| --- | --- | --- | --- |
-| 保持 | 00 | 11 | $Q$ |
-| 置位 | 10 | 01 | 1 |
-| 复位 | 01 | 10 | 0 |
-| 禁止 | 11，两输出均为 0 | 00，两输出均为 1 | 同时撤销时，最终状态由内部先后决定 |
+![或非门高有效、与非门低有效 RS 锁存器及逻辑符号](/images/digital-electronics/ch05/circuit-rs-latch.png)
 
-由保持、置位、复位三行得到高有效方程 $Q^+=S+\overline RQ$，约束 $SR=0$。低有效方程写为 $Q^+=(1-s)+rQ$，其中 $s,r$ 是低有效引脚的实际逻辑电平，约束 $s+r=1$（布尔或）。禁止输入使两个输出失去互补性，同时释放时存在恢复先后差异和亚稳态风险。
+置位端 S 与复位端 R 控制交叉耦合门的正反馈。输入端的小圆表示低有效。
 
 <figure>
 
 ![或非锁存器的置位、复位与保持波形](/images/digital-electronics/ch05/rs-waveforms.png)
 
-<figcaption>图 5-1　基本 SR 锁存器的工作波形。来源 第 5 章课件 PDF p.15。</figcaption>
+<figcaption>图 5-1　基本 RS 锁存器的工作波形。来源 第 5 章课件 PDF p.15。</figcaption>
 </figure>
 
-[第 5 章课件 p.5–24](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.1–5.2](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+### 特性表
 
-## 门控锁存器、主从结构与边沿触发
+| 或非门 $SR$ | 与非门 $\overline S\,\overline R$ | $Q^n=0$ 时 $Q^{n+1}$ | $Q^n=1$ 时 $Q^{n+1}$ | 功能 |
+| --- | --- | --- | --- | --- |
+| 00 | 11 | 0 | 1 | 保持 |
+| 01 | 10 | 0 | 0 | 复位 |
+| 10 | 01 | 1 | 1 | 置位 |
+| 11 | 00 | 禁止 | 禁止 | 两输出同值 |
 
-门控 SR 用使能 $E$ 对置位及复位输入作门控。对于高有效结构，两个反馈门看到的是 $ES$ 和 $ER$。当 $E=0$ 时保持，当 $E=1$ 时执行 SR 功能。令 $S=D,R=\overline D$ 可构成 D 锁存器，两个请求不会同时有效。高有效 D 锁存器在 $E=1$ 时透明（输出跟随输入），在 $E=0$ 时保持，因此 $Q^+=ED+\overline EQ$。
+禁止组合下，或非门两输出均为 0，与非门两输出均为 1；同时撤销输入后次态不定。
+
+### 状态方程
+
+或非门（高有效）
+
+$$
+Q^{n+1}=S+\overline{R}\,Q^n,\qquad SR=0
+$$
+
+与非门（低有效）
+
+$$
+Q^{n+1}=\overline{\overline{S}}+\overline{R}\,Q^n,\qquad \overline{S}+\overline{R}=1
+$$
+
+门控 RS 锁存器以 $E$ 为高有效使能，$Q^{n+1}=ES+\overline{ER}\,Q^n$，约束 $E\cdot SR=0$。
+
+### 状态转换图
+
+![或非门 RS 锁存器的合法状态转换图](/images/digital-electronics/ch05/state-sr-nor.png)
+
+![与非门 RS 锁存器的合法状态转换图](/images/digital-electronics/ch05/state-sr-nand.png)
+
+参考：[第 5 章课件 PDF p.5–24](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.1–5.2](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+
+## 2. D 锁存器
+
+### 电路图
+
+![与非门门控 D 锁存器和逻辑符号](/images/digital-electronics/ch05/circuit-d-latch.png)
+
+令 RS 的置位与复位请求分别为 $ED$ 和 $E\overline D$，两者不会同时有效。同名端为同一电气网络。
 
 <figure>
 
@@ -35,7 +68,67 @@ SR 即置位（Set）与复位（Reset）。交叉耦合的两个或非门满足
 <figcaption>图 5-2　D 锁存器的电路和工作波形。来源 第 5 章课件 PDF p.28。</figcaption>
 </figure>
 
-下图的主从 D 触发器在 $CP=0$ 时主锁存器透明、从锁存器保持。$CP$ 上升时，主锁存器关断，从锁存器打开并输出主级末值。此结构实现上升沿触发。将两级的有效时钟相位互换可得到下降沿触发。三角形表示边沿触发，三角形前小圆表示下降沿。只有小圆而无三角形的门控符号表示低电平使能。
+### 特性表
+
+| $E$ | $D$ | $Q^n=0$ 时 $Q^{n+1}$ | $Q^n=1$ 时 $Q^{n+1}$ | 功能 |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | 1 | 保持 |
+| 0 | 1 | 0 | 1 | 保持 |
+| 1 | 0 | 0 | 0 | 复位 |
+| 1 | 1 | 1 | 1 | 置位 |
+
+### 状态方程
+
+$$
+Q^{n+1}=ED+\overline E\,Q^n
+$$
+
+$E=1$ 时透明，输出跟随 $D$；$E=0$ 时保持。
+
+### 状态转换图
+
+![D 锁存器两状态转换图](/images/digital-electronics/ch05/state-d-latch.png)
+
+参考：[第 5 章课件 PDF p.25–33](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.3](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+
+## 3. RS 触发器
+
+### 电路图
+
+![两级门控 RS 主从触发器及下降沿逻辑符号](/images/digital-electronics/ch05/circuit-rs-ff.png)
+
+主级在 $CP=1$ 时接收输入，从级在 $CP=0$ 时接收主级状态。同名端相连，$M,\overline M$ 为主级输出。下降沿更新外部输出；主从结构可能在主级透明期间捕获输入脉冲，使用下表时应保持有效输入稳定。
+
+### 特性表
+
+在有效时钟沿且满足输入约束时：
+
+| $S$ | $R$ | $Q^n=0$ 时 $Q^{n+1}$ | $Q^n=1$ 时 $Q^{n+1}$ | 功能 |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | 1 | 保持 |
+| 0 | 1 | 0 | 0 | 复位 |
+| 1 | 0 | 1 | 1 | 置位 |
+| 1 | 1 | 禁止 | 禁止 | 非法 |
+
+### 状态方程
+
+$$
+Q^{n+1}=S+\overline R\,Q^n,\qquad SR=0
+$$
+
+### 状态转换图
+
+![RS 触发器有效沿的状态转换图](/images/digital-electronics/ch05/state-sr-ff.png)
+
+参考：[第 5 章课件 PDF p.35–37、59](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.3–5.4](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+
+## 4. D 触发器
+
+### 电路图
+
+![六与非门维持阻塞型正边沿 D 触发器及逻辑符号](/images/digital-electronics/ch05/circuit-d-ff.png)
+
+同名内部端 $A,B,C,F$ 相连。$CP=0$ 时 $B=C=1$，输出保持；上升沿时 $D=1$ 使 $B=0$（置位），$D=0$ 使 $C=0$（复位），反馈在高电平期间维持该状态。
 
 <figure>
 
@@ -44,33 +137,109 @@ SR 即置位（Set）与复位（Reset）。交叉耦合的两个或非门满足
 <figcaption>图 5-3　主从 D 触发器。来源 第 5 章课件 PDF p.35。</figcaption>
 </figure>
 
-建立时间 $t_{su}$ 和保持时间 $t_h$ 规定采样沿前后数据须稳定的区间。满足这些条件后，输出仍需经过时钟到输出延迟 $t_{CQ}$ 才稳定。异步置位和清零优先于时钟和数据。以低有效 $\overline{\mathrm{PRE}},\overline{\mathrm{CLR}}$ 为例，分别单独拉低可置位或清零，通常保持两端为高；同时有效的行为按具体器件功能表判断。释放异步控制还要满足恢复和移除时间。
+### 特性表
 
-[第 5 章课件 p.25–52](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.3–5.4](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+| $D$ | $Q^n=0$ 时 $Q^{n+1}$ | $Q^n=1$ 时 $Q^{n+1}$ | 功能 |
+| --- | --- | --- | --- |
+| 0 | 0 | 0 | 复位 |
+| 1 | 1 | 1 | 置位 |
 
-## 特性方程、状态转换与激励表
+### 状态方程
 
-边沿触发的特性方程只在有效沿应用。JK 按当前状态分两种：$Q=0$ 时 $Q^+=J$，$Q=1$ 时 $Q^+=\overline K$，展开即 $Q^+=J\overline Q+\overline KQ$。若将 $J=K=T$，得 $Q^+=T\oplus Q$。T 接高时每个时钟沿翻转，输出频率是同类时钟沿频率的一半。
+$$
+Q^{n+1}=D
+$$
 
-| 类型 | 特性方程 | 保持 | 置 0 | 置 1 | 翻转 |
-| --- | --- | --- | --- | --- | --- |
-| 高有效 SR | $S+\overline RQ$，$SR=0$ | $SR=00$ | 01 | 10 | 取决于现态 |
-| D | $D$ | 令 $D=Q$ | $D=0$ | $D=1$ | 令 $D=\overline Q$ |
-| JK | $J\overline Q+\overline KQ$ | $JK=00$ | 01 | 10 | 11 |
-| T | $T\oplus Q$ | $T=0$ | 取决于现态 | 取决于现态 | $T=1$ |
+有效沿前的建立时间 $t_{su}$ 与沿后的保持时间 $t_h$ 内，数据须稳定；输出经过时钟到输出延迟 $t_{CQ}$ 后稳定。异步置位、清零优先于时钟及数据，通常低有效引脚分别单独拉低可置位、清零，同时有效时按具体器件功能表判断。
 
-状态转换图有两个节点 $0$ 和 $1$。每一行代表一条箭头，表内给出产生该箭头的控制输入。$\times$ 表示可任意取值，SR 的禁止组合不在表中。
+### 状态转换图
 
-| 转换箭头 | $SR$ | $D$ | $JK$ | $T$ |
+![D 触发器有效沿的状态转换图](/images/digital-electronics/ch05/state-d-ff.png)
+
+参考：[第 5 章课件 PDF p.34–52、54](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.4](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+
+## 5. JK 触发器
+
+### 电路图
+
+![边沿 D 触发器与组合反馈实现 JK 触发器及逻辑符号](/images/digital-electronics/ch05/circuit-jk-ff.png)
+
+两个与门及或门构成 $D=J\overline{Q^n}+\overline KQ^n$，同名输出反馈至组合逻辑。
+
+### 特性表
+
+| $J$ | $K$ | $Q^n=0$ 时 $Q^{n+1}$ | $Q^n=1$ 时 $Q^{n+1}$ | 功能 |
 | --- | --- | --- | --- | --- |
-| $0\to0$ | $0\times$ | 0 | $0\times$ | 0 |
-| $0\to1$ | 10 | 1 | $1\times$ | 1 |
-| $1\to0$ | 01 | 0 | $\times1$ | 1 |
-| $1\to1$ | $\times0$ | 1 | $\times0$ | 0 |
+| 0 | 0 | 0 | 1 | 保持 |
+| 0 | 1 | 0 | 0 | 复位 |
+| 1 | 0 | 1 | 1 | 置位 |
+| 1 | 1 | 1 | 0 | 翻转 |
 
-例如用 D 器件模拟 JK 功能，因为 $Q^+=D$，在 D 端接组合函数 $J\overline Q+\overline KQ$ 即可。若 $JK$ 依次为 `10、00、11、01`，初值 0，则四个有效沿后的 $Q$ 为 `1、1、0、0`。
+### 状态方程
 
-[第 5 章课件 p.53–64](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.5](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+$$
+Q^{n+1}=J\overline{Q^n}+\overline K\,Q^n
+$$
+
+有效沿采样，$JK=11$ 合法。
+
+### 状态转换图
+
+![JK 触发器有效沿的状态转换图](/images/digital-electronics/ch05/state-jk-ff.png)
+
+参考：[第 5 章课件 PDF p.55–56、61](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.5](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+
+## 6. T 触发器
+
+### 电路图
+
+![JK 输入短接及 D 触发器异或反馈实现 T 触发器和逻辑符号](/images/digital-electronics/ch05/circuit-t-ff.png)
+
+令 $J=K=T$，或在 D 触发器输入端接异或反馈 $D=T\oplus Q^n$。
+
+### 特性表
+
+| $T$ | $Q^n=0$ 时 $Q^{n+1}$ | $Q^n=1$ 时 $Q^{n+1}$ | 功能 |
+| --- | --- | --- | --- |
+| 0 | 0 | 1 | 保持 |
+| 1 | 1 | 0 | 翻转 |
+
+### 状态方程
+
+$$
+Q^{n+1}=T\overline{Q^n}+\overline T\,Q^n=T\oplus Q^n
+$$
+
+$T=1$ 即 $T'$ 触发器，$Q^{n+1}=\overline{Q^n}$，每个有效沿翻转一次，实现二分频。
+
+### 状态转换图
+
+![T 触发器有效沿的状态转换图](/images/digital-electronics/ch05/state-t-ff.png)
+
+参考：[第 5 章课件 PDF p.57–58、62–63](https://drive.google.com/file/d/11YGgVCZkKEqVUvMJiGVnT2J9yTJXq7TC/view) · [《电子技术基础（数字部分）》第 7 版 §5.5](https://drive.google.com/file/d/1EO2OOosN7oFGEaCKpvSTPF8LhVWSCbDb/view)
+
+## 六大器件速查与激励总表
+
+| 器件 | 状态方程 $Q^{n+1}$ | 约束或条件 |
+| --- | --- | --- |
+| RS 锁存器（或非） | $S+\overline R\,Q^n$ | $SR=0$ |
+| RS 锁存器（与非） | $\overline{\overline S}+\overline R\,Q^n$ | $\overline S+\overline R=1$ |
+| D 锁存器 | $ED+\overline E\,Q^n$ | 高电平透明 |
+| RS 触发器 | $S+\overline R\,Q^n$ | $SR=0$，有效沿 |
+| D 触发器 | $D$ | 有效沿 |
+| JK 触发器 | $J\overline{Q^n}+\overline K\,Q^n$ | 有效沿 |
+| T 触发器 | $T\oplus Q^n$ | 有效沿 |
+
+激励表由现态和次态反求输入。$\times$ 表示任意值。高有效 RS 锁存器与 RS 触发器共用 $SR$ 列，低有效 RS 锁存器用 $\overline S\,\overline R$ 列，D 锁存器用 $ED$ 列，其余三种触发器分别用 $D$、$JK$、$T$ 列。
+
+| $Q^n\to Q^{n+1}$ | $SR$ | $\overline S\,\overline R$ | $ED$ | $D$ | $JK$ | $T$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $0\to0$ | $0\times$ | $1\times$ | $0\times,10$ | 0 | $0\times$ | 0 |
+| $0\to1$ | 10 | 01 | 11 | 1 | $1\times$ | 1 |
+| $1\to0$ | 01 | 10 | 10 | 0 | $\times1$ | 1 |
+| $1\to1$ | $\times0$ | $\times1$ | $0\times,11$ | 1 | $\times0$ | 0 |
+
+器件转换时令原器件的状态方程等于目标次态即可，例如 D 转 JK 令 $D=J\overline{Q^n}+\overline KQ^n$。
 
 ## 本章作业与解析
 
@@ -132,9 +301,9 @@ SR 即置位（Set）与复位（Reset）。交叉耦合的两个或非门满足
 
 | 图 | 接线与代入 | 初始及每次下降沿后的输出 |
 | --- | --- | --- |
-| (a) | $J=1,K=\overline Q$，所以 $Q^+=\overline Q+Q=1$ | 0,1,1,1,1,1 |
-| (b) | $J=Q,K=1$，所以 $Q^+=Q\overline Q=0$ | 0,0,0,0,0,0 |
-| (c) | $J=\overline Q,K=Q$，所以 $Q^+=\overline Q$ | 0,1,0,1,0,1 |
-| (d) | $T=\overline Q$，所以 $Q^+=\overline Q\oplus Q=1$ | 0,1,1,1,1,1 |
+| (a) | $J=1,K=\overline{Q^n}$，所以 $Q^{n+1}=\overline{Q^n}+Q^n=1$ | 0,1,1,1,1,1 |
+| (b) | $J=Q^n,K=1$，所以 $Q^{n+1}=Q^n\overline{Q^n}=0$ | 0,0,0,0,0,0 |
+| (c) | $J=\overline{Q^n},K=Q^n$，所以 $Q^{n+1}=\overline{Q^n}$ | 0,1,0,1,0,1 |
+| (d) | $T=\overline{Q^n}$，所以 $Q^{n+1}=\overline{Q^n}\oplus Q^n=1$ | 0,1,1,1,1,1 |
 
 ![题 5.5.8 的四个触发器输出波形](/images/digital-electronics/ch05/solution-5-5-8.png)
