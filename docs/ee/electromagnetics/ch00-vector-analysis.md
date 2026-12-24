@@ -1,20 +1,42 @@
 # 第 0 章 绪论与矢量分析
 
-> 本章建立通量、环量与势函数的计算工具。先依据对称性选坐标，再依据积分区域选微元。[课件《绪论与矢量分析》 · PDF 第 2–45 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=2) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 284–292 页（附录一，印刷页 274–282）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=284)
+> [课件《绪论与矢量分析》 · PDF 第 2–45 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=2) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 284–292 页（附录一，印刷页 274–282）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=284)
 
-## 0.1 场与正交坐标
+## 1. 场的定义
 
-标量场 $u(\mathbf r,t)$ 在每个时空点取一个数，例如电位；矢量场 $\mathbf F(\mathbf r,t)$ 还需指定方向，例如电流密度。沿单位方向 $\mathbf n$ 的分量为 $\mathbf F\cdot\mathbf n$，法向通量由该分量决定。叉积 $\mathbf a\times\mathbf b$ 遵循右手法则，其大小等于两矢量张成的平行四边形面积。[课件《绪论与矢量分析》 · PDF 第 3–8 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=3)
+场描述物理量在空间各点、各时刻的分布。固定时刻，标量场 $u(\mathbf r,t)$ 用等值面表示相同的量值，矢量场 $\mathbf F(\mathbf r,t)$ 用矢量线的切向表示场的方向。[课件《绪论与矢量分析》 · PDF 第 3–8 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=3)
 
-若 $q_i$ 为正交坐标，<span class="hl-term">尺度因子</span> $h_i=|\partial\mathbf r/\partial q_i|$ 将坐标增量换成弧长。把位置矢量全微分，得到 $\mathrm d\boldsymbol\ell=\sum_i\mathbf e_i h_i\mathrm dq_i$。坐标面 $q_i=\text{常数}$ 上的面积元是另外两条边长之积；再乘第三条边长即得体积元。
+## 2. 场的分类
 
-| 坐标与角度 | 三个边长微元（依次） | 三个坐标面的面积微元（依次） | 体积元 |
+| 分类依据 | 类型与判据 |
+| --- | --- |
+| 物理量性质 | 标量场取数值（电位），矢量场取矢量（电场强度） |
+| 时间依赖 | 恒定场处处不随时间变化，时变场在某些位置随时间变化 |
+| 通量源 | $\nabla\cdot\mathbf F=0$ 为无源场，否则为有源场 |
+| 涡旋源 | $\nabla\times\mathbf F=\mathbf 0$ 为无旋场，否则为有旋场 |
+
+各判据独立，均在指定区域内判断。[课件《绪论与矢量分析》 · PDF 第 3–8 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=3)
+
+## 3. 三种正交坐标系
+
+圆柱径向记 $s$（部分图中记 $\rho$），球极角 $\theta$ 从 $+z$ 轴量起，方位角 $\phi$ 从 $+x$ 轴朝 $+y$ 轴量起。[课件《绪论与矢量分析》 · PDF 第 9–15 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=9)
+
+<div class="em-comparison em-coordinates">
+
+| 项目 | 直角 $(x,y,z)$ | 圆柱 $(s,\phi,z)$ | 球 $(r,\theta,\phi)$ |
 | --- | --- | --- | --- |
-| 直角 $(x,y,z)$ | $\mathrm dx,\mathrm dy,\mathrm dz$ | $\mathrm dy\,\mathrm dz,\ \mathrm dz\,\mathrm dx,\ \mathrm dx\,\mathrm dy$ | $\mathrm dx\,\mathrm dy\,\mathrm dz$ |
-| 圆柱 $(s,\phi,z)$ | $\mathrm ds,\ s\,\mathrm d\phi,\ \mathrm dz$ | $s\,\mathrm d\phi\,\mathrm dz,\ \mathrm dz\,\mathrm ds,\ s\,\mathrm ds\,\mathrm d\phi$ | $s\,\mathrm ds\,\mathrm d\phi\,\mathrm dz$ |
-| 球 $(r,\theta,\phi)$ | $\mathrm dr,\ r\,\mathrm d\theta,\ r\sin\theta\,\mathrm d\phi$ | $r^2\sin\theta\,\mathrm d\theta\,\mathrm d\phi,\ r\sin\theta\,\mathrm d\phi\,\mathrm dr,\ r\,\mathrm dr\,\mathrm d\theta$ | $r^2\sin\theta\,\mathrm dr\,\mathrm d\theta\,\mathrm d\phi$ |
+| 范围 | $x,y,z\in\mathbb R$ | $s\ge0,\ z\in\mathbb R$，$0\le\phi<2\pi$ | $r\ge0,\ 0\le\theta\le\pi$，$0\le\phi<2\pi$ |
+| 尺度因子 | $(1,1,1)$ | $(1,s,1)$ | $(1,r,r\sin\theta)$ |
+| 线元分量 | $(\mathrm dx,\mathrm dy,\mathrm dz)$ | $(\mathrm ds,s\,\mathrm d\phi,\mathrm dz)$ | $(\mathrm dr,r\,\mathrm d\theta,r\sin\theta\,\mathrm d\phi)$ |
+| 面元系数 | $(1,1,1)$ | $(s,1,s)$ | $(r^2\sin\theta,r\sin\theta,r)$ |
+| 体元 $\mathrm dV$ | $\mathrm dx\,\mathrm dy\,\mathrm dz$ | $s\,\mathrm ds\,\mathrm d\phi\,\mathrm dz$ | $r^2\sin\theta\,\mathrm dr\,\mathrm d\theta\,\mathrm d\phi$ |
+| 换算 | $x=s\cos\phi,\ y=s\sin\phi$ | $s=\sqrt{x^2+y^2}$ | $s=r\sin\theta,\ z=r\cos\theta$ |
 
-圆柱半径 $s=\sqrt{x^2+y^2}$，方位角 $\phi$ 自 $+x$ 轴朝 $+y$ 轴起算。球极角 $\theta$ 自 $+z$ 轴起算，$s=r\sin\theta$、$z=r\cos\theta$。三套基底按表中次序均为右手系。圆柱侧面法向为 $\pm\mathbf e_s$，上下底面为 $\pm\mathbf e_z$。[课件《绪论与矢量分析》 · PDF 第 9–15 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=9)
+</div>
+
+按表中基底顺序，线元 $\mathrm d\boldsymbol\ell$ 的各分量为实际边长。固定 $q_i$ 时，正向面元 $\mathrm d\mathbf S_i=\mathbf e_i h_jh_k\,\mathrm dq_j\,\mathrm dq_k$，表中系数为 $h_jh_k$，$(i,j,k)$ 循环取值。
+
+<div class="fig-grid-3">
 
 <figure>
 
@@ -37,57 +59,135 @@
 <figcaption>球坐标系的坐标面与微元。来源 <a href="https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=12">课件《绪论与矢量分析》 · PDF 第 12 页</a>。</figcaption>
 </figure>
 
-## 0.2 梯度、散度与旋度
+</div>
 
-### 梯度和方向导数
+## 4. ∇ 的含义与哈密顿算子
 
-对标量场的全微分逐项比较实际位移的分量，得 $\mathrm du=\nabla u\cdot\mathrm d\boldsymbol\ell$，故 $\nabla u=\sum_i\mathbf e_i h_i^{-1}\partial_i u$。任意单位方向 $\mathbf a$ 上的方向导数为 $\mathbf a\cdot\nabla u$，由柯西–施瓦茨不等式知其最大值为 $|\nabla u|$，达到最大时沿梯度方向。等值面内 $\mathrm du=0$，梯度非零处必垂直于等值面。静电场 $\mathbf E=-\nabla\varphi$ 沿位势下降最快的方向。[课件《绪论与矢量分析》 · PDF 第 16–21 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=16)
+哈密顿算子（又称汉密尔顿算子）具有**矢量性**与**微分性**，基矢指定方向，偏导数作用于右侧的场。[课件《绪论与矢量分析》 · PDF 第 16–21 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=16)
 
-<figure>
+<div class="hl-key hl-formula">
+
+$$
+\nabla=\mathbf e_x\frac{\partial}{\partial x}+\mathbf e_y\frac{\partial}{\partial y}+\mathbf e_z\frac{\partial}{\partial z}
+$$
+
+</div>
+
+| 运算 | 对象 | 结果 | 物理意义 |
+| --- | --- | --- | --- |
+| $\nabla u$ | 标量 | 矢量 | 最快增长方向及速率 |
+| $\nabla\cdot\mathbf F$ | 矢量 | 标量 | 净外流密度 |
+| $\nabla\times\mathbf F$ | 矢量 | 矢量 | 局部环流的轴向与强度 |
+| $\nabla^2u$ | 标量 | 标量 | 梯度场的源强 |
+
+以下 $\partial_i$ 表示对坐标 $i$ 求偏导，括号依次列出对应单位基底下的分量。参见[期末速查表](./exam-cheatsheet#正交坐标算子)。
+
+## 5. 梯度
+
+非零梯度垂直于等值面，指向增长最快的方向，模等于最大方向导数。静电场指向电位下降最快的方向。[课件《绪论与矢量分析》 · PDF 第 16–21 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=16)
+
+<div class="hl-key hl-formula">
+
+$$
+\begin{aligned}
+&\frac{\partial u}{\partial l}=\nabla u\cdot\mathbf e_l,\qquad\mathbf E=-\nabla\varphi\\
+\text{直角}\quad &\nabla u\ \leftrightarrow\ (\partial_xu,\partial_yu,\partial_zu)\\
+\text{圆柱}\quad &\nabla u\ \leftrightarrow\ (\partial_su,s^{-1}\partial_\phi u,\partial_zu)\\
+\text{球}\quad &\nabla u\ \leftrightarrow\ \left(\partial_ru,\frac{\partial_\theta u}{r},
+  \frac{\partial_\phi u}{r\sin\theta}\right)
+\end{aligned}
+$$
+
+</div>
+
+<figure class="fig-compact">
 
 ![等值面与方向导数的几何示意](/images/electromagnetics/directional-derivative.png)
 
 <figcaption>等值面与方向导数的几何示意。来源 <a href="https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=17">课件《绪论与矢量分析》 · PDF 第 17 页</a>。</figcaption>
 </figure>
 
-### 散度与高斯散度定理
+## 6. 散度与高斯定理
 
-通量 $\iint_S\mathbf F\cdot\mathrm d\mathbf S$ 衡量穿过定向曲面的净量。取包围场点的体积趋于零，净外流通量除以体积，给出 $\nabla\cdot\mathbf F$。局部正散度表征净流出，负散度表征净流入。把体积划成微小单元，相邻单元共用面的法向相反，内部通量逐对抵消。
+散度是体积趋于零时单位体积的净外流通量。正值表示源，负值表示汇，零表示局部无源。高斯定理把体内源强的积分换成闭面的外向通量。[课件《绪论与矢量分析》 · PDF 第 22–28 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=22)
 
 <div class="hl-key hl-formula">
 
 $$
-\iiint_V\nabla\cdot\mathbf F\,\mathrm dV=\iint_{\partial V}\mathbf F\cdot\mathrm d\mathbf S.
+\begin{aligned}
+&\iiint_V\nabla\cdot\mathbf F\,\mathrm dV=\iint_{\partial V}\mathbf F\cdot\mathrm d\mathbf S\\
+\text{直角}\quad &\nabla\cdot\mathbf F=\partial_xF_x+\partial_yF_y+\partial_zF_z\\
+\text{圆柱}\quad &\nabla\cdot\mathbf F=s^{-1}\partial_s(sF_s)+s^{-1}\partial_\phi F_\phi+\partial_zF_z\\
+\text{球}\quad &\nabla\cdot\mathbf F=\frac{\partial_r(r^2F_r)}{r^2}
+ +\frac{\partial_\theta(\sin\theta F_\theta)+\partial_\phi F_\phi}{r\sin\theta}
+\end{aligned}
 $$
 
 </div>
 
-在正交坐标单元的两对面上分别累加流出和流入，再除以 $h_1h_2h_3\,\mathrm dq_1\mathrm dq_2\mathrm dq_3$，得到 $\nabla\cdot\mathbf F=\sum_i\partial_i(h_jh_k F_i)/(h_1h_2h_3)$，其中 $(i,j,k)$ 循环取值。用闭面时取外法向。场在内部有奇点时，先挖去小邻域并保留内边界通量，或使用分布形式。[课件《绪论与矢量分析》 · PDF 第 22–28 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=22)
-
-<figure>
+<figure class="fig-compact">
 
 ![有向曲面上的通量](/images/electromagnetics/surface-flux.png)
 
 <figcaption>有向曲面上的通量。来源 <a href="https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=22">课件《绪论与矢量分析》 · PDF 第 22 页</a>。</figcaption>
 </figure>
 
-<figure>
+<figure class="fig-compact-wide">
 
 ![正散度、负散度与零散度的局部流动](/images/electromagnetics/divergence-sources.png)
 
 <figcaption>正散度、负散度与零散度的局部流动。来源 <a href="https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=26">课件《绪论与矢量分析》 · PDF 第 26 页</a>。</figcaption>
 </figure>
 
-### 旋度与斯托克斯定理
+## 7. 旋度与斯托克斯定理
 
-沿曲面边界的环量是 $\oint_{\partial S}\mathbf F\cdot\mathrm d\boldsymbol\ell$。微小回路的环量除以面积给出 $\nabla\times\mathbf F$ 在该面法向的分量。绕坐标面四边积分并取极限，得 $(\nabla\times\mathbf F)_i=[\partial_j(h_kF_k)-\partial_k(h_jF_j)]/(h_jh_k)$。把小面片的环量相加，共边因方向相反而抵消。[课件《绪论与矢量分析》 · PDF 第 29–36 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=29)
+旋度的法向分量是微小回路的环量与面积之比的极限，其模为最大环流密度。右手四指沿边界绕行，拇指指向正法向。[课件《绪论与矢量分析》 · PDF 第 29–36 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=29)
+
+<div class="hl-key hl-formula">
 
 $$
-\oint_{\partial S}\mathbf F\cdot\mathrm d\boldsymbol\ell
-=\iint_S(\nabla\times\mathbf F)\cdot\mathrm d\mathbf S .
+\oint_{\partial S}\mathbf F\cdot\mathrm d\boldsymbol\ell=\iint_S(\nabla\times\mathbf F)\cdot\mathrm d\mathbf S
 $$
 
-<span class="hl-warn">路径与法向须成右手关系</span>。在去掉 $z$ 轴的空间内，$\mathbf e_\phi/s$ 局部无旋，但环绕 $z$ 轴一周的积分为 $2\pi$，因为跨越该环路的圆盘含奇轴。引入整体单值势之前需核对区域拓扑。
+$$
+\nabla\times\mathbf F=\begin{vmatrix}\mathbf e_x&\mathbf e_y&\mathbf e_z\\\partial_x&\partial_y&\partial_z\\F_x&F_y&F_z\end{vmatrix}
+$$
+
+</div>
+
+记 $\mathbf C=\nabla\times\mathbf F$，按各坐标系依次取分量。
+
+**直角坐标**
+
+$$
+\begin{aligned}
+C_x&=\partial_yF_z-\partial_zF_y,\\
+C_y&=\partial_zF_x-\partial_xF_z,\\
+C_z&=\partial_xF_y-\partial_yF_x
+\end{aligned}
+$$
+
+**圆柱坐标**
+
+$$
+\begin{aligned}
+C_s&=s^{-1}\partial_\phi F_z-\partial_zF_\phi,\\
+C_\phi&=\partial_zF_s-\partial_sF_z,\\
+C_z&=s^{-1}[\partial_s(sF_\phi)-\partial_\phi F_s]
+\end{aligned}
+$$
+
+**球坐标**
+
+$$
+\begin{aligned}
+C_r&=\frac{\partial_\theta(\sin\theta F_\phi)-\partial_\phi F_\theta}{r\sin\theta},\\
+C_\theta&=\frac{(\partial_\phi F_r)/\sin\theta-\partial_r(rF_\phi)}{r},\\
+C_\phi&=\frac{\partial_r(rF_\theta)-\partial_\theta F_r}{r}
+\end{aligned}
+$$
+
+<div class="fig-grid-2">
 
 <figure>
 
@@ -103,15 +203,46 @@ $$
 <figcaption>斯托克斯定理中的曲面分割。来源 <a href="https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=36">课件《绪论与矢量分析》 · PDF 第 36 页</a>。</figcaption>
 </figure>
 
-## 0.3 拉普拉斯算子与场的确定
+</div>
 
-将梯度代入散度可得 $\nabla^2u=\nabla\cdot\nabla u$。三坐标系的显式算子见[期末速查表](./exam-cheatsheet#正交坐标算子)。在曲线坐标系中，基矢随位置变化，矢量拉普拉斯量可用 $\nabla(\nabla\cdot\mathbf F)-\nabla\times(\nabla\times\mathbf F)$ 计算。理想平滑场满足
-$\nabla\times\nabla u=\mathbf0$、$\nabla\cdot(\nabla\times\mathbf F)=0$；两式都来自混合偏导可交换。另有
-$\nabla\cdot(\mathbf A\times\mathbf B)=\mathbf B\cdot(\nabla\times\mathbf A)-\mathbf A\cdot(\nabla\times\mathbf B)$，可用于推导坡印亭定理。[课件《绪论与矢量分析》 · PDF 第 34–41 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=34)
+## 8. 亥姆霍兹定理
 
-<span class="hl-term">亥姆霍兹分解</span>将场写成 $-\nabla u+\nabla\times\mathbf A$。例如全空间充分光滑且在无穷远足够衰减时，$u$ 和 $\mathbf A$ 可分别由散度与旋度作 $1/(4\pi|\mathbf r-\mathbf r'|)$ 核的体积分。有限域还须给出适当边界与拓扑信息，否则可加入散度、旋度都为零的场，例如常矢量，单靠局部源信息无法确定原场。[课件《绪论与矢量分析》 · PDF 第 37–41 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=37) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 284–292 页（附录一，印刷页 274–282）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=284)
+在单连通有界光滑区域内，给定充分光滑矢量场的散度、旋度与边界法向分量即可唯一确定该场。[课件《绪论与矢量分析》 · PDF 第 37–41 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=37)
 
-## 本章作业与解析
+全空间中充分光滑且在无穷远足够快衰减的场可分解为无旋部分与无散部分。下列恒等式要求二阶偏导连续。[课件《绪论与矢量分析》 · PDF 第 34–41 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=34)
+
+<div class="hl-key hl-formula">
+
+$$
+\begin{gathered}
+\mathbf F=-\nabla u+\nabla\times\mathbf A\\
+\nabla\times(\nabla u)=\mathbf 0,\quad\nabla\cdot(\nabla\times\mathbf A)=0\\
+\nabla^2u=\nabla\cdot(\nabla u)
+\end{gathered}
+$$
+
+</div>
+
+## 9. 麦克斯韦方程组与矢量分析的关系
+
+按亥姆霍兹定理，求 $\mathbf E,\mathbf B$ 需要确定各自的散度、旋度和边界条件；在均匀线性各向同性介质中，可用常数关系 $\mathbf D=\varepsilon\mathbf E$、$\mathbf B=\mu\mathbf H$ 换算。[课件《时变电磁场》 · PDF 第 19–21 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=19)
+
+对固定区域，散度用高斯定理转为闭面通量，旋度用斯托克斯定理转为边界环量。$\rho_{\mathrm f}$ 和 $\mathbf J$ 分别为自由电荷密度和自由电流密度。
+
+<div class="em-comparison em-maxwell">
+
+| 微分形式 | 积分形式 | 场源 |
+| --- | --- | --- |
+| $\nabla\cdot\mathbf D=\rho_{\mathrm f}$ | $\iint_{\partial V}\mathbf D\cdot\mathrm d\mathbf S=\iiint_V\rho_{\mathrm f}\,\mathrm dV$ | 自由电荷产生电位移通量 |
+| $\nabla\cdot\mathbf B=0$ | $\iint_{\partial V}\mathbf B\cdot\mathrm d\mathbf S=0$ | 磁通无源 |
+| $\nabla\times\mathbf E=-\partial_t\mathbf B$ | $\oint_{\partial S}\mathbf E\cdot\mathrm d\boldsymbol\ell=-\frac{\mathrm d}{\mathrm dt}\iint_S\mathbf B\cdot\mathrm d\mathbf S$ | 磁通变化激发感应电场 |
+| $\nabla\times\mathbf H=\mathbf J+\partial_t\mathbf D$ | $\oint_{\partial S}\mathbf H\cdot\mathrm d\boldsymbol\ell=\iint_S(\mathbf J+\partial_t\mathbf D)\cdot\mathrm d\mathbf S$ | 自由电流与位移电流激发磁场 |
+
+</div>
+
+---
+
+**本章作业与解析**
 
 ### 0-A 球面的通量
 
@@ -126,7 +257,7 @@ $\nabla\cdot(\mathbf A\times\mathbf B)=\mathbf B\cdot(\nabla\times\mathbf A)-\ma
 
 ### 0-B 以两种方式计算环量
 
-设 $\mathbf F=\Omega(-y\mathbf e_x+x\mathbf e_y)$，沿 $z=0$ 内半径为 $a$ 的圆，按从 $+z$ 方向看逆时针一周，求环量。依据 [课件《绪论与矢量分析》 · PDF 第 30–36 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=30) 设置。
+设 $\mathbf F=\Omega(-y\mathbf e_x+x\mathbf e_y)$，沿 $z=0$ 平面内以原点为圆心、半径为 $a$ 的圆周，按从 $+z$ 方向看逆时针一周，求环量。依据 [课件《绪论与矢量分析》 · PDF 第 30–36 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=30) 设置。
 
 <details>
 <summary>展开推导</summary>

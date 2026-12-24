@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://saguadoodle.github.io/SaguaNote/"><img alt="GitHub Pages 在线站" src="https://img.shields.io/badge/GitHub%20Pages-在线站-526840?labelColor=37483E&amp;style=flat"></a>
-  <a href="CHANGELOG.md"><img alt="版本 v1.13.2" src="https://img.shields.io/badge/Version-v1.13.2-796334?labelColor=37483E&amp;style=flat"></a>
+  <a href="CHANGELOG.md"><img alt="版本 v1.13.3" src="https://img.shields.io/badge/Version-v1.13.3-796334?labelColor=37483E&amp;style=flat"></a>
   <a href="https://github.com/Saguadoodle/SaguaNote/actions/workflows/deploy.yml"><img alt="GitHub Actions 部署状态" src="https://github.com/Saguadoodle/SaguaNote/actions/workflows/deploy.yml/badge.svg?branch=main"></a>
   <a href="package.json"><img alt="VitePress 与 MathJax 3" src="https://img.shields.io/badge/VitePress-MathJax%203-416961?labelColor=37483E&amp;style=flat"></a>
   <img alt="知识库规模 97 篇文档与 395 张配图" src="https://img.shields.io/badge/知识库-97%20页%20%2F%20395%20图-6F5A70?labelColor=37483E&amp;style=flat">

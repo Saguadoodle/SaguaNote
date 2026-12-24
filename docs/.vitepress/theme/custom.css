@@ -2344,3 +2344,107 @@ mjx-container[display="true"] {
   .vp-doc table:has(a[href^="#t"]) :is(th, td):nth-child(4) { min-width: 165px; }
   .vp-doc table:has(a[href^="#t"]) :is(th, td):nth-child(5) { min-width: 90px; }
 }
+
+.vp-doc :is(.fig-grid-3, .fig-grid-2) {
+  display: grid;
+  grid-template-columns: repeat(var(--figure-columns), minmax(0, 1fr));
+  gap: 12px;
+  margin: 1.5rem auto;
+}
+
+.vp-doc .fig-grid-3 {
+  --figure-columns: 3;
+  --figure-height: 280px;
+}
+
+.vp-doc .fig-grid-2 {
+  --figure-columns: 2;
+  --figure-height: 230px;
+}
+
+.vp-doc :is(.fig-grid-3, .fig-grid-2) figure {
+  margin: 0;
+}
+
+.vp-doc :is(figure.fig-compact, figure.fig-compact-wide, .fig-grid-3 figure, .fig-grid-2 figure) {
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+  text-align: center;
+}
+
+.vp-doc :is(figure.fig-compact, figure.fig-compact-wide, .fig-grid-3 figure, .fig-grid-2 figure) img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: var(--figure-height);
+  object-fit: contain;
+  margin: auto;
+}
+
+.vp-doc figure.fig-compact img {
+  max-width: min(100%, 340px);
+  max-height: min(260px, var(--figure-height, 260px));
+}
+
+.vp-doc figure.fig-compact-wide img {
+  max-width: min(100%, 520px);
+  max-height: 170px;
+}
+
+@media screen and (max-width: 640px) {
+  .vp-doc :is(.fig-grid-3, .fig-grid-2, figure.fig-compact) {
+    --figure-columns: 1;
+    --figure-height: 240px;
+  }
+}
+
+@media print {
+  .vp-doc :is(.fig-grid-3, .fig-grid-2, figure.fig-compact, figure.fig-compact-wide) {
+    --figure-height: 50mm;
+    break-inside: avoid;
+    background: white;
+  }
+}
+
+.vp-doc:has(.em-coordinates) .hl-formula mjx-container[display="true"] > svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 640px) {
+  .vp-doc .em-comparison :is(table, tbody, tr, td, th) {
+    display: block;
+    width: 100%;
+  }
+
+  .vp-doc .em-comparison thead {
+    display: none;
+  }
+
+  .vp-doc .em-comparison td {
+    padding: 6px 10px;
+    border: none;
+  }
+
+  .vp-doc .em-comparison td::before {
+    display: block;
+    font-weight: 600;
+    color: var(--vp-c-text-2);
+    font-size: 0.85em;
+  }
+
+  .vp-doc .em-coordinates td:first-child {
+    background: var(--vp-c-bg-soft);
+    font-weight: bold;
+  }
+
+  .vp-doc .em-coordinates td:nth-child(2)::before { content: "直角坐标"; }
+  .vp-doc .em-coordinates td:nth-child(3)::before { content: "圆柱坐标"; }
+  .vp-doc .em-coordinates td:nth-child(4)::before { content: "球坐标"; }
+  .vp-doc .em-maxwell td:first-child::before { content: "微分形式"; }
+  .vp-doc .em-maxwell td:nth-child(2)::before { content: "积分形式"; }
+  .vp-doc .em-maxwell td:nth-child(3)::before { content: "场源"; }
+}
