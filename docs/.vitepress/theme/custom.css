@@ -2448,3 +2448,10 @@ mjx-container[display="true"] {
   .vp-doc .em-maxwell td:nth-child(2)::before { content: "积分形式"; }
   .vp-doc .em-maxwell td:nth-child(3)::before { content: "场源"; }
 }
+
+@media screen and (max-width: 640px) {
+  .vp-doc table:has(a[href*="ch-1-calculus-foundation"]) :is(td, th) {
+    padding: 6px;
+    overflow-wrap: anywhere;
+  }
+}

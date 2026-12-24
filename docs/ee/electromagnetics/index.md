@@ -2,12 +2,13 @@
 
 > 以第 0–4 章授课课件为主线，以杨尔滨、杨欢红、刘蓉晖《工程电磁场基础与应用（第 2 版）》补充推导。期末题型与复习顺序参考习题课和 2023 总复习。[教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 8–10 页（教材目录）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=8) · [《2023 电磁场总复习》 · 总复习](https://drive.google.com/file/d/1WeAYTJEux5ljKMoS3iuYronI2gy0FDEz/view) · [《工程电磁场课程教学习题课》 · 习题课](https://drive.google.com/file/d/1oSqJivkKcnB2byF-xq6qpOUUIR434m4m/view)
 
-工程电磁场从场的局部关系和边界条件出发，计算导体、介质中的电位、电流和磁通，并由场得到电容、电导、电感、受力与功率。建议先用第 0 章统一坐标和方向约定，再按静电、稳恒传导、稳恒磁场、时变耦合的次序学习。期末复习可先做计算题，再用速查表核对公式的适用条件和参考方向。
+工程电磁场从场的局部关系和边界条件出发，计算导体、介质中的电位、电流和磁通，并由场得到电容、电导、电感、受力与功率。可先用第 -1 章夯实多重积分基础，再用第 0 章统一坐标和方向约定，再按静电、稳恒传导、稳恒磁场、时变耦合的次序学习。期末复习可先做计算题，再用速查表核对公式的适用条件和参考方向。
 
 ## 章节与资料索引
 
 | 页面 | 学习内容 | 对应资料 |
 | --- | --- | --- |
+| [第 -1 章 高等数学基础](./ch-1-calculus-foundation) | 多重积分、环量与通量 | [课件《绪论与矢量分析》 · PDF 第 9–15 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=9) |
 | [第 0 章 绪论与矢量分析](./ch00-vector-analysis) | 坐标微元、场的微分算子与积分定理 | [课件《绪论与矢量分析》 · PDF 第 8–45 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=8) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 284–292 页（附录一，印刷页 274–282）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=284) |
 | [第 1 章 静电场](./ch01-electrostatics) | 高斯面、介质界面、镜像、电轴、电容和力 | [课件《静电场（一）》 · PDF 第 3–79 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=3) · [课件《静电场（二）》 · PDF 第 1–54 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=1) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 11–83 页（第 1 章，印刷页 1–73）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=11) |
 | [第 2 章 恒定电场](./ch02-steady-electric-field) | 连续性、静电比拟、漏电导及接地 | [课件《恒定电场》 · PDF 第 3–26 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=3) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 84–111 页（第 2 章，印刷页 74–101）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=84) |

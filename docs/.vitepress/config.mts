@@ -209,8 +209,9 @@ export default defineConfig({
           ]
         },
         {
-          text: '章节精要（第 0–4 章）',
+          text: '章节精要（第 -1–4 章）',
           items: [
+            { text: '第 -1 章 高等数学基础', link: '/ee/electromagnetics/ch-1-calculus-foundation' },
             { text: '第 0 章 绪论与矢量分析', link: '/ee/electromagnetics/ch00-vector-analysis' },
             { text: '第 1 章 静电场', link: '/ee/electromagnetics/ch01-electrostatics' },
             { text: '第 2 章 恒定电场', link: '/ee/electromagnetics/ch02-steady-electric-field' },

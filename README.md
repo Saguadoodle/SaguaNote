@@ -8,10 +8,10 @@
 
 <p align="center">
   <a href="https://saguadoodle.github.io/SaguaNote/"><img alt="GitHub Pages 在线站" src="https://img.shields.io/badge/GitHub%20Pages-在线站-526840?labelColor=37483E&amp;style=flat"></a>
-  <a href="CHANGELOG.md"><img alt="版本 v1.13.3" src="https://img.shields.io/badge/Version-v1.13.3-796334?labelColor=37483E&amp;style=flat"></a>
+  <a href="CHANGELOG.md"><img alt="版本 v1.14.0" src="https://img.shields.io/badge/Version-v1.14.0-796334?labelColor=37483E&amp;style=flat"></a>
   <a href="https://github.com/Saguadoodle/SaguaNote/actions/workflows/deploy.yml"><img alt="GitHub Actions 部署状态" src="https://github.com/Saguadoodle/SaguaNote/actions/workflows/deploy.yml/badge.svg?branch=main"></a>
   <a href="package.json"><img alt="VitePress 与 MathJax 3" src="https://img.shields.io/badge/VitePress-MathJax%203-416961?labelColor=37483E&amp;style=flat"></a>
-  <img alt="知识库规模 97 篇文档与 395 张配图" src="https://img.shields.io/badge/知识库-97%20页%20%2F%20395%20图-6F5A70?labelColor=37483E&amp;style=flat">
+  <img alt="知识库规模 98 篇文档与 397 张配图" src="https://img.shields.io/badge/知识库-98%20页%20%2F%20397%20图-6F5A70?labelColor=37483E&amp;style=flat">
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ SaguaNote 是一座面向课程学习、考试复习与书籍精读的个人知�
     <tr>
       <td>
         <strong>课程资料逐处溯源</strong><br>
-        以授课课件、指定教材为依据，局部配图标注出处。395 张配图中，384 张带有 240 DPI 元数据。
+        以授课课件、指定教材为依据，局部配图标注出处。397 张配图中，386 张带有 240 DPI 元数据。
       </td>
       <td>
         <strong>中文检索与折叠自测</strong><br>
@@ -77,7 +77,7 @@ SaguaNote 是一座面向课程学习、考试复习与书籍精读的个人知�
 
 ### 电气工程
 
-7 门专业课共 67 页、395 张配图。页数含各课程概览，学科总览另计。
+7 门专业课共 68 页、397 张配图。页数含各课程概览，学科总览另计。
 
 | 课程 | 学习内容 | 页数 | 配图 | 入口 |
 | --- | --- | ---: | ---: | --- |
@@ -87,7 +87,7 @@ SaguaNote 是一座面向课程学习、考试复习与书籍精读的个人知�
 | 电力电子技术 | 器件、整流、逆变与 PWM、直流斩波 | 7 | 46 | [在线](https://saguadoodle.github.io/SaguaNote/ee/power-electronics/) · [源稿](docs/ee/power-electronics/index.md) |
 | 新能源电力系统规划与运行 | 净负荷预测、电力经济、扩建规划、调度与优化 | 10 | 46 | [在线](https://saguadoodle.github.io/SaguaNote/ee/renewable-planning/) · [源稿](docs/ee/renewable-planning/index.md) |
 | 电力系统分析的计算机基础 | 网络建模、潮流、故障与稳定计算、综合自测 | 9 | 36 | [在线](https://saguadoodle.github.io/SaguaNote/ee/power-system-computing/) · [源稿](docs/ee/power-system-computing/index.md) |
-| 工程电磁场 | 矢量分析、静态与恒定场、时变场、公式速查与复习题 | 8 | 48 | [在线](https://saguadoodle.github.io/SaguaNote/ee/electromagnetics/) · [源稿](docs/ee/electromagnetics/index.md) |
+| 工程电磁场 | 多重积分、矢量分析、静态与恒定场、时变场、公式速查与复习题 | 9 | 50 | [在线](https://saguadoodle.github.io/SaguaNote/ee/electromagnetics/) · [源稿](docs/ee/electromagnetics/index.md) |
 
 ### 英语学习
 

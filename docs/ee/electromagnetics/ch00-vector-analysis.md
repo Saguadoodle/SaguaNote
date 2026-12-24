@@ -2,6 +2,8 @@
 
 > [课件《绪论与矢量分析》 · PDF 第 2–45 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=2) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 284–292 页（附录一，印刷页 274–282）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=284)
 
+> 前置微积分与多重积分工具见 [第 -1 章 高等数学基础](./ch-1-calculus-foundation)。
+
 ## 1. 场的定义
 
 场描述物理量在空间各点、各时刻的分布。固定时刻，标量场 $u(\mathbf r,t)$ 用等值面表示相同的量值，矢量场 $\mathbf F(\mathbf r,t)$ 用矢量线的切向表示场的方向。[课件《绪论与矢量分析》 · PDF 第 3–8 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=3)
