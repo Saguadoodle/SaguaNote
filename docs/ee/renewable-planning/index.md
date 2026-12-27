@@ -1,8 +1,12 @@
+---
+pageClass: course-material
+---
+
 # 新能源电力系统规划与运行 · 课程概览
 
-本课程面向高比例风电、光伏接入背景下的现代电力系统，系统讲授从基础概念、工程数据与净负荷建模、负荷与新能源功率预测、电力系统经济学原理、电力电量平衡，到单母线与多母线电源扩建规划、经济调度（ED）与最优潮流（OPF），以及计及新能源不确定性的随机、鲁棒、机会约束与风险运行优化的完整方法体系。章节精要严格遵循<strong>「10 份 2026 年授课课件 PDF（共 577 页，第一优先级）」</strong>原则编排，各节均标注对应授课课件的精确 PDF 页序（从 1 开始计数）与公式、算例及课堂练习出处。
+本课程面向高比例风电、光伏接入背景下的现代电力系统，系统讲授从基础概念、工程数据与净负荷建模、负荷与新能源功率预测、电力系统经济学原理、电力电量平衡，到单母线与多母线电源扩建规划、经济调度（ED）与最优潮流（OPF），以及计及新能源不确定性的随机、鲁棒、机会约束与风险运行优化的完整方法体系。章节精要严格遵循<strong>「11 份 2026 年授课课件 PDF（共 615 页，第一优先级）」</strong>原则编排，各节均标注对应授课课件的精确 PDF 页序（从 1 开始计数）与公式、算例及课堂练习出处。
 
-## 章节精要导览（第 1–8 章）
+## 章节精要导览（第 1–9 章）
 
 | 章节 | 核心内容 | 对应授课课件（Google Drive 受限预览） |
 | :--- | :--- | :--- |
@@ -14,8 +18,9 @@
 | [第 6 章 多母线发电扩展规划](./ch06-multi-bus-gep) | 联络线阻塞与局部缺电机理、直流潮流（DC Power Flow）基本方程与 Garver 5 节点 6 线路逐项校核、区域功率灵敏度与 LP 扩建模型、过载两类处理策略及遗传算法（GA）离散机组选址 | [《07_多母线发电扩展规划》PDF p.1–72](https://drive.google.com/file/d/11qx4f0Hhqv-OlkqhNwvgLT8dK4zOIbBp/view) |
 | [第 7 章 经济调度与最优潮流](./ch07-ed-and-opf) | 机组耗量二次特性与耗量微增率、等微增量准则与越限固定重算、计及网损的协调方程与惩罚因子、最优潮流（OPF / SCOPF）、两节点输电阻塞与节点边际电价（LMP）及市场出清机制 | [《08_经济调度与最优潮流》PDF p.1–27](https://drive.google.com/file/d/1CS4cXgyqeyBPYH1iXMchL6JpH0j-Ntb7/view) · [《09_新能源不确定性运行》PDF p.1](https://drive.google.com/file/d/1nxiKJWttmLi7-Guu_wXSkSWGSDmwU4ES/view) |
 | [第 8 章 新能源并网与不确定性运行](./ch08-uncertainty-operation) | 新能源反调峰与弱惯量系统冲击、凸优化基础、确定性备用、两阶段随机优化与日前/实时市场算例、单/两阶段鲁棒优化（RO）、机会约束（CCO）、VaR/CVaR 风险调度、上下界优化对比与多能灵活性资源 | [《09_新能源不确定性运行》PDF p.1–85](https://drive.google.com/file/d/1nxiKJWttmLi7-Guu_wXSkSWGSDmwU4ES/view) |
+| [第 9 章 电压与无功控制](./ch09-voltage-reactive-control) | 电压偏差、动态补偿与西葡停电 | [《电压与无功电力技术导则》PDF p.1–38](https://drive.google.com/file/d/1jUj8B6GEAF0CfCYIvo5SwRcI8ENMX0BF/view) |
 
-- 考前系统复习与公式查验请直接使用 [期末核心公式与模型速查表](./exam-cheatsheet)，浓缩全课程 8 章核心定义、复利等值因子、电力电量平衡、筛选曲线与 LOLP、直流潮流与 LP 灵敏度、等微增量准则、网损协调方程、LMP 及不确定性优化范式总表。
+- 考前系统复习与公式查验请直接使用 [期末核心公式与模型速查表](./exam-cheatsheet)，浓缩全课程 9 章核心定义、复利等值因子、电力电量平衡、筛选曲线与 LOLP、直流潮流与 LP 灵敏度、等微增量准则、网损协调方程、LMP、不确定性优化范式及电压与无功导则。
 
 ## 授课推荐参考书目
 
@@ -29,7 +34,7 @@
 
 ## 授课课件完整索引（Google Drive 受限预览）
 
-全部 10 份 2026 年授课课件均归档于 Google Drive「电气工程专业课资料 / 新能源电力系统规划与运行 / 01_课程课件」，仓库资料目录见 `sources/drive-catalog.md`。
+全部 11 份 2026 年授课课件均归档于 Google Drive「电气工程专业课资料 / 新能源电力系统规划与运行 / 01_课程课件」，仓库资料目录见 `sources/drive-catalog.md`。
 
 | 序号 | 课件文件名 | PDF 页数 | 对应站点章节 | Google Drive 预览链接 |
 | :---: | :--- | :---: | :--- | :--- |
@@ -43,3 +48,4 @@
 | 07 | `07_多母线发电扩展规划.pdf` | 72 | [第 6 章](./ch06-multi-bus-gep) | [《07_多母线发电扩展规划》PDF p.1–72](https://drive.google.com/file/d/11qx4f0Hhqv-OlkqhNwvgLT8dK4zOIbBp/view) |
 | 08 | `08_经济调度与最优潮流.pdf` | 27 | [第 7 章](./ch07-ed-and-opf) | [《08_经济调度与最优潮流》PDF p.1–27](https://drive.google.com/file/d/1CS4cXgyqeyBPYH1iXMchL6JpH0j-Ntb7/view) |
 | 09 | `09_新能源不确定性运行.pdf` | 85 | [第 7 章](./ch07-ed-and-opf) · [第 8 章](./ch08-uncertainty-operation) | [《09_新能源不确定性运行》PDF p.1–85](https://drive.google.com/file/d/1nxiKJWttmLi7-Guu_wXSkSWGSDmwU4ES/view) |
+| 10 | `10_电压与无功电力技术导则_动态补偿与西葡大停电.pdf` | 38 | [第 9 章](./ch09-voltage-reactive-control) | [《电压与无功电力技术导则》PDF p.1–38](https://drive.google.com/file/d/1jUj8B6GEAF0CfCYIvo5SwRcI8ENMX0BF/view) |

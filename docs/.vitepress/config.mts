@@ -143,17 +143,19 @@ export default defineConfig({
           text: '电力电子技术',
           items: [
             { text: '课程概览', link: '/ee/power-electronics/' },
-            { text: '期末核心公式与波形速查表', link: '/ee/power-electronics/exam-cheatsheet' }
+            { text: '期末核心公式与波形速查表', link: '/ee/power-electronics/exam-cheatsheet' },
+            { text: '期末题型复习与样卷精讲', link: '/ee/power-electronics/exam-review' }
           ]
         },
         {
-          text: '章节精要（第 0–4 章）',
+          text: '章节精要（第 0–5 章）',
           items: [
             { text: '第 0 章 绪论', link: '/ee/power-electronics/ch00-intro' },
             { text: '第 1 章 电力电子器件', link: '/ee/power-electronics/ch01-devices' },
             { text: '第 2 章 交流–直流（AC–DC）变换', link: '/ee/power-electronics/ch02-rectifiers' },
             { text: '第 3 章 直流–交流（DC–AC）变换', link: '/ee/power-electronics/ch03-inverters' },
-            { text: '第 4 章 直流–直流（DC–DC）变换', link: '/ee/power-electronics/ch04-choppers' }
+            { text: '第 4 章 直流–直流（DC–DC）变换', link: '/ee/power-electronics/ch04-choppers' },
+            { text: '第 5 章 交流–交流变换', link: '/ee/power-electronics/ch05-ac-ac' }
           ]
         }
       ],
@@ -167,7 +169,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '章节精要（第 1–8 章）',
+          text: '章节精要（第 1–9 章）',
           items: [
             { text: '第 1 章 课程导引与新能源电力系统基本概念', link: '/ee/renewable-planning/ch01-foundations' },
             { text: '第 2 章 工程数据、净负荷与功率预测', link: '/ee/renewable-planning/ch02-net-load-and-forecasting' },
@@ -176,7 +178,8 @@ export default defineConfig({
             { text: '第 5 章 单母线电源扩建规划', link: '/ee/renewable-planning/ch05-single-bus-gep' },
             { text: '第 6 章 多母线发电扩展规划', link: '/ee/renewable-planning/ch06-multi-bus-gep' },
             { text: '第 7 章 经济调度与最优潮流', link: '/ee/renewable-planning/ch07-ed-and-opf' },
-            { text: '第 8 章 新能源并网与不确定性运行', link: '/ee/renewable-planning/ch08-uncertainty-operation' }
+            { text: '第 8 章 新能源并网与不确定性运行', link: '/ee/renewable-planning/ch08-uncertainty-operation' },
+            { text: '第 9 章 电压与无功控制', link: '/ee/renewable-planning/ch09-voltage-reactive-control' }
           ]
         }
       ],

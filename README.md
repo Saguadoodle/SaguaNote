@@ -8,10 +8,10 @@
 
 <p align="center">
   <a href="https://saguadoodle.github.io/SaguaNote/"><img alt="GitHub Pages 在线站" src="https://img.shields.io/badge/GitHub%20Pages-在线站-526840?labelColor=37483E&amp;style=flat"></a>
-  <a href="CHANGELOG.md"><img alt="版本 v1.14.2" src="https://img.shields.io/badge/Version-v1.14.2-796334?labelColor=37483E&amp;style=flat"></a>
+  <a href="CHANGELOG.md"><img alt="版本 v1.15.0" src="https://img.shields.io/badge/Version-v1.15.0-796334?labelColor=37483E&amp;style=flat"></a>
   <a href="https://github.com/Saguadoodle/SaguaNote/actions/workflows/deploy.yml"><img alt="GitHub Actions 部署状态" src="https://github.com/Saguadoodle/SaguaNote/actions/workflows/deploy.yml/badge.svg?branch=main"></a>
   <a href="package.json"><img alt="VitePress 与 MathJax 3" src="https://img.shields.io/badge/VitePress-MathJax%203-416961?labelColor=37483E&amp;style=flat"></a>
-  <img alt="知识库规模 98 篇文档与 398 张配图" src="https://img.shields.io/badge/知识库-98%20页%20%2F%20398%20图-6F5A70?labelColor=37483E&amp;style=flat">
+  <img alt="知识库规模 101 篇文档与 434 张配图" src="https://img.shields.io/badge/知识库-101%20页%20%2F%20434%20图-6F5A70?labelColor=37483E&amp;style=flat">
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ SaguaNote 是一座面向课程学习、考试复习与书籍精读的个人知�
     <tr>
       <td>
         <strong>课程资料逐处溯源</strong><br>
-        以授课课件、指定教材为依据，局部配图标注出处。398 张配图中，387 张带有 240 DPI 元数据。
+        以授课课件、指定教材为依据，局部配图标注出处。434 张配图中，423 张带有 240 DPI 元数据。
       </td>
       <td>
         <strong>中文检索与折叠自测</strong><br>
@@ -77,15 +77,15 @@ SaguaNote 是一座面向课程学习、考试复习与书籍精读的个人知�
 
 ### 电气工程
 
-7 门专业课共 68 页、398 张配图。页数含各课程概览，学科总览另计。
+7 门专业课共 71 页、434 张配图。页数含各课程概览，学科总览另计。
 
 | 课程 | 学习内容 | 页数 | 配图 | 入口 |
 | --- | --- | ---: | ---: | --- |
 | 数字电子技术 | 第 1–9 章精要、存储器、555 定时器、DAC 与 ADC、章末作业、20 类题型拆解、两份样卷逐题精讲与实验接线 | 14 | 173 | [在线](https://saguadoodle.github.io/SaguaNote/ee/digital-electronics/) · [源稿](docs/ee/digital-electronics/index.md) |
 | 电机学 | 变压器、交流绕组、旋转电机、模拟卷与实验接线 | 10 | 25 | [在线](https://saguadoodle.github.io/SaguaNote/ee/electric-machinery/) · [源稿](docs/ee/electric-machinery/index.md) |
 | 电力系统分析 | 元件建模、网络潮流、调频与调压、ETAP 对照实验 | 9 | 21 | [在线](https://saguadoodle.github.io/SaguaNote/ee/power-system-analysis/) · [源稿](docs/ee/power-system-analysis/index.md) |
-| 电力电子技术 | 器件、整流、逆变与 PWM、直流斩波 | 7 | 46 | [在线](https://saguadoodle.github.io/SaguaNote/ee/power-electronics/) · [源稿](docs/ee/power-electronics/index.md) |
-| 新能源电力系统规划与运行 | 净负荷预测、电力经济、扩建规划、调度与优化 | 10 | 46 | [在线](https://saguadoodle.github.io/SaguaNote/ee/renewable-planning/) · [源稿](docs/ee/renewable-planning/index.md) |
+| 电力电子技术 | 器件、整流、逆变与 PWM、直流斩波、交流变换与样卷 | 9 | 79 | [在线](https://saguadoodle.github.io/SaguaNote/ee/power-electronics/) · [源稿](docs/ee/power-electronics/index.md) |
+| 新能源电力系统规划与运行 | 净负荷预测、电力经济、扩建规划、调度与优化、电压控制 | 11 | 49 | [在线](https://saguadoodle.github.io/SaguaNote/ee/renewable-planning/) · [源稿](docs/ee/renewable-planning/index.md) |
 | 电力系统分析的计算机基础 | 网络建模、潮流、故障与稳定计算、综合自测 | 9 | 36 | [在线](https://saguadoodle.github.io/SaguaNote/ee/power-system-computing/) · [源稿](docs/ee/power-system-computing/index.md) |
 | 工程电磁场 | 多重积分、矢量分析、静态与恒定场、时变场、公式速查与复习题 | 9 | 51 | [在线](https://saguadoodle.github.io/SaguaNote/ee/electromagnetics/) · [源稿](docs/ee/electromagnetics/index.md) |
 
