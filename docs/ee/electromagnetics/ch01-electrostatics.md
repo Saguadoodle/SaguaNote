@@ -2,6 +2,62 @@
 
 > 复习顺序为对称场、高斯定理、介质与边界、镜像和电轴、电容及静电力。[课件《静电场（一）》 · PDF 第 3–79 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=3) · [课件《静电场（二）》 · PDF 第 1–54 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=1) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 11–83 页（第 1 章，印刷页 1–73）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=11)
 
+## 1.0 静电场物理量总览与计算关系一图流
+
+### 1.0.1 计算关系一图流
+
+<figure>
+
+[![自由电荷、场量、介质与电容、储能及受力的计算关系](/images/electromagnetics/ch01-quantities-map.png)](/images/electromagnetics/ch01-quantities-map.png)
+
+<figcaption>图 1.0　静电场物理量与计算关系。点击查看原图。依据章首《静电场（一）》第 3–79 页与《静电场（二）》第 1–54 页整理。图中束缚面电荷取单个介质体的外法线，界面条件取共同法线。</figcaption>
+</figure>
+
+1. **高斯对称法。** $Q_{\mathrm f}\to\mathbf D\to\mathbf E\to U\to C\to W_e\to F_x$。先用对称性将闭面通量化为法向分量乘面积，再沿场线积分求电压。计算力前确定极板是否接电源。见 1.2、1.6、1.7。
+2. **边值法与镜像法。** 源与边界条件 $\to\varphi\to\mathbf E\to\mathbf D\to\sigma_{\mathrm f}$。镜像电荷须满足真实边界条件。由电位取负梯度，再在导体外侧取 $\sigma_{\mathrm f}=\mathbf n\cdot\mathbf D$，法线由导体指向介质。见 1.3–1.5。
+
+### 1.0.2 全章物理量统筹表
+
+下表沿用 1.1–1.7 的符号。下标 $\mathrm f$ 和 $\mathrm b$ 分别表示自由与束缚。$R$ 为源点到场点的距离，$\mathbf n$ 为单位法向量。介质本构简式按线性各向同性条件书写。
+
+<div class="em-quantities">
+
+| 分类 | 符号 | 名称 | 性质 | SI 单位 | 物理含义与核心计算式 |
+| --- | --- | --- | --- | --- | --- |
+| 场源与电荷 | $q,Q_{\mathrm f}$ | 点电荷、自由电荷总量 | 标量 | C | 对自由电荷微元求和，$Q_{\mathrm f}=\int\mathrm dq_{\mathrm f}$。 |
+| 场源与电荷 | $\rho_v$ | 体电荷密度 | 标量 | C/m³ | 单位体积电荷，$\mathrm dq=\rho_v\mathrm dV$，自由部分记为 $\rho_{\mathrm f}$。 |
+| 场源与电荷 | $\sigma_s$ | 面电荷密度 | 标量 | C/m² | 单位面积电荷，$\mathrm dq=\sigma_s\mathrm dS$，自由部分记为 $\sigma_{\mathrm f}$。 |
+| 场源与电荷 | $\lambda$ | 线电荷密度 | 标量 | C/m | 单位长度电荷，$\mathrm dq=\lambda\mathrm d\ell$。 |
+| 场源与电荷 | $\rho_{\mathrm b}$ | 束缚体电荷密度 | 标量 | C/m³ | 极化不均匀时可出现，$\rho_{\mathrm b}=-\nabla\cdot\mathbf P$。 |
+| 场源与电荷 | $\sigma_{\mathrm b}$ | 束缚面电荷密度 | 标量 | C/m² | 单个介质体表面的贡献为 $\mathbf P\cdot\mathbf n$，取外法线。 |
+| 核心场量 | $\mathbf E$ | 电场强度 | 矢量 | V/m | 单位正试探电荷受力，$\mathbf E=-\nabla\varphi$。 |
+| 核心场量 | $\mathbf D$ | 电位移 | 矢量 | C/m² | 闭面外通量等于所包自由电荷，$\nabla\cdot\mathbf D=\rho_{\mathrm f}$。 |
+| 核心场量 | $\varphi$ | 电位 | 标量 | V | 单位正电荷的势能，相对零位点 $O$ 有 $\varphi_a=\int_a^O\mathbf E\cdot\mathrm d\boldsymbol\ell$。 |
+| 核心场量 | $U_{ab}$ | 电压 | 标量 | V | 电场将单位正电荷从 $a$ 移到 $b$ 所做的功，$U_{ab}=\varphi_a-\varphi_b$。 |
+| 电介质参数 | $\varepsilon_0$ | 真空介电常数 | 标量 | F/m | 真空中 $\mathbf D=\varepsilon_0\mathbf E$。 |
+| 电介质参数 | $\varepsilon$ | 绝对介电常数 | 标量 | F/m | 介质中 $\mathbf D=\varepsilon\mathbf E$。 |
+| 电介质参数 | $\varepsilon_r$ | 相对介电常数 | 标量 | 1 | 相对真空的比值，$\varepsilon_r=\varepsilon/\varepsilon_0$。 |
+| 电介质参数 | $\chi_e$ | 电极化率 | 标量 | 1 | 衡量极化响应，$\chi_e=\varepsilon_r-1$。 |
+| 电介质参数 | $\mathbf P$ | 极化强度 | 矢量 | C/m² | 单位体积的电偶极矩，$\mathbf P=\varepsilon_0\chi_e\mathbf E$。 |
+| 宏观电路、能量与受力 | $C$ | 电容 | 标量 | F | 两极间单位电压对应的正极电荷量，$C=Q/U$。 |
+| 宏观电路、能量与受力 | $C'$ | 单位长度电容 | 标量 | F/m | 均匀长线忽略端部效应时 $C'=C/\ell$。 |
+| 宏观电路、能量与受力 | $P_{ij}$ | 电位系数 | 标量 | F⁻¹ | 其余非参考导体净电荷为零时，$\varphi_i=P_{ij}Q_j$。 |
+| 宏观电路、能量与受力 | $K_{ij}$ | 电容系数矩阵元素 | 标量 | F | 由各导体电位求电荷，$Q_i=\sum_jK_{ij}\varphi_j$。 |
+| 宏观电路、能量与受力 | $C_{ij},C_{i0}$ | 部分电容 | 标量 | F | 导体间支路取 $C_{ij}=-K_{ij}$（$i\ne j$），对参考导体取 $C_{i0}=\sum_jK_{ij}$。 |
+| 宏观电路、能量与受力 | $w_e$ | 静电能密度 | 标量 | J/m³ | 单位体积储能，$w_e=\frac12\mathbf E\cdot\mathbf D$。 |
+| 宏观电路、能量与受力 | $W_e$ | 静电能 | 标量 | J | 对全场积分 $W_e=\int_V w_e\,\mathrm dV$，两端电容储能为 $CU^2/2$。 |
+| 宏观电路、能量与受力 | $\mathbf F$ | 静电力 | 矢量 | N | 试探电荷在外场中受力 $\mathbf F=q_0\mathbf E$。 |
+| 宏观电路、能量与受力 | $F_x$ | 静电力分量 | 标量 | N | 沿所选正向的力，恒电荷时 $F_x=-(\partial W_e/\partial x)_Q$。 |
+
+</div>
+
+### 1.0.3 易混概念速辨
+
+1. **真空、绝对与相对介电常数（1.3、1.6）。** $\varepsilon=\varepsilon_0\varepsilon_r$，其中 $\varepsilon_r$ 无量纲。固定几何、均匀充满介质的孤立两极电容器，固定 $Q$ 时 $C$ 正比于 $\varepsilon$，场强和相对负极的电位均按 $1/\varepsilon$ 缩放。固定 $U$ 时电位分布和场强不变，$Q=CU$ 随电容增大。
+2. **场强、电位移与极化强度（1.3）。** $\mathbf E$ 决定试探电荷受力，单位为 V/m。$\mathbf D$ 的通量用于计算自由电荷，$\mathbf P$ 描述介质极化，两者单位均为 C/m²，由 $\mathbf D=\varepsilon_0\mathbf E+\mathbf P$ 联系。
+3. **介电常数与电导率。** $\varepsilon$（F/m）联系电位移与场强。电导率 $\gamma$（S/m）描述传导能力，欧姆介质中电流密度为 $\mathbf J=\gamma\mathbf E$。[课件《恒定电场》 · PDF 第 18 页，电容与电导类比](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=18)
+4. **虚位移的约束（1.7）。** 隔离时，机械功来自储能减少，$F_x=-(\partial W_e/\partial x)_Q$。恒压时电源做功 $U\,\mathrm dQ=U^2\mathrm dC$，扣除储能增量后得 $F_x=+(\partial W_e/\partial x)_U$。两者代入各自约束后均为 $\frac12 U^2\mathrm dC/\mathrm dx$。
+
 ## 1.1 真空静电场与库仑定律
 
 以 $\mathbf r'$ 表示源点、$\mathbf R=\mathbf r-\mathbf r'$ 表示从源点指向场点的矢量。真空中点电荷 $q$ 的电场为 $q\mathbf R/(4\pi\varepsilon_0 R^3)$，试探电荷 $q_0$ 受力为 $q_0\mathbf E$。按线性叠加，对体电荷分布用 $\mathrm dq=\rho_v(\mathbf r')\mathrm dV'$ 积分；面或线分布则分别换为 $\sigma_s\mathrm dS'$ 或 $\lambda\mathrm d\ell'$。场强为矢量，积分前可用对称性消去相反的分量。[课件《静电场（一）》 · PDF 第 3–13 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=3)

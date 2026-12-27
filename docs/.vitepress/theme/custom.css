@@ -2455,3 +2455,33 @@ mjx-container[display="true"] {
     overflow-wrap: anywhere;
   }
 }
+
+.vp-doc .em-quantities :is(th, td) {
+  padding: 6px;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 959px) {
+  .vp-doc .em-quantities :is(table, tbody, tr) {
+    display: block;
+  }
+
+  .vp-doc .em-quantities thead {
+    display: none;
+  }
+
+  .vp-doc .em-quantities td {
+    display: inline-block;
+    border: 0;
+  }
+
+  .vp-doc .em-quantities td:last-child {
+    display: block;
+  }
+
+  .vp-doc .em-quantities td:first-child {
+    display: block;
+    color: var(--vp-c-brand-1);
+    font-weight: bold;
+  }
+}
