@@ -1,3 +1,4 @@
+import { tableNoWrapPlugin } from './tableNoWrapPlugin'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
 import {
@@ -46,6 +47,9 @@ export default defineConfig({
   },
 
   markdown: {
+    config(md) {
+      md.use(tableNoWrapPlugin)
+    },
     math: true,
     lineNumbers: false
   },

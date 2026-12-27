@@ -1731,7 +1731,7 @@ body {
 }
 
 .vp-doc :is(th, td) {
-  padding-inline: 12px;
+  padding-inline: 9px;
 }
 
 .gre-vocabulary .vp-doc tr:has(> :nth-child(5)) > :last-child {
@@ -1739,7 +1739,59 @@ body {
 }
 
 .vp-doc :is(th, td):first-child {
-  min-width: 5.5em;
+  min-width: calc(4em + 20px);
+}
+
+@media screen {
+  .vp-doc th {
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  .vp-doc table.table-wide-scroll {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+
+  .vp-doc :is(.col-nowrap, .th-nowrap, .cell-nowrap) {
+    white-space: nowrap;
+    word-break: keep-all;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .vp-doc table {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  /* Keep prose readable when short labels consume most of a narrow viewport. */
+  .vp-doc :not(.em-quantities, .em-comparison) > table th:not(.col-nowrap) {
+    min-width: 9em;
+  }
+
+  .gre-vocabulary .vp-doc tr:has(> :nth-child(5)) > :is(th, td):not(:last-child),
+  .vp-doc :is(.em-quantities, .em-comparison) :is(th, td) {
+    white-space: normal;
+    word-break: normal;
+  }
+}
+
+@media print {
+  .vp-doc table {
+    table-layout: fixed;
+    overflow: visible;
+  }
+
+  .vp-doc tr > :is(th, td):first-child,
+  .vp-doc tr > :is(th, td) {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding-inline: 3px;
+  }
 }
 
 .vp-doc :is(div.hl-key, div.hl-note, div.hl-warn) > p:first-child {
