@@ -4,6 +4,32 @@
 
 ## 2.1 电流密度、欧姆与焦耳定律
 
+将运动电荷量除以相应的体积、面积或长度，分别得到体密度 $\rho$、面密度 $\sigma$（亦记作 $\sigma_s$）和线密度 $\tau$（即 $\lambda$）。课件采用 $\sigma,\tau$ 表示面、线电荷密度。面内截线的单位法向 $\mathbf e_n$ 与曲面相切且垂直于线元。电流线密度 $\mathbf K$ 的单位为安培每米，可描述理想同轴电缆外导体的回流、磁介质表面的磁化电流和高频集肤层的等效电流。按电荷分布将元电流写成相应积分元。均匀欧姆导体中，对功率密度作体积分即可得到端口损耗。（课件《恒定电场》PDF 第 4–7 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\mathbf J=\rho\mathbf v,\quad I=\int_S\mathbf J\cdot\mathrm d\mathbf S
+$$
+
+$$
+\mathbf K=\sigma\mathbf v,\quad I=\int_l(\mathbf K\cdot\mathbf e_n)\,\mathrm dl
+$$
+
+$$
+I=\tau v,\quad\mathbf v\,\mathrm dq\to\mathbf J\,\mathrm dV,\ \mathbf K\,\mathrm dS,\ I\,\mathrm d\boldsymbol\ell
+$$
+
+$$
+\mathbf J=\gamma\mathbf E,\quad p=\mathbf J\cdot\mathbf E=\gamma E^2
+$$
+
+$$
+P=UI=I^2R=U^2/R
+$$
+
+</div>
+
 电流 $I=\iint_S\mathbf J\cdot\mathrm d\mathbf S$ 是过截面的电荷流率，$\mathbf J$ 单位为 $\mathrm A/\mathrm m^2$。源外的各向同性欧姆介质满足 $\mathbf J=\gamma\mathbf E$，电导率 $\gamma$（亦记 $\sigma$）以 $\mathrm S/\mathrm m$ 为单位。单位体积内单位时间的耗散为 $p=\mathbf J\cdot\mathbf E=\gamma E^2=J^2/\gamma$。均匀直导体长 $\ell$、面积 $A$ 时，用 $U=E\ell,\ I=JA$ 得 $R=\ell/(\gamma A)$，体积分给 $P=UI=I^2R$。电极尺寸改变时应回到局部量计算。[课件《恒定电场》 · PDF 第 4–7 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=4)
 
 电源内化学或机械作用可用局外场 $\mathbf E_{\mathrm i}$ 表示，$\mathbf J=\gamma(\mathbf E+\mathbf E_{\mathrm i})$。沿规定方向对局外场积分得电动势。稳态 $\mathbf E$ 仍可由电位表示，源内也必须把局外作用计入传导方程。[课件《恒定电场》 · PDF 第 7–9 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=7)
@@ -16,6 +42,40 @@
 </figure>
 
 ## 2.2 连续性、边界与折射
+
+取闭面外向为正，净流出电流等于内部电荷减少率。恒定时该项为零，电源外局外场为零。两侧角度均由法线量起，切向电场与法向电流密度连续。若区域 1 为良导体且入射角远离直角，区域 2 电流线近乎垂直穿出，良导体表面近似等位。各均匀导电区内将欧姆定律代入散度式，即得电位方程。（课件《恒定电场》PDF 第 9–12 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\oint_S\mathbf J\cdot\mathrm d\mathbf S=-\partial_t q
+$$
+
+$$
+\oint_S\mathbf J\cdot\mathrm d\mathbf S=0,\quad\nabla\cdot\mathbf J=0
+$$
+
+$$
+\oint_l\mathbf E\cdot\mathrm d\boldsymbol\ell=0,\quad\nabla\times\mathbf E=0,\quad\mathbf J=\gamma\mathbf E
+$$
+
+$$
+E_{1t}=E_{2t},\quad J_{1n}=J_{2n}
+$$
+
+$$
+\frac{\tan\alpha_1}{\tan\alpha_2}=\frac{\gamma_1}{\gamma_2},\quad\gamma_1\gg\gamma_2\Rightarrow\alpha_2\approx0
+$$
+
+$$
+\nabla^2\varphi=0,\quad\varphi_1=\varphi_2
+$$
+
+$$
+\gamma_1\partial_n\varphi_1=\gamma_2\partial_n\varphi_2
+$$
+
+</div>
 
 固定体积中的电荷增量等于净流入电流，因而 $\mathrm d\int_V\rho_{\mathrm f}\mathrm dV/\mathrm dt=-\iint_{\partial V}\mathbf J\cdot\mathrm d\mathbf S$。体积任意，得 $\nabla\cdot\mathbf J=-\partial_t\rho_{\mathrm f}$。稳态时右端为零。外电路的稳态势方程为
 $\nabla\cdot(\gamma\nabla\varphi)=0$，在常 $\gamma$ 区域化为 $\nabla^2\varphi=0$。电极常给定势或总电流，绝缘边界给 $J_n=0$。[课件《恒定电场》 · PDF 第 8–13 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=8)
@@ -52,6 +112,28 @@ $$
 
 ## 2.3 静电比拟
 
+几何与电位边界相同且材料参数成比例时，两场满足同一边值问题。平面两侧分别用反射源与透射源求解，点电流源位于区域 1。土壤上方空气绝缘，镜像同号。最后一式适用于均匀填充。（课件《恒定电场》PDF 第 15、17 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\frac{\gamma_1}{\gamma_2}=\frac{\varepsilon_1}{\varepsilon_2}
+$$
+
+$$
+I'=\frac{\gamma_1-\gamma_2}{\gamma_1+\gamma_2}I,\quad I''=\frac{2\gamma_2}{\gamma_1+\gamma_2}I
+$$
+
+$$
+\gamma_2=0\Rightarrow I'=I,\quad I''=0
+$$
+
+$$
+\frac GC=\frac\gamma\varepsilon
+$$
+
+</div>
+
 <span class="hl-term">静电比拟</span>是在同一几何、同一电极电压和对应边界条件下，用无自由体电荷的静电边值问题解电源外传导问题。$-\nabla\cdot(\varepsilon\nabla\varphi)=0$ 换成 $-\nabla\cdot(\gamma\nabla\varphi)=0$，静电的 $D_n=0$ 面对应绝缘壁 $J_n=0$，无自由面电荷的静电界面对应等流入流出的传导面。分片介质若要直接复用原场的势分布，通常要求各片 $\gamma_i=k\varepsilon_i$，共享同一常数 $k$，确保界面通量条件同形。[课件《恒定电场》 · PDF 第 14–17 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=14)
 
 | 静电问题 | 稳恒传导问题 |
@@ -72,6 +154,24 @@ $$
 
 ## 2.4 电导、部分电导与接地
 
+均匀土壤中忽略地表影响，半径 $a$ 的深埋球极在半径 $r$ 处有 $J_r=I/(4\pi r^2)$。将 $J_r/\gamma$ 从球面积分至无穷远，除以电流即得电阻。也可由孤立球电容 $4\pi\varepsilon a$ 换算电导。直立管极长 $l$、直径 $d$，地表绝缘时以同号镜像延拓，满足 $2l\gg d$ 时取近似值。（课件《恒定电场》PDF 第 24–25 页）
+
+<div class="hl-key hl-formula">
+
+$$
+R_{a}=\int_a^\infty\frac{\mathrm dr}{4\pi\gamma r^2}=\frac1{4\pi\gamma a}
+$$
+
+$$
+G=\frac\gamma\varepsilon C=4\pi\gamma a
+$$
+
+$$
+R_{l}\approx\frac1{2\pi\gamma l}\ln\frac{4l}{d},\quad 2l\gg d
+$$
+
+</div>
+
 端电压固定，先求 $\varphi$，求 $\mathbf J=-\gamma\nabla\varphi$，再对注入电极通量积分，最后作 $G=I/U$。如同轴绝缘层半径 $a,b$、长 $\ell$，$I=2\pi s\ell J_s$，所以
 $U=\int_a^b J_s/\gamma\,\mathrm ds=I\ln(b/a)/(2\pi\gamma\ell)$，单位长度漏电导 $G'=2\pi\gamma/\ln(b/a)$。多电极系统通过逐列固定一个电极的单位电压、其余电极为零来得到端口电导矩阵；其负的非对角元为互有部分电导，行和为对参考电极的部分电导。[课件《恒定电场》 · PDF 第 17–23 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=17)
 
@@ -85,8 +185,10 @@ $U=\int_a^b J_s/\gamma\,\mathrm ds=I\ln(b/a)/(2\pi\gamma\ell)$，单位长度漏
 深埋球可近似视为均匀全空间，球面面积 $4\pi r^2$；贴地表的半球半径 $a$，在空气绝缘、土壤均匀且回流电极足够远时用 $2\pi r^2$。若取远方零位，半球土壤中的 $J_r=I/(2\pi r^2)$，$\varphi(r)=I/(2\pi\gamma r)$。对半球表面与无穷远求压降得 $R_g=1/(2\pi\gamma a)$。同一径向上两脚半径 $r$、$r+s$ 的跨步电压为
 
 $$
-U_{\mathrm{step}}=\varphi(r)-\varphi(r+s)
-=\frac{I}{2\pi\gamma}\frac{s}{r(r+s)},\qquad r\ge a .
+\begin{aligned}
+U_{\mathrm{step}}&=\varphi(r)-\varphi(r+s)\\
+&=\frac{I}{2\pi\gamma}\frac{s}{r(r+s)},\quad r\ge a .
+\end{aligned}
 $$
 
 一般脚点使用到电极的两个半径分别代入势函数。两同半径接地极相距 $d\gg a$ 时，给两极注入 $+I,-I$，零阶以各自半球场叠加，得 $R_{12}\simeq(\gamma\pi)^{-1}(1/a-1/d)$；$1/d$ 为两个电极互相抬升或降低局部电位的修正。[课件《恒定电场》 · PDF 第 24–26 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=24) · [《工程电磁场课程教学习题课》 · 第二章例 6–7](https://drive.google.com/file/d/1oSqJivkKcnB2byF-xq6qpOUUIR434m4m/view)

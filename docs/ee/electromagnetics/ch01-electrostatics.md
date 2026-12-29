@@ -60,6 +60,28 @@
 
 ## 1.1 真空静电场与库仑定律
 
+真空点电荷取无穷远为零位。无限长线电荷的径向场与距离成反比，积分至无穷远发散，故取有限参考距离。课件的线密度 $\rho_l$ 即 $\lambda$，径向距离 $r$ 即 $s$。取 $r_Q=1$ 时，对数中的距离用该单位量度。取参考点电位为零后，电位由场强沿路径的积分确定，静电场的环量为零。（课件《静电场（一）》PDF 第 20–29 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\oint_L\mathbf E\cdot\mathrm d\boldsymbol\ell=0,\quad\nabla\times\mathbf E=\mathbf0
+$$
+
+$$
+\varphi_B-\varphi_A=\int_B^A\mathbf E\cdot\mathrm d\boldsymbol\ell,\quad\mathbf E=-\nabla\varphi
+$$
+
+$$
+\varphi(r)=\frac{q}{4\pi\varepsilon_0 r}
+$$
+
+$$
+\varphi_P=-\frac{\rho_l}{2\pi\varepsilon_0}\ln\frac{r_P}{r_Q}=-\frac{\rho_l}{2\pi\varepsilon_0}\ln r_P
+$$
+
+</div>
+
 以 $\mathbf r'$ 表示源点、$\mathbf R=\mathbf r-\mathbf r'$ 表示从源点指向场点的矢量。真空中点电荷 $q$ 的电场为 $q\mathbf R/(4\pi\varepsilon_0 R^3)$，试探电荷 $q_0$ 受力为 $q_0\mathbf E$。按线性叠加，对体电荷分布用 $\mathrm dq=\rho_v(\mathbf r')\mathrm dV'$ 积分；面或线分布则分别换为 $\sigma_s\mathrm dS'$ 或 $\lambda\mathrm d\ell'$。场强为矢量，积分前可用对称性消去相反的分量。[课件《静电场（一）》 · PDF 第 3–13 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=3)
 
 电位差为 $\varphi(A)-\varphi(B)=\int_A^B\mathbf E\cdot\mathrm d\boldsymbol\ell$，所以 $\mathbf E=-\nabla\varphi$。有限分布可从无穷远取零位；无限长单线的径向积分为对数，需用有限参考半径。均匀带电环轴线上各源点到场点距离相同，故可先求 $\varphi(z)=Q/(4\pi\varepsilon\sqrt{a^2+z^2})$，再取 $E_z=-\mathrm d\varphi/\mathrm dz$，与矢量积分的轴向分量一致。[课件《静电场（一）》 · PDF 第 20–33 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=20)
@@ -73,6 +95,8 @@
 
 ## 1.2 高斯定理求对称场强三步法
 
+真空中的高斯定律以总电荷为源。引入电位移后，闭面所包电荷取自由电荷。（课件《静电场（一）》PDF 第 14–15、55–56 页）
+
 1. **判对称性。** 结合电荷、媒质与边界判定场的方向及大小依赖的坐标。球对称时 $\mathbf E=E_r(r)\mathbf e_r$，无限长轴对称柱体时 $\mathbf E=E_s(s)\mathbf e_s$。
 2. **列闭面通量和包围电荷。** 选过场点的同心球或同轴闭圆柱。圆柱端面与径向场垂直，只有侧面贡献通量。对体电荷须积分至高斯面的半径或电荷分布边界，以较小者为准。
 3. **逐区解场并检查边界。** 均匀介质中 $\mathbf D=\varepsilon\mathbf E$，将 $Q_{\mathrm f,\mathrm{in}}$ 分别除以 $\varepsilon\,4\pi r^2$ 或 $\varepsilon\,2\pi s\ell$。在分界面用自由面电荷与法向 $D$ 的跳量复核。
@@ -80,6 +104,10 @@
 由点电荷的径向场通过包围其电荷的球面可得通量 $q/\varepsilon_0$，以微元所张的立体角推广至任意闭面，外部点电荷的净立体角为零。结合叠加可得一般通量式。<span class="hl-warn">高斯定理对任意闭面成立；只有足够对称时才可由一个通量直接解出一点的场强。</span> [课件《静电场（一）》 · PDF 第 14–19 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=14) · [课件《静电场（二）》 · PDF 第 48–51 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=48)
 
 <div class="hl-key hl-formula">
+
+$$
+\iint_{\partial V}\mathbf E\cdot\mathrm d\mathbf S=\frac{Q_{\rm in}}{\varepsilon_0},\quad\nabla\cdot\mathbf E=\frac{\rho}{\varepsilon_0}
+$$
 
 $$
 \iint_{\partial V}\mathbf D\cdot\mathrm d\mathbf S=Q_{\mathrm f,\mathrm{in}},
@@ -117,10 +145,62 @@ $$
 
 取 $\mathbf n$ 从介质 1 指向 2。跨界面缩小扁圆柱，侧面积趋零而顶底面贡献 $D_{2n}-D_{1n}$；跨界面缩小矩形环路，两条短边贡献趋零，得切向连续。[课件《静电场（一）》 · PDF 第 63–69 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=63)
 
+电偶极子的位移 $\boldsymbol\ell$ 从负电荷指向正电荷。偶极矩相同时，$n_d$ 为单位体积内偶极子数。线性各向同性介质中极化率为 $\chi_e$。两侧外法向相反，束缚面电荷等于两侧极化强度外法向分量之和。沿共同法向由 1 至 2，以电位负梯度代入电位移跳跃式，得下式。课件第 70 页法向从 2 指向 1，对应的导数项次序与此处相反。体密度式使用局部散度，单侧面密度式采用外法向。（课件《静电场（一）》PDF 第 50–52、55–57、63–70 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\mathbf p=q\boldsymbol\ell,\quad\mathbf P=\lim_{\Delta V\to0}\frac{\sum_i\mathbf p_i}{\Delta V}
+$$
+
+$$
+\mathbf P=n_d\mathbf p=\varepsilon_0\chi_e\mathbf E
+$$
+
+$$
+\rho_P=-\nabla\cdot\mathbf P,\quad\rho_{sP}=\mathbf P\cdot\mathbf n_{\rm out}
+$$
+
+$$
+\mathbf D=\varepsilon_0\mathbf E+\mathbf P
+$$
+
+$$
+\mathbf D=\varepsilon_0(1+\chi_e)\mathbf E
+$$
+
+$$
+\oint_S\mathbf D\cdot\mathrm d\mathbf S=Q_{\rm f},\quad\nabla\cdot\mathbf D=\rho_{\rm f}
+$$
+
+$$
+\rho_{sP}=-\mathbf n\cdot(\mathbf P_2-\mathbf P_1)
+$$
+
+$$
+\varphi_1=\varphi_2,\quad \varepsilon_1\partial_n\varphi_1-\varepsilon_2\partial_n\varphi_2=\sigma_{\mathrm f}
+$$
+
+</div>
+
 $$
 \mathbf n\cdot(\mathbf D_2-\mathbf D_1)=\sigma_{\mathrm f},\qquad
 \mathbf n\times(\mathbf E_2-\mathbf E_1)=\mathbf0 .
 $$
+
+由 $\mathbf D$ 的法向跳跃式还可得到下列特例。此处 $\mathbf n_c$ 由导体指向介质。导体表面的等位条件还给出切向电场为零。（课件《静电场（一）》PDF 第 66–71 页）
+
+<div class="hl-key hl-formula">
+
+$$
+D_{2n}-D_{1n}=\sigma_{\rm f},\quad E_{1t}=E_{2t}
+$$
+
+$$
+\mathbf E_{\rm in}=\mathbf0,\quad \mathbf n_c\cdot\mathbf D_{\rm out}=\sigma_{\rm f},\quad E_{\rm out,t}=0
+$$
+
+</div>
 
 无自由面电荷时，若 $\theta_i$ 为场线相对共同法线的角度，$\tan\theta_i=E_t/E_{in}=\varepsilon_iE_t/D_n$，因此 $\tan\theta_1/\tan\theta_2=\varepsilon_1/\varepsilon_2$（分母非零时）。有自由面电荷时改用原始跳跃式。静电平衡导体内部 $\mathbf E=\mathbf0$，其表面为等位面且外侧 $D_n=\sigma_{\mathrm f}$（法向朝外）。对接地导体空腔，内源可在内壁引起感应电荷，外部在无其他源时由零位边界与唯一性确定为零场。[课件《静电场（一）》 · PDF 第 34–43 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=34)
 
@@ -154,6 +234,20 @@ $$
 
 ## 1.4 势方程与唯一性
 
+均匀介质中无自由体电荷时，电通量守恒。均匀带电区由高斯定律得到泊松方程。（课件《静电场（一）》PDF 第 73、76 页，《静电场（二）》PDF 第 49 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\nabla^2\varphi=-\rho_{\rm f}/\varepsilon
+$$
+
+$$
+\nabla\cdot\mathbf E=0,\quad\nabla^2\varphi=0
+$$
+
+</div>
+
 静电场 $\oint \mathbf E\cdot\mathrm d\boldsymbol\ell=0$。将势函数和本构代入通量方程，得到 $-\nabla\cdot(\varepsilon\nabla\varphi)=\rho_{\mathrm f}$。若 $\varepsilon$ 常数则为泊松方程 $\nabla^2\varphi=-\rho_{\mathrm f}/\varepsilon$；无自由体电荷区化为拉普拉斯方程。分片常数介质逐区解方程，在界面拼接 $\varphi$ 与法向 $D$ 条件。[教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 29–36 页（第 1 章第 3 节，印刷页 19–26）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=29)
 
 两组解之差 $u$ 满足齐次方程。对 $\nabla\cdot(u\varepsilon\nabla u)$ 积分，得到 $\int_V\varepsilon|\nabla u|^2\mathrm dV=\int_{\partial V}u\varepsilon\partial_nu\,\mathrm dS$。同一电位边界或同一法向通量边界令右端为零，故两解的场相同；纯通量条件下势还差一个参考常数，且通量数据须满足总电荷约束。这是检验镜像构造的依据。[课件《静电场（二）》 · PDF 第 47–54 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=47)
@@ -162,9 +256,23 @@ $$
 
 ### 平面与球面
 
+平面界面的反射源与透射源由两侧电位及法向电位移连续确定。接地球按课件记球半径为 $R$，源距为 $d$，像距为 $b$，课件以正源电荷为例，像电荷大小记作 $q'=Rq/d$，求电位时须取负号。（课件《静电场（二）》PDF 第 12、14 页）
+
+<div class="hl-key hl-formula">
+
+$$
+q'=\frac{\varepsilon_1-\varepsilon_2}{\varepsilon_1+\varepsilon_2}q,\quad q''=\frac{2\varepsilon_2 q}{\varepsilon_1+\varepsilon_2}
+$$
+
+$$
+b=\frac{R^2}{d},\quad \lvert q'\rvert=\frac Rd\lvert q\rvert
+$$
+
+</div>
+
 - **接地平面。** 真实点电荷 $q$ 位于 $(0,0,h)$，在 $(0,0,-h)$ 放镜像 $-q$。平面上到两电荷的距离相同，电位为零。上半空间解为 $\varphi=q(1/R_+-1/R_-)/(4\pi\varepsilon)$。由导体外侧法向电场得 $\sigma_{\mathrm f}(s)=-qh/[2\pi(s^2+h^2)^{3/2}]$，对平面积分为 $-q$。[课件《静电场（二）》 · PDF 第 5–10 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=5)
 - **两介质平面。** 电荷在介质 1，至界面距离为 $h$，界面无自由面电荷。设介质 1 用同侧实荷加反射点 $q'$，介质 2 用实荷所在位置的等效点 $q''$。界面上的 $\varphi$ 连续与 $D_n$ 连续分别给 $(q+q')/\varepsilon_1=q''/\varepsilon_2$、$q-q'=q''$，解得 $q'=(\varepsilon_1-\varepsilon_2)q/(\varepsilon_1+\varepsilon_2)$ 与 $q''=2\varepsilon_2q/(\varepsilon_1+\varepsilon_2)$。[课件《静电场（二）》 · PDF 第 11–13 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=11)
-- **接地球。** 球半径 $a$，实荷距球心 $b>a$，镜像与实荷同轴，$b'=a^2/b$、$q'=-aq/b$。把余弦定理分别用于球面点到两个源的距离，得 $R'=(a/b)R$，于是球面电位为零。孤立中性球再加中心电荷 $-q'$ 以满足球的总电荷约束，球面势随之为常数。[课件《静电场（二）》 · PDF 第 14–17 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=14)
+- **接地球。** 球半径 $a$，实荷距球心 $b > a$，镜像与实荷同轴，$b'=a^2/b$、$q'=-aq/b$。把余弦定理分别用于球面点到两个源的距离，得 $R'=(a/b)R$，于是球面电位为零。孤立中性球再加中心电荷 $-q'$ 以满足球的总电荷约束，球面势随之为常数。[课件《静电场（二）》 · PDF 第 14–17 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=14)
 
 <figure>
 
@@ -182,7 +290,21 @@ $$
 
 ### 圆柱镜像与两根平行圆柱
 
-与接地圆柱平行的无限线电荷位于距轴 $b>a$ 处。反演线距轴 $a^2/b$，镜像线密度 $-\lambda$；叠加势为 $\lambda\ln(R'/R)/(2\pi\varepsilon)+C_0$。圆柱表面 $R'/R=a/b$，故 $C_0=\lambda\ln(b/a)/(2\pi\varepsilon)$。该参考下远处势趋于常数。[教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 45–50 页（第 1 章第 6 节，印刷页 35–40）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=45)
+本式沿用课件局部记号，圆心距原点 $h$，两电轴在 $x=\pm b$。反演距离之积等于半径平方。电力线切向与场强平行，所得圆族与等位圆族正交。（课件《静电场（二）》PDF 第 20 页）
+
+<div class="hl-key hl-formula">
+
+$$
+a^2=h^2-b^2=(h+b)(h-b)
+$$
+
+$$
+\frac{\mathrm dy}{\mathrm dx}=\frac{E_y}{E_x}\quad(E_x\ne0)
+$$
+
+</div>
+
+与接地圆柱平行的无限线电荷位于距轴 $b > a$ 处。反演线距轴 $a^2/b$，镜像线密度 $-\lambda$；叠加势为 $\lambda\ln(R'/R)/(2\pi\varepsilon)+C_0$。圆柱表面 $R'/R=a/b$，故 $C_0=\lambda\ln(b/a)/(2\pi\varepsilon)$。该参考下远处势趋于常数。[教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 45–50 页（第 1 章第 6 节，印刷页 35–40）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=45)
 
 <figure>
 
@@ -191,7 +313,7 @@ $$
 <figcaption>两根平行线电荷的等位圆族（图 1-40）。来源 <a href="https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=46">教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 46 页（印刷页 36，图 1-40）</a>。</figcaption>
 </figure>
 
-等半径 $a$、轴距 $d>2a$ 的双线，取圆心在 $x=\pm c$，$c=d/2$。两个电轴在 $x=\pm h$，其中 $h=\sqrt{c^2-a^2}$，因为每个圆心到两电轴的距离之积为 $(c-h)(c+h)=a^2$。设 $R_\pm$ 是到正、负电轴的距离，则 $\varphi=\lambda\ln(R_-/R_+)/(2\pi\varepsilon)$。在正圆柱最外点 $x=c+a$，距离比 $(c+a+h)/(c+a-h)=(c+h)/a$。另一圆柱比值互逆，所以电压是正极电位的两倍。
+等半径 $a$、轴距 $d > 2a$ 的双线，取圆心在 $x=\pm c$，$c=d/2$。两个电轴在 $x=\pm h$，其中 $h=\sqrt{c^2-a^2}$，因为每个圆心到两电轴的距离之积为 $(c-h)(c+h)=a^2$。设 $R_\pm$ 是到正、负电轴的距离，则 $\varphi=\lambda\ln(R_-/R_+)/(2\pi\varepsilon)$。在正圆柱最外点 $x=c+a$，距离比 $(c+a+h)/(c+a-h)=(c+h)/a$。另一圆柱比值互逆，所以电压是正极电位的两倍。
 
 $$
 U=\frac{\lambda}{\pi\varepsilon}\operatorname{arcosh}\frac{d}{2a},
@@ -208,6 +330,16 @@ $$
 </figure>
 
 ## 1.6 电容和部分电容
+
+线性双导体系统的电容由正极电荷与极间电压之比确定。（课件《静电场（二）》PDF 第 25 页）
+
+<div class="hl-key hl-formula">
+
+$$
+C=Q/U
+$$
+
+</div>
 
 电容四步法：先假定两极各带 $\pm Q$；由对称性或边值问题求场；从正极向负极沿路径积分 $\mathbf E$ 得 $U$；以 $C=Q/U$ 消掉假定的 $Q$。同轴几何中取内外半径 $a,b$、长度 $\ell$，忽略端部。代入 $E_s=Q/(2\pi\varepsilon\ell s)$ 得 $U=Q\ln(b/a)/(2\pi\varepsilon\ell)$，故 $C'=2\pi\varepsilon/\ln(b/a)$。同心球的径向面积改为 $4\pi r^2$，得 $C=4\pi\varepsilon ab/(b-a)$。[课件《静电场（二）》 · PDF 第 25–26 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=25) · [课件《恒定电场》 · PDF 第 18 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=18)
 
@@ -229,9 +361,70 @@ $$
 
 ## 1.7 静电能与虚位移
 
+计算受力时取外场，排除电荷元自身的场。广义力与共轭坐标增量的乘积为元功。广义力恒定时，功等于广义力与广义坐标变化量的乘积。（课件《静电场（二）》PDF 第 40 页）
+
+| 广义坐标 | 广义力 | 元功 |
+| --- | --- | --- |
+| 距离 | 力 | $F\,\mathrm dx$ |
+| 面积 | 表面张力 | $g_s\,\mathrm dS$ |
+| 体积 | 压强 | $p\,\mathrm dV$ |
+| 转角 | 转矩 | $T\,\mathrm d\theta$ |
+
+固定电荷时场能减少量等于机械功，固定电位时还须计入电源功。法拉第电通量管在各向同性线性介质中沿场线受纵向拉应力，侧面受等值压力，单位为 $\mathrm{N/m^2}$。（课件《静电场（二）》PDF 第 40–41、44 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\mathrm dW_{\rm mech}=F_g\,\mathrm dg
+$$
+
+$$
+\mathbf f=q\mathbf E,\quad\mathrm d\mathbf f=\mathbf E\,\mathrm dq,\quad\mathbf f=\int\mathbf E\,\mathrm dq
+$$
+
+$$
+F_g=-\left.\frac{\partial W_e}{\partial g}\right|_Q,\quad F_g=\left.\frac{\partial W_e}{\partial g}\right|_{\varphi}
+$$
+
+$$
+f=\tfrac12\mathbf D\cdot\mathbf E
+$$
+
+</div>
+
 线性、随建场缓慢变化的介质中，将源从零按同一比例增至最终值，对建场功积分得 $W_e=\frac12\sum_iQ_i\varphi_i$（导体系统），或 $W_e=\frac12\int_V\mathbf E\cdot\mathbf D\,\mathrm dV$（全场能量）。后式可从 $\nabla\cdot(\varphi\mathbf D)=\mathbf D\cdot\nabla\varphi+\varphi\rho_{\mathrm f}$ 积分得到，截断场域时须保留边界项。[课件《静电场（二）》 · PDF 第 34–39 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=34)
 
 广义位移 $x$ 正向先由自己规定。隔离极板时 $Q$ 固定，$F_x=-\partial W_e/\partial x|_Q$。接恒压源时，$\mathrm dW_{\mathrm{源}}=U\,\mathrm dQ=U^2\mathrm dC$，储能只增加其中一半，故 $F_x=+\partial(CU^2/2)/\partial x|_U$。以平行板间距 $x$ 为位移，$C=\varepsilon A/x$，两种约束均给 $F_x=-\varepsilon A E^2/2$，表示吸引。[课件《静电场（二）》 · PDF 第 40–45 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=40)
+
+线性系统按电荷分布选取积分域。各式中的二分之一来自建场过程中电位的平均值。场能积分取全场。（课件《静电场（二）》PDF 第 35、37 页）
+
+<div class="hl-key hl-formula">
+
+$$
+W_e=\tfrac12\int_V\rho\varphi\,\mathrm dV
+$$
+
+$$
+W_e=\tfrac12\int_S\sigma\varphi\,\mathrm dS
+$$
+
+$$
+W_e=\tfrac12\int_l\lambda\varphi\,\mathrm dl
+$$
+
+$$
+W_e=\tfrac12\sum_i Q_i\varphi_i
+$$
+
+$$
+w_e=\tfrac12\mathbf D\cdot\mathbf E,\quad W_e=\int_V w_e\,\mathrm dV
+$$
+
+$$
+W_e=\tfrac12\int_V\mathbf D\cdot\mathbf E\,\mathrm dV
+$$
+
+</div>
 
 <figure>
 

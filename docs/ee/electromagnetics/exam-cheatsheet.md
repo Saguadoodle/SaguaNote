@@ -1,6 +1,6 @@
 # 期末核心公式与定理速查表
 
-> 公式采用本课程的场量约定。界面法向从区域 1 指向 2；球极角 $\theta$ 从 $+z$ 量起，圆柱径向记为 $s$；正弦场用 $e^{j\omega t}$ 峰值相量。[《2023 电磁场总复习》 · 四部分复习提纲](https://drive.google.com/file/d/1WeAYTJEux5ljKMoS3iuYronI2gy0FDEz/view) · [课件《绪论与矢量分析》 · PDF 第 9–15 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=9) · [课件《时变电磁场》 · PDF 第 19–21 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=19)
+> 公式采用本课程的场量约定。界面法向从区域 1 指向 2；球极角 $\theta$ 从 $+z$ 量起，圆柱径向记为 $s$；正弦场用 $e^{j\omega t}$ 有效值相量。[《2023 电磁场总复习》 · 四部分复习提纲](https://drive.google.com/file/d/1WeAYTJEux5ljKMoS3iuYronI2gy0FDEz/view) · [课件《绪论与矢量分析》 · PDF 第 9–15 页](https://drive.google.com/file/d/19z8QMl65_UrP7e-Sh5pz1xWimR0PhCyQ/view#page=9) · [课件《时变电磁场》 · PDF 第 19–21 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=19)
 
 ## 考前单页提要
 
@@ -13,7 +13,7 @@
 | 对称磁场 | $\oint\mathbf H\cdot\mathrm d\boldsymbol\ell=I_{\mathrm f}$，有向包围电流决定环量。薄磁通带仅与部分内导体电流交链。 |
 | 时变场 | $\nabla\times\mathbf E=-\partial_t\mathbf B$、$\nabla\times\mathbf H=\mathbf J+\partial_t\mathbf D$。相量法把 $\partial_t$ 换成 $j\omega$。 |
 | 端口计算 | $C=Q/U,\ G=I/U,\ L=\Psi/I,\ M=\Psi_{21}/I_1$。带撇号的场参数按单位长度。 |
-| 力与能流 | 固定 $Q,\Psi$ 对场能取负导数；固定 $U,I$ 对共能取正导数。瞬时 $\mathbf S=\mathbf E\times\mathbf H$，平均用 $\operatorname{Re}(\tilde{\mathbf E}\times\tilde{\mathbf H}^{*})/2$。 |
+| 力与能流 | 固定 $Q,\Psi$ 对场能取负导数；固定 $U,I$ 对共能取正导数。瞬时 $\mathbf S=\mathbf E\times\mathbf H$，平均用 $\operatorname{Re}(\dot{\mathbf E}\times\dot{\mathbf H}^{*})$。 |
 
 ## 正交坐标算子
 
@@ -91,6 +91,16 @@ $$
 
 ## 高斯定理、镜像与静电比拟
 
+线性介质中对最终电荷分布积分，电通量管压力取大小。（课件《静电场（二）》PDF 第 35–44 页）
+
+<div class="hl-key hl-formula">
+
+$$
+W_e=\tfrac12\int\varphi\,\mathrm dq,\quad f_e=\tfrac12\mathbf D\cdot\mathbf E
+$$
+
+</div>
+
 **高斯三步法**。① 判电荷、介质与边界共同具有的对称性。② 写封闭通量与实际包围电荷，球用 $4\pi r^2D_r$，柱用 $2\pi s\ell D_s$。③ 逐区求场，检查法向跃变量。例：均匀带电球内外 $E_r$ 分别与 $r$、$r^{-2}$ 成比例；无限线荷 $E_s=\lambda/(2\pi\varepsilon s)$。[课件《静电场（一）》 · PDF 第 14–19 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=14)
 
 | 镜像构型 | 镜像量与有效区 |
@@ -115,6 +125,28 @@ $$
 
 ## 典型几何中的电容、电导和电感
 
+深埋球用半径 $a$，细长直立管用长度 $l$ 和直径 $d$。截线法向位于电流面内。土壤对空气取 $I'=I, I''=0$。（课件《恒定电场》PDF 第 4–5、12–17、24–25 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\mathbf J=\rho\mathbf v,\quad\mathbf K=\sigma\mathbf v,\quad I=\int_l K_n\,\mathrm dl
+$$
+
+$$
+\varphi_1=\varphi_2,\quad\gamma_1\partial_n\varphi_1=\gamma_2\partial_n\varphi_2
+$$
+
+$$
+I'=\frac{\gamma_1-\gamma_2}{\gamma_1+\gamma_2}I,\quad I''=I-I'
+$$
+
+$$
+R_a=\frac1{4\pi\gamma a},\quad R_l\approx\frac{\ln(4l/d)}{2\pi\gamma l}
+$$
+
+</div>
+
 下表默认线性、各向同性，忽略几何端部或边缘。$a,b$ 表示内、外半径，$\ell$ 表示有效长度。[课件《静电场（二）》 · PDF 第 25–33 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=25) · [课件《恒定电场》 · PDF 第 17–26 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=17) · [课件《恒定磁场》 · PDF 第 48–56 页](https://drive.google.com/file/d/12HI-9-2sFf28i7iUD-Pwzt8Dgwj9hyOd/view#page=48)
 
 | 模型 | 结果 | 条件 |
@@ -131,6 +163,20 @@ $$
 $C=Q/U$ 的四步为假定 $Q$、求 $\mathbf E$、积分得 $U$、取比；$G=I/U$ 可用同一程序换成电流通量。多端口部分量由导纳或感应系数矩阵求，互有支路为负的非对角元，对参考导体的支路为行和。[课件《静电场（二）》 · PDF 第 26–33 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=26) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 97–101 页（第 2 章第 4 节，印刷页 87–91）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=97)
 
 ## 麦克斯韦方程组与能流
+
+沿用第 4 章记号，$\mathbf E_e$ 为局外场。恒定时净流出功率等于电源功率减去焦耳损耗。下式上点表示有效值，波浪号场量表示峰值。（课件《时变电磁场》PDF 第 16、19–20 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\oint_S\mathbf S\cdot\mathrm d\mathbf S=\int_V(\mathbf E_e\cdot\mathbf J-J^2/\gamma)\,\mathrm dV
+$$
+
+$$
+\tilde{\mathbf S}=\dot{\mathbf E}\times\dot{\mathbf H}^*=\tfrac12\tilde{\mathbf E}\times\tilde{\mathbf H}^*
+$$
+
+</div>
 
 <div class="hl-key hl-formula">
 
@@ -150,14 +196,48 @@ $$
 
 | 微分形式 | $e^{j\omega t}$ 相量形式 |
 | --- | --- |
-| $\nabla\times\mathbf H=\mathbf J+\partial_t\mathbf D$ | $\nabla\times\tilde{\mathbf H}=\tilde{\mathbf J}+j\omega\tilde{\mathbf D}$ |
-| $\nabla\times\mathbf E=-\partial_t\mathbf B$ | $\nabla\times\tilde{\mathbf E}=-j\omega\tilde{\mathbf B}$ |
-| $\nabla\cdot\mathbf B=0$ | $\nabla\cdot\tilde{\mathbf B}=0$ |
-| $\nabla\cdot\mathbf D=\rho_{\mathrm f}$ | $\nabla\cdot\tilde{\mathbf D}=\tilde\rho_{\mathrm f}$ |
+| $\nabla\times\mathbf H=\mathbf J+\partial_t\mathbf D$ | $\nabla\times\dot{\mathbf H}=\dot{\mathbf J}+j\omega\dot{\mathbf D}$ |
+| $\nabla\times\mathbf E=-\partial_t\mathbf B$ | $\nabla\times\dot{\mathbf E}=-j\omega\dot{\mathbf B}$ |
+| $\nabla\cdot\mathbf B=0$ | $\nabla\cdot\dot{\mathbf B}=0$ |
+| $\nabla\cdot\mathbf D=\rho_{\mathrm f}$ | $\nabla\cdot\dot{\mathbf D}=\dot\rho_{\mathrm f}$ |
 
-固定回路用积分式；有运动边界时 $\mathcal E=\oint(\mathbf E+\mathbf v\times\mathbf B)\cdot\mathrm d\boldsymbol\ell=-\mathrm d\Phi/\mathrm dt$。线性无色散媒质的瞬时功率式为 $\nabla\cdot(\mathbf E\times\mathbf H)=-\mathbf J\cdot\mathbf E-\partial_t(w_e+w_m)$，实数本构时峰值复能流为 $\tilde{\mathbf S}=\tilde{\mathbf E}\times\tilde{\mathbf H}^*/2$。[课件《时变电磁场》 · PDF 第 3–9 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=3) · [课件《时变电磁场》 · PDF 第 15–23 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=15)
+固定回路用积分式；有运动边界时 $\mathcal E=\oint(\mathbf E+\mathbf v\times\mathbf B)\cdot\mathrm d\boldsymbol\ell=-\mathrm d\Phi/\mathrm dt$。线性无色散媒质的瞬时功率式为 $\nabla\cdot(\mathbf E\times\mathbf H)=-\mathbf J\cdot\mathbf E-\partial_t(w_e+w_m)$，实数本构时有效值复能流为 $\tilde{\mathbf S}=\dot{\mathbf E}\times\dot{\mathbf H}^*$。[课件《时变电磁场》 · PDF 第 3–9 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=3) · [课件《时变电磁场》 · PDF 第 15–23 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=15)
 
 ## 虚位移与符号防错
+
+均匀无界介质中，磁矢位积分按体、面、线源择一。方括号表示区域 2 减区域 1，标量磁位取无自由面电流且参考一致的情形。电、磁通量管应力均取大小。（课件《恒定磁场》PDF 第 10、29–31、38–40、59–65 页）
+
+<div class="hl-key hl-formula">
+
+$$
+\mathbf B\times\mathrm d\boldsymbol\ell=\mathbf0,\quad\mathbf T=\mathbf m\times\mathbf B
+$$
+
+$$
+\frac{4\pi}\mu\mathbf A=\int_V\frac{\mathbf J}R\,\mathrm dV
+$$
+
+$$
+\frac{4\pi}\mu\mathbf A=\int_S\frac{\mathbf K}R\,\mathrm dS
+$$
+
+$$
+\frac{4\pi}\mu\mathbf A=\int_l\frac{I\,\mathrm d\boldsymbol\ell}R
+$$
+
+$$
+\mathbf A_1=\mathbf A_2,\quad\mathbf n\times[\mu^{-1}\nabla\times\mathbf A]=\mathbf K_{\rm f}
+$$
+
+$$
+[\varphi_m]=0,\quad[\mu\partial_n\varphi_m]=0
+$$
+
+$$
+f_m=w_m=\tfrac12\mathbf H\cdot\mathbf B=\frac{B^2}{2\mu}
+$$
+
+</div>
 
 | 约束 | 固定的量 | 线性系统广义力 |
 | --- | --- | --- |
@@ -171,7 +251,7 @@ $$
 
 - 取电位差时用 $\varphi(A)-\varphi(B)=\int_A^B\mathbf E\cdot\mathrm d\boldsymbol\ell$。折射角相对法线，互感符号随任一个回路参考方向翻转。
 - 界面跳量一律按“侧 2 减侧 1”。回路正向与曲面法向成右手关系，封闭面法向朝外。
-- 相量内使用共轭。峰值相量计算平均功率有 $1/2$；改用 RMS 相量则去掉该系数。
+- 计算复功率时取磁场相量的共轭。有效值直接相乘，峰值相量的乘积须乘 $1/2$。
 - 线性系统固定源量才能使用表中的二次能量。能量有多个回路时须保留互感项；磁链 $\Psi$ 已计匝数。
 
 对照 [课件《静电场（二）》 · PDF 第 40–45 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=40) · [课件《恒定磁场》 · PDF 第 58–65 页](https://drive.google.com/file/d/12HI-9-2sFf28i7iUD-Pwzt8Dgwj9hyOd/view#page=58) · [课件《时变电磁场》 · PDF 第 15–23 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=15)
