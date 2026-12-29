@@ -165,6 +165,7 @@ export default defineConfig({
           text: '新能源电力系统规划与运行',
           items: [
             { text: '课程概览', link: '/ee/renewable-planning/' },
+            { text: '期末复习总纲', link: '/ee/renewable-planning/final-review-outline' },
             { text: '期末核心公式与模型速查表', link: '/ee/renewable-planning/exam-cheatsheet' }
           ]
         },
@@ -189,6 +190,7 @@ export default defineConfig({
           text: '电力系统分析的计算机基础',
           items: [
             { text: '课程概览', link: '/ee/power-system-computing/' },
+            { text: '期末复习总纲', link: '/ee/power-system-computing/final-review-outline' },
             { text: '期末复习课脉络与综合自测', link: '/ee/power-system-computing/review-lecture-notes' },
             { text: '期末核心公式与算法速查表', link: '/ee/power-system-computing/exam-cheatsheet' }
           ]
