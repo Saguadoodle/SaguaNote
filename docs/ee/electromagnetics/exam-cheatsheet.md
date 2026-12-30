@@ -82,7 +82,7 @@ $$
 
 下表的 $\rho_{\mathrm f}$ 为自由体电荷密度，$\sigma_{\mathrm f}$ 为自由面电荷密度，$\mathbf J$ 为自由电流密度，$\mathbf K_{\mathrm f}$ 为自由面电流密度。[课件《静电场（一）》 · PDF 第 63–69 页](https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=63) · [课件《恒定电场》 · PDF 第 9–15 页](https://drive.google.com/file/d/11D7bnPnVoSM6lzCb3m11NcXloDuMyEmI/view#page=9) · [课件《恒定磁场》 · PDF 第 26–29 页](https://drive.google.com/file/d/12HI-9-2sFf28i7iUD-Pwzt8Dgwj9hyOd/view#page=26) · [课件《时变电磁场》 · PDF 第 8–9 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=8)
 
-| 场 | 源和旋度条件 | 边界（逐列看法向、切向） | 位与本构 |
+| 场 | 源和旋度条件 | 边界条件 | 位与本构 |
 | --- | --- | --- | --- |
 | 静电场 | $\nabla\cdot\mathbf D=\rho_{\mathrm f}$，$\nabla\times\mathbf E=0$ | $\Delta D_n=\sigma_{\mathrm f}$，$\Delta\mathbf E_t=0$ | $\mathbf E=-\nabla\varphi$，$\mathbf D=\varepsilon\mathbf E$ |
 | 恒定电场（电源外） | $\nabla\cdot\mathbf J=0$，$\nabla\times\mathbf E=0$ | $\Delta J_n=0$，$\Delta\mathbf E_t=0$ | $\mathbf E=-\nabla\varphi$，$\mathbf J=\gamma\mathbf E$ |
@@ -95,8 +95,16 @@ $$
 
 <div class="hl-key hl-formula">
 
+**静电能**
+
 $$
-W_e=\tfrac12\int\varphi\,\mathrm dq,\quad f_e=\tfrac12\mathbf D\cdot\mathbf E
+W_e=\tfrac12\int\varphi\,\mathrm dq
+$$
+
+**电通量管张力**
+
+$$
+f_e=\tfrac12\mathbf D\cdot\mathbf E
 $$
 
 </div>
@@ -129,20 +137,58 @@ $$
 
 <div class="hl-key hl-formula">
 
-$$
-\mathbf J=\rho\mathbf v,\quad\mathbf K=\sigma\mathbf v,\quad I=\int_l K_n\,\mathrm dl
-$$
+**体电流密度**
 
 $$
-\varphi_1=\varphi_2,\quad\gamma_1\partial_n\varphi_1=\gamma_2\partial_n\varphi_2
+\mathbf J=\rho\mathbf v
 $$
 
-$$
-I'=\frac{\gamma_1-\gamma_2}{\gamma_1+\gamma_2}I,\quad I''=I-I'
-$$
+**面电流密度**
 
 $$
-R_a=\frac1{4\pi\gamma a},\quad R_l\approx\frac{\ln(4l/d)}{2\pi\gamma l}
+\mathbf K=\sigma\mathbf v
+$$
+
+**截线电流**
+
+$$
+I=\int_l K_n\,\mathrm dl
+$$
+
+**电位连续**
+
+$$
+\varphi_1=\varphi_2
+$$
+
+**法向电流连续**
+
+$$
+\gamma_1\partial_n\varphi_1=\gamma_2\partial_n\varphi_2
+$$
+
+**镜像电流**
+
+$$
+I'=\frac{\gamma_1-\gamma_2}{\gamma_1+\gamma_2}I
+$$
+
+**透射电流**
+
+$$
+I''=I-I'
+$$
+
+**球形电极接地电阻**
+
+$$
+R_a=\frac1{4\pi\gamma a}
+$$
+
+**管形电极接地电阻**
+
+$$
+R_l\approx\frac{\ln(4l/d)}{2\pi\gamma l}
 $$
 
 </div>
@@ -162,15 +208,88 @@ $$
 
 $C=Q/U$ 的四步为假定 $Q$、求 $\mathbf E$、积分得 $U$、取比；$G=I/U$ 可用同一程序换成电流通量。多端口部分量由导纳或感应系数矩阵求，互有支路为负的非对角元，对参考导体的支路为行和。[课件《静电场（二）》 · PDF 第 26–33 页](https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=26) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 97–101 页（第 2 章第 4 节，印刷页 87–91）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=97)
 
+## 恒定磁场与磁路
+
+真空用磁感应强度，介质用磁场强度计自由电流。磁化表面取外法向。磁路节点按流出计正，回路按绕向计安匝。[第 3 章 §3.1–3.2、§3.6](./ch03-magnetostatics)
+
+<div class="hl-key hl-formula">
+
+**安培力定律**
+
+$$
+\mathbf F=\oint_l I\,\mathrm d\boldsymbol\ell\times\mathbf B
+$$
+
+**真空安培环路定律**
+
+$$
+\oint_L\mathbf B\cdot\mathrm d\boldsymbol\ell=\mu_0\sum_k I_k,\quad\nabla\times\mathbf B=\mu_0\mathbf J
+$$
+
+**介质安培环路定律**
+
+$$
+\oint_L\mathbf H\cdot\mathrm d\boldsymbol\ell=\sum_k I_k,\quad\nabla\times\mathbf H=\mathbf J
+$$
+
+**体磁化电流密度**
+
+$$
+\mathbf J_M=\mathbf J_m=\nabla\times\mathbf M
+$$
+
+**面磁化电流密度**
+
+$$
+\mathbf J_{SM}=\mathbf K_m=\mathbf M\times\hat{\mathbf n}
+$$
+
+**磁动势**
+
+$$
+F_m=NI
+$$
+
+**磁阻**
+
+$$
+R_m=\frac{l}{\mu S}
+$$
+
+**磁路欧姆定律**
+
+$$
+\Phi=F_m/R_m
+$$
+
+**节点磁通守恒**
+
+$$
+\sum_i\Phi_i=0
+$$
+
+**回路磁压平衡**
+
+$$
+\sum_k H_k l_k=\sum_iN_iI_i
+$$
+
+
+</div>
+
 ## 麦克斯韦方程组与能流
 
 沿用第 4 章记号，$\mathbf E_e$ 为局外场。恒定时净流出功率等于电源功率减去焦耳损耗。下式上点表示有效值，波浪号场量表示峰值。（课件《时变电磁场》PDF 第 16、19–20 页）
 
 <div class="hl-key hl-formula">
 
+**恒定场坡印亭定理**
+
 $$
 \oint_S\mathbf S\cdot\mathrm d\mathbf S=\int_V(\mathbf E_e\cdot\mathbf J-J^2/\gamma)\,\mathrm dV
 $$
+
+**复坡印亭矢量**
 
 $$
 \tilde{\mathbf S}=\dot{\mathbf E}\times\dot{\mathbf H}^*=\tfrac12\tilde{\mathbf E}\times\tilde{\mathbf H}^*
@@ -180,16 +299,28 @@ $$
 
 <div class="hl-key hl-formula">
 
+**全电流定律**
+
 $$
-\begin{aligned}
-\oint_{\partial S}\mathbf H\cdot\mathrm d\boldsymbol\ell
- &=\iint_S(\mathbf J+\partial_t\mathbf D)\cdot\mathrm d\mathbf S,\\
-\oint_{\partial S}\mathbf E\cdot\mathrm d\boldsymbol\ell
- &=-\iint_S\partial_t\mathbf B\cdot\mathrm d\mathbf S,\\
-\iint_{\partial V}\mathbf B\cdot\mathrm d\mathbf S&=0,\\
-\iint_{\partial V}\mathbf D\cdot\mathrm d\mathbf S
- &=\iiint_V\rho_{\mathrm f}\,\mathrm dV .
-\end{aligned}
+\oint_L\mathbf H\cdot\mathrm d\boldsymbol\ell=\int_S(\mathbf J+\partial_t\mathbf D)\cdot\mathrm d\mathbf S
+$$
+
+**法拉第定律（固定回路）**
+
+$$
+\oint_L\mathbf E\cdot\mathrm d\boldsymbol\ell=-\int_S\partial_t\mathbf B\cdot\mathrm d\mathbf S
+$$
+
+**磁通连续性原理**
+
+$$
+\oint_S\mathbf B\cdot\mathrm d\mathbf S=0
+$$
+
+**电位移高斯定理**
+
+$$
+\oint_{\partial V}\mathbf D\cdot\mathrm d\mathbf S=\int_V\rho_{\rm f}\,\mathrm dV
 $$
 
 </div>
@@ -203,35 +334,88 @@ $$
 
 固定回路用积分式；有运动边界时 $\mathcal E=\oint(\mathbf E+\mathbf v\times\mathbf B)\cdot\mathrm d\boldsymbol\ell=-\mathrm d\Phi/\mathrm dt$。线性无色散媒质的瞬时功率式为 $\nabla\cdot(\mathbf E\times\mathbf H)=-\mathbf J\cdot\mathbf E-\partial_t(w_e+w_m)$，实数本构时有效值复能流为 $\tilde{\mathbf S}=\dot{\mathbf E}\times\dot{\mathbf H}^*$。[课件《时变电磁场》 · PDF 第 3–9 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=3) · [课件《时变电磁场》 · PDF 第 15–23 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=15)
 
+### 正弦动态位与自由空间短电流元
+
+取有效值相量，$\beta=2\pi/\lambda$。似稳近似要求传播相移很小，短电流元按均匀电流计算。[第 4 章 §4.5](./ch04-time-varying-fields)
+
+<div class="hl-key hl-formula">
+
+**复数达朗贝尔方程（磁矢位）**
+
+$$
+\nabla^2\dot{\mathbf A}+\beta^2\dot{\mathbf A}=-\mu\dot{\mathbf J}
+$$
+
+**复数达朗贝尔方程（电位）**
+
+$$
+\nabla^2\dot\varphi+\beta^2\dot\varphi=-\dot\rho/\varepsilon
+$$
+
+**似稳条件**
+
+$$
+\beta r\ll1,\quad r\ll\lambda
+$$
+
+**电偶极子辐射电阻**
+
+$$
+R_r=80\pi^2(\Delta l/\lambda)^2
+$$
+
+
+</div>
+
 ## 虚位移与符号防错
 
 均匀无界介质中，磁矢位积分按体、面、线源择一。方括号表示区域 2 减区域 1，标量磁位取无自由面电流且参考一致的情形。电、磁通量管应力均取大小。（课件《恒定磁场》PDF 第 10、29–31、38–40、59–65 页）
 
 <div class="hl-key hl-formula">
 
+**磁力线微分方程**
+
 $$
-\mathbf B\times\mathrm d\boldsymbol\ell=\mathbf0,\quad\mathbf T=\mathbf m\times\mathbf B
+\mathbf B\times\mathrm d\boldsymbol\ell=\mathbf0
 $$
+
+**磁偶极转矩**
+
+$$
+\mathbf T=\mathbf m\times\mathbf B
+$$
+
+**体电流磁矢位**
 
 $$
 \frac{4\pi}\mu\mathbf A=\int_V\frac{\mathbf J}R\,\mathrm dV
 $$
 
+**面电流磁矢位**
+
 $$
 \frac{4\pi}\mu\mathbf A=\int_S\frac{\mathbf K}R\,\mathrm dS
 $$
+
+**线电流磁矢位**
 
 $$
 \frac{4\pi}\mu\mathbf A=\int_l\frac{I\,\mathrm d\boldsymbol\ell}R
 $$
 
+**磁矢位边界条件**
+
 $$
 \mathbf A_1=\mathbf A_2,\quad\mathbf n\times[\mu^{-1}\nabla\times\mathbf A]=\mathbf K_{\rm f}
 $$
 
+**磁标位边界条件**
+
 $$
 [\varphi_m]=0,\quad[\mu\partial_n\varphi_m]=0
 $$
+
+**磁通管张力与磁能密度**
 
 $$
 f_m=w_m=\tfrac12\mathbf H\cdot\mathbf B=\frac{B^2}{2\mu}

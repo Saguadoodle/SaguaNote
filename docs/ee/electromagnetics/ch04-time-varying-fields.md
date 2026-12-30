@@ -8,9 +8,13 @@
 
 <div class="hl-key hl-formula">
 
+**法拉第电磁感应定律**
+
 $$
 \mathcal E=-\frac{\mathrm d\Psi}{\mathrm dt},\quad\Psi=N\Phi
 $$
+
+**感生电动势（变压器电势）**
 
 $$
 \mathcal E=\oint_L\mathbf E\cdot\mathrm d\boldsymbol\ell=-\int_S\partial_t\mathbf B\cdot\mathrm d\mathbf S
@@ -20,13 +24,23 @@ $$
 
 在固定回路 $C$ 中，先按所选曲面法向确定回路正向，再对磁通求时间导数，得 $\mathcal E=\oint_C\mathbf E\cdot\mathrm d\boldsymbol\ell=-\int_S\partial_t\mathbf B\cdot\mathrm d\mathbf S$。负号表示感应效应抵抗造成磁通变化的趋势。移动细线回路各元速度为 $\mathbf v$ 时，单位电荷另受 $\mathbf v\times\mathbf B$，故
 
+<div class="hl-key hl-formula">
+
+**动生电动势（发电机电势）**
+
 $$
-\mathcal E
-=\oint_{C(t)}(\mathbf E+\mathbf v\times\mathbf B)\cdot\mathrm d\boldsymbol\ell
-=-\frac{\mathrm d}{\mathrm dt}\iint_{S(t)}\mathbf B\cdot\mathrm d\mathbf S .
+\mathcal E_m=\oint_{C(t)}(\mathbf v\times\mathbf B)\cdot\mathrm d\boldsymbol\ell
 $$
 
-左侧可分感生项与动生项。右侧使用移动积分面的全导数；计算时可任选一个等价式。对固定线圈 $N$ 匝用磁链 $\Psi=N\Phi$。[课件《时变电磁场》 · PDF 第 3–5 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=3)
+**全感应电动势（动生与感生之和）**
+
+$$
+\begin{gathered}\mathcal E=\oint_{C(t)}(\mathbf v\times\mathbf B)\cdot\mathrm d\boldsymbol\ell\\-\int_{S(t)}\partial_t\mathbf B\cdot\mathrm d\mathbf S\end{gathered}
+$$
+
+</div>
+
+两项之和等于穿过移动回路的磁通对时间的全导数取负；计算时可任选一个等价式。对固定线圈 $N$ 匝用磁链 $\Psi=N\Phi$。[课件《时变电磁场》 · PDF 第 3–5 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=3)
 
 <figure>
 
@@ -48,8 +62,32 @@ $$
 
 <div class="hl-key hl-formula">
 
+**感应电场的旋度方程**
+
 $$
 \nabla\times\mathbf E=-\partial_t\mathbf B
+$$
+
+</div>
+
+<div class="hl-key hl-formula">
+
+**位移电流密度**
+
+$$
+\mathbf J_d=\partial_t\mathbf D
+$$
+
+**全电流定律（积分形式）**
+
+$$
+\oint_L\mathbf H\cdot\mathrm d\boldsymbol\ell=\int_S(\mathbf J+\mathbf J_d)\cdot\mathrm d\mathbf S
+$$
+
+**全电流定律（微分形式）**
+
+$$
+\nabla\times\mathbf H=\mathbf J+\mathbf J_d
 $$
 
 </div>
@@ -87,9 +125,19 @@ $$
 
 <div class="hl-key hl-formula">
 
+**磁场折射定律**
+
 $$
-\frac{\tan\alpha_1}{\tan\alpha_2}=\frac{\mu_1}{\mu_2},\quad\frac{\tan\beta_1}{\tan\beta_2}=\frac{\varepsilon_1}{\varepsilon_2}
+\frac{\tan\alpha_1}{\tan\alpha_2}=\frac{\mu_1}{\mu_2}
 $$
+
+**电场折射定律**
+
+$$
+\frac{\tan\beta_1}{\tan\beta_2}=\frac{\varepsilon_1}{\varepsilon_2}
+$$
+
+**理想导体表面边界条件**
 
 $$
 E_t=0,\quad D_n=\sigma_{\rm f},\quad H_t=K,\quad B_n=0
@@ -119,29 +167,47 @@ $$
 
 ## 4.4 坡印亭定理与复能流
 
-按课件记局外场为 $\mathbf E_e$，即第 2 章的 $\mathbf E_{\rm i}$。导电区内由 $\mathbf J=\gamma(\mathbf E+\mathbf E_e)$ 得到场对电荷的功率密度。记 $P_e$ 为局外场供给功率，$P_J$ 为焦耳损耗，积分仅计导电部分。取闭面向外为正。恒定时储能变化率为零，静止电荷与静止永磁体之间无净功率传输。有效值相量用上点表示，峰值相量用波浪号表示，峰值为有效值的 $\sqrt2$ 倍。（课件《时变电磁场》PDF 第 16、19–20 页）
+按课件记局外场为 $\mathbf E_e$。导电区内由 $\mathbf J=\gamma(\mathbf E+\mathbf E_e)$ 得到场对电荷的功率密度。记 $P_e$ 为局外场供给功率，$P_J$ 为焦耳损耗，积分仅计导电部分。取闭面向外为正。恒定时储能变化率为零，静止电荷与静止永磁体之间无净功率传输。有效值相量用上点表示，峰值相量用波浪号表示，峰值为有效值的 $\sqrt2$ 倍。（课件《时变电磁场》PDF 第 16、19–20 页）
 
 <div class="hl-key hl-formula">
 
+**坡印亭矢量**
+
 $$
-\mathbf S=\mathbf E\times\mathbf H,\quad P_e=\int_V\mathbf E_e\cdot\mathbf J\,\mathrm dV
+\mathbf S=\mathbf E\times\mathbf H
 $$
+
+**局外场供给功率**
+
+$$
+P_e=\int_V\mathbf E_e\cdot\mathbf J\,\mathrm dV
+$$
+
+**焦耳损耗功率**
 
 $$
 P_J=\int_V\frac{J^2}{\gamma}\,\mathrm dV
 $$
 
+**坡印亭定理（含局外场的积分形式）**
+
 $$
 \oint_S\mathbf S\cdot\mathrm d\mathbf S=P_e-P_J-\frac{\mathrm d(W_e+W_m)}{\mathrm dt}
 $$
+
+**恒定场坡印亭定理**
 
 $$
 \oint_S\mathbf S\cdot\mathrm d\mathbf S=\int_V\mathbf E_e\cdot\mathbf J\,\mathrm dV-\int_V\frac{J^2}{\gamma}\,\mathrm dV
 $$
 
+**复坡印亭矢量（有效值与峰值）**
+
 $$
 \tilde{\mathbf S}=\dot{\mathbf E}\times\dot{\mathbf H}^*=\tfrac12\tilde{\mathbf E}\times\tilde{\mathbf H}^*
 $$
+
+**平均功率流密度**
 
 $$
 \mathbf S_{\rm av}=\operatorname{Re}(\dot{\mathbf E}\times\dot{\mathbf H}^*)
@@ -152,6 +218,8 @@ $$
 对 $\mathbf S=\mathbf E\times\mathbf H$ 取散度，并代入两个旋度方程。对即时、线性、无色散且参数不随时间变化的介质，$\mathbf E\cdot\partial_t\mathbf D=\partial_t w_e$、$\mathbf H\cdot\partial_t\mathbf B=\partial_t w_m$，其中 $w_e=\mathbf E\cdot\mathbf D/2$，$w_m=\mathbf H\cdot\mathbf B/2$。因此
 
 <div class="hl-key hl-formula">
+
+**坡印亭定理（微分形式）**
 
 $$
 \nabla\cdot\mathbf S=-\mathbf E\cdot\mathbf J-\partial_t(w_e+w_m).
@@ -177,51 +245,131 @@ $$
 
 对实数线性无色散参数，周期平均电能密度为 $\overline w_e=\varepsilon\lvert\dot{\mathbf E}\rvert^2/2$，磁能密度为 $\overline w_m=\mu\lvert\dot{\mathbf H}\rvert^2/2$。对磁场旋度方程取共轭，代入叉积散度公式，得 $\nabla\cdot\tilde{\mathbf S}=-\dot{\mathbf E}\cdot\dot{\mathbf J}^*-2j\omega(\overline w_m-\overline w_e)$。实部表示平均功率密度的净流出，虚部反映无功交换。[课件《时变电磁场》 · PDF 第 19–23 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=19)
 
+### 复数坡印亭定理与端口阻抗
+
+采用有效值相量与外法向，取实数、无色散的材料参数。对 $\dot{\mathbf E}\times\dot{\mathbf H}^*$ 取散度，代入两条旋度方程，利用 $\dot{\mathbf E}=\dot{\mathbf J}/\gamma-\dot{\mathbf E}_e$，再将外流功率移到右边。下式源功率和损耗仅在导电区积分。（《时变电磁场》PDF 第 21 页）
+
+<div class="hl-key hl-formula">
+
+**复数坡印亭定理（积分形式）**
+
+$$
+\begin{gathered}\int_V\dot{\mathbf E}_e\cdot\dot{\mathbf J}^*\,\mathrm dV=\oint_S\tilde{\mathbf S}\cdot\mathrm d\mathbf S\\+\int_V\frac{J^2}{\gamma}\,\mathrm dV+j\omega\int_V(\mu H^2-\varepsilon E^2)\,\mathrm dV\end{gathered}
+$$
+
+**等效电阻（焦耳损耗）**
+
+$$
+R=\frac{1}{I^2}\int_V\frac{J^2}{\gamma}\,\mathrm dV
+$$
+
+**等效电抗（磁、电储能差）**
+
+$$
+X=\frac{\omega}{I^2}\int_V(\mu H^2-\varepsilon E^2)\,\mathrm dV
+$$
+
+</div>
+
+这里 $J^2=\dot{\mathbf J}\cdot\dot{\mathbf J}^*$，其余平方同理。若表面净复能流为零，源功率等于 $I^2(R+jX)$，其中 $I$ 为端口电流有效值。辐射时还须计入向外的有功通量。
+
 ## 4.5 动态位、波动与电路近似
 
 洛伦兹条件（洛伦兹规范）$\nabla\cdot\mathbf A=-\mu\varepsilon\partial_t\varphi$ 有三层意义。给定适当初始、边界及辐射条件后，散度与旋度共同确定磁矢位；标位与矢位的方程分别以电荷和电流为源；两源的相容性由电荷连续性保证。令 $\Box_v=\nabla^2-v^{-2}\partial_t^2$，其中 $v=1/\sqrt{\mu\varepsilon}$。所得非齐次波动方程称为达朗贝尔方程。静态极限下时间项消失，方程退化为泊松方程。无源区的球对称标位解由 $r\varphi$ 的一维波动方程得到，第一项为发散波，沿径向向外传播，第二项向内传播。对由中心向外入射的情形，第二项为反射波。无限域无回波时仅保留第一项。令 $R$ 为源点至场点距离，$t_r$ 为推迟时刻，固定点源的标位由体积分直接化简。以下相量取有效值，$\omega\ne0$。相量微分对应乘以 $j\omega$。标量正弦量由振幅、频率和初相位确定，向量还须给出方向。（课件《时变电磁场》PDF 第 10–14、19 页）
 
 <div class="hl-key hl-formula">
 
+**动态磁矢位定义**
+
 $$
-\mathbf B=\nabla\times\mathbf A,\quad\mathbf E=-\partial_t\mathbf A-\nabla\varphi
+\mathbf B=\nabla\times\mathbf A
 $$
+
+**动态电位与场强关系**
+
+$$
+\mathbf E=-\partial_t\mathbf A-\nabla\varphi
+$$
+
+**洛伦兹规范**
 
 $$
 \nabla\cdot\mathbf A=-\mu\varepsilon\partial_t\varphi
 $$
 
-$$
-\Box_v\mathbf A=-\mu\mathbf J,\quad\Box_v\varphi=-\rho/\varepsilon
-$$
+**磁矢位达朗贝尔方程**
 
 $$
-\nabla^2\mathbf A=-\mu\mathbf J,\quad\nabla^2\varphi=-\rho/\varepsilon
+\Box_v\mathbf A=-\mu\mathbf J
 $$
 
+**电位达朗贝尔方程**
+
 $$
-\Box_v\varphi=0,\quad\Box_v\mathbf A=\mathbf0
+\Box_v\varphi=-\rho/\varepsilon
 $$
+
+**静态磁矢位泊松方程**
+
+$$
+\nabla^2\mathbf A=-\mu\mathbf J
+$$
+
+**静电位泊松方程**
+
+$$
+\nabla^2\varphi=-\rho/\varepsilon
+$$
+
+**电位齐次波动方程**
+
+$$
+\Box_v\varphi=0
+$$
+
+**磁矢位齐次波动方程**
+
+$$
+\Box_v\mathbf A=\mathbf0
+$$
+
+**球对称行波通解**
 
 $$
 \varphi=\frac{f_1(t-r/v)}r+\frac{f_2(t+r/v)}r
 $$
 
+**推迟时间**
+
 $$
- t_r=t-R/v,\quad\varphi_q=\frac{q(t_r)}{4\pi\varepsilon R}
+ t_r=t-R/v
 $$
+
+**点电荷的推迟电位**
+
+$$
+\varphi_q=\frac{q(t_r)}{4\pi\varepsilon R}
+$$
+
+**标量推迟位**
 
 $$
 \varphi=\frac1{4\pi\varepsilon}\int_V\frac{\rho(\mathbf r',t_r)}R\,\mathrm dV'
 $$
 
+**矢量推迟位**
+
 $$
 \mathbf A=\frac\mu{4\pi}\int_V\frac{\mathbf J(\mathbf r',t_r)}R\,\mathrm dV'
 $$
 
+**正弦场洛伦兹条件**
+
 $$
 \nabla\cdot\dot{\mathbf A}=-j\omega\mu\varepsilon\dot\varphi
 $$
+
+**由磁矢位求电场相量**
 
 $$
 \dot{\mathbf E}=-j\omega\dot{\mathbf A}+\frac{\nabla(\nabla\cdot\dot{\mathbf A})}{j\omega\mu\varepsilon}
@@ -255,6 +403,91 @@ $$
 课件以 $\omega t=0$ 为电偶极子辐射图的相位起点。比较各时刻时，应同时观察电场线的形状和磁场方向。距源越远，场量对应的源时刻越早。（课件《时变电磁场》PDF 第 27–28 页）
 
 当装置尺寸远小于工作波长、寄生储能与传播时延可忽略，可按主导机制采用电准静态或磁准静态近似。电准静态近似保留电荷和位移电流，磁准静态近似保留感生电场与导体电流并检验位移电流可忽略的条件。把场能、源功和损耗积分到端口，得到 $C,L,R$；传播延迟显著的长线按每单位长度的 $R',L',G',C'$ 使用分布参数模型。[课件《时变电磁场》 · PDF 第 22–24 页](https://drive.google.com/file/d/1I6XBHFcZAyPTFRS11lm3R2_IhzSuiC90/view#page=22) · [教材《工程电磁场基础与应用（第 2 版）》 · PDF 第 185–188 页（第 4 章第 9 节，印刷页 175–178）](https://drive.google.com/file/d/1SNMBct_nbO_ksySrOmdNw1TVIj0bzEZw/view#page=185)
+
+### 复数推迟位与似稳条件（准静态近似）
+
+以 $e^{j\omega t}$ 为时间因子，二阶时间导数给出 $-\omega^2$，故波动方程化为非齐次亥姆霍兹方程。传播时间 $r/v$ 引入相位滞后，其中 $r$ 为源点到场点的距离，$\beta=\omega/v=2\pi/\lambda$。（《时变电磁场》PDF 第 24 页）
+
+<div class="hl-key hl-formula">
+
+**复数达朗贝尔方程（磁矢位）**
+
+$$
+\nabla^2\dot{\mathbf A}+\beta^2\dot{\mathbf A}=-\mu\dot{\mathbf J}
+$$
+
+**复数达朗贝尔方程（标量电位）**
+
+$$
+\nabla^2\dot\varphi+\beta^2\dot\varphi=-\dot\rho/\varepsilon
+$$
+
+**复数磁矢位的推迟解**
+
+$$
+\dot{\mathbf A}=\frac{\mu}{4\pi}\int_V\frac{\dot{\mathbf J}(\mathbf r')e^{-j\beta r}}r\,\mathrm dV'
+$$
+
+**复数标量电位的推迟解**
+
+$$
+\dot\varphi=\frac{1}{4\pi\varepsilon}\int_V\frac{\dot\rho(\mathbf r')e^{-j\beta r}}r\,\mathrm dV'
+$$
+
+**似稳条件（准静态近似）**
+
+$$
+\beta r\ll 1,\quad r\ll\frac{\lambda}{2\pi}
+$$
+
+</div>
+
+当系统最大传播距离满足 $r\ll\lambda$ 且相移可忽略时，取 $e^{-j\beta r}\approx1$。这一步只忽略传播延迟，仍可保留随时间变化的感应效应。
+
+### 电偶极子辐射
+
+取自由空间中电流沿长度 $\Delta l\ll\lambda$ 均匀分布的电流元，极角从轴线量起。（《时变电磁场》PDF 第 30–31 页）
+
+| 区域 | 主导场 | 功率传输 |
+| --- | --- | --- |
+| 近区，$\Delta l\ll r\ll1/\beta$ | 电场按 $r^{-3}$、磁场按 $r^{-2}$ 衰减 | 似稳项相差四分之一周期，主要往返储能 |
+| 远区，$\beta r\gg1$ | 横向电场与磁场同相且相互垂直，均按 $r^{-1}$ 衰减 | 功率沿径向外传，轴向为零，赤道面最强 |
+
+<div class="hl-key hl-formula">
+
+**远区磁场有效值**
+
+$$
+H_\phi=\frac{\beta I\Delta l\sin\theta}{4\pi r}
+$$
+
+**远区横向电场有效值**
+
+$$
+E_\theta=Z_0 H_\phi
+$$
+
+**自由空间波阻抗**
+
+$$
+Z_0=\sqrt{\mu_0/\varepsilon_0}\approx377\,\Omega
+$$
+
+**电偶极子辐射电阻（均匀短电流元）**
+
+$$
+R_r=80\pi^2\left(\frac{\Delta l}{\lambda}\right)^2
+$$
+
+**平均辐射功率**
+
+$$
+P_r=I^2R_r
+$$
+
+</div>
+
+把 $Z_0 H_\phi^2$ 乘以球面环带面积 $2\pi r^2\sin\theta\,\mathrm d\theta$，半径因子恰好抵消。由 $\int_0^\pi\sin^3\theta\,\mathrm d\theta=4/3$ 得 $P_r=Z_0(\beta I\Delta l)^2/(6\pi)$。代入 $Z_0\approx120\pi\,\Omega$ 即得辐射电阻。若给定峰值，计算功率前须将电流除以 $\sqrt2$。
 
 ## 本章作业与解析
 

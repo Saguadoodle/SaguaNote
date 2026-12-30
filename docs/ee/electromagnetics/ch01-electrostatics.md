@@ -62,22 +62,69 @@
 
 真空点电荷取无穷远为零位。无限长线电荷的径向场与距离成反比，积分至无穷远发散，故取有限参考距离。课件的线密度 $\rho_l$ 即 $\lambda$，径向距离 $r$ 即 $s$。取 $r_Q=1$ 时，对数中的距离用该单位量度。取参考点电位为零后，电位由场强沿路径的积分确定，静电场的环量为零。（课件《静电场（一）》PDF 第 20–29 页）
 
+取 $\mathbf R_{12}=\mathbf r_2-\mathbf r_1$，同号电荷相斥。电偶极子由相距 $l$ 的等量异号电荷组成，$\mathbf l$ 从负电荷指向正电荷。（《静电场（一）》PDF 第 6、44–46 页）
+
 <div class="hl-key hl-formula">
+
+**库仑定律（电荷一对电荷二的力）**
+
+$$
+\mathbf F_{2\leftarrow1}=\frac{q_1q_2\mathbf R_{12}}{4\pi\varepsilon_0 R_{12}^3}
+$$
+
+**电偶极矩**
+
+$$
+\mathbf p=q\mathbf l
+$$
+
+**电偶极子远区电位**
+
+$$
+\varphi=\frac{\mathbf p\cdot\mathbf e_r}{4\pi\varepsilon_0r^2}=\frac{p\cos\theta}{4\pi\varepsilon_0r^2}
+$$
+
+**电偶极子远区场强**
+
+$$
+\mathbf E=\frac{p}{4\pi\varepsilon_0r^3}(2\cos\theta\,\mathbf e_r+\sin\theta\,\mathbf e_\theta)
+$$
+
+
+</div>
+
+当 $r\gg l$ 时，两距离倒数之差近似为 $l\cos\theta/r^2$。乘以 $q/(4\pi\varepsilon_0)$ 后分别取负径向导数和负角向导数（后者再除以 $r$），得到上式。第 46 页的系数按 $p=ql$ 补入极距。
+
+<div class="hl-key hl-formula">
+
+**静电场环路定理**
 
 $$
 \oint_L\mathbf E\cdot\mathrm d\boldsymbol\ell=0,\quad\nabla\times\mathbf E=\mathbf0
 $$
 
+**电位差**
+
 $$
-\varphi_B-\varphi_A=\int_B^A\mathbf E\cdot\mathrm d\boldsymbol\ell,\quad\mathbf E=-\nabla\varphi
+\varphi_B-\varphi_A=\int_B^A\mathbf E\cdot\mathrm d\boldsymbol\ell
 $$
+
+**电场强度与电位梯度**
+
+$$
+\mathbf E=-\nabla\varphi
+$$
+
+**点电荷电位（无穷远为零）**
 
 $$
 \varphi(r)=\frac{q}{4\pi\varepsilon_0 r}
 $$
 
+**无限长线电荷电位（零电位取在参考点）**
+
 $$
-\varphi_P=-\frac{\rho_l}{2\pi\varepsilon_0}\ln\frac{r_P}{r_Q}=-\frac{\rho_l}{2\pi\varepsilon_0}\ln r_P
+\varphi_P=-\frac{\rho_l}{2\pi\varepsilon_0}\ln\frac{r_P}{r_Q}
 $$
 
 </div>
@@ -105,9 +152,13 @@ $$
 
 <div class="hl-key hl-formula">
 
+**真空静电场高斯定理**
+
 $$
 \iint_{\partial V}\mathbf E\cdot\mathrm d\mathbf S=\frac{Q_{\rm in}}{\varepsilon_0},\quad\nabla\cdot\mathbf E=\frac{\rho}{\varepsilon_0}
 $$
+
+**介质中的高斯定理**
 
 $$
 \iint_{\partial V}\mathbf D\cdot\mathrm d\mathbf S=Q_{\mathrm f,\mathrm{in}},
@@ -149,36 +200,70 @@ $$
 
 <div class="hl-key hl-formula">
 
+**电偶极矩**
+
 $$
-\mathbf p=q\boldsymbol\ell,\quad\mathbf P=\lim_{\Delta V\to0}\frac{\sum_i\mathbf p_i}{\Delta V}
+\mathbf p=q\boldsymbol\ell
 $$
+
+**极化强度矢量**
+
+$$
+\mathbf P=\lim_{\Delta V\to0}\frac{\sum_i\mathbf p_i}{\Delta V}
+$$
+
+**同向等矩偶极子的线性极化**
 
 $$
 \mathbf P=n_d\mathbf p=\varepsilon_0\chi_e\mathbf E
 $$
 
+**体束缚电荷密度**
+
 $$
-\rho_P=-\nabla\cdot\mathbf P,\quad\rho_{sP}=\mathbf P\cdot\mathbf n_{\rm out}
+\rho_P=-\nabla\cdot\mathbf P
 $$
+
+**面束缚电荷密度**
+
+$$
+\rho_{sP}=\mathbf P\cdot\mathbf n_{\rm out}
+$$
+
+**电位移矢量定义**
 
 $$
 \mathbf D=\varepsilon_0\mathbf E+\mathbf P
 $$
 
+**线性各向同性介质本构关系**
+
 $$
 \mathbf D=\varepsilon_0(1+\chi_e)\mathbf E
 $$
+
+**自由电荷与电位移通量**
 
 $$
 \oint_S\mathbf D\cdot\mathrm d\mathbf S=Q_{\rm f},\quad\nabla\cdot\mathbf D=\rho_{\rm f}
 $$
 
+**两介质界面的束缚面电荷**
+
 $$
 \rho_{sP}=-\mathbf n\cdot(\mathbf P_2-\mathbf P_1)
 $$
 
+**电位连续条件**
+
 $$
-\varphi_1=\varphi_2,\quad \varepsilon_1\partial_n\varphi_1-\varepsilon_2\partial_n\varphi_2=\sigma_{\mathrm f}
+\varphi_1=\varphi_2
+$$
+
+**电位法向导数条件**
+
+$$
+\varepsilon_1\partial_n\varphi_1-\varepsilon_2\partial_n\varphi_2=\sigma_{\mathrm f}
 $$
 
 </div>
@@ -192,12 +277,28 @@ $$
 
 <div class="hl-key hl-formula">
 
+**静电场分界面衔接条件**
+
 $$
 D_{2n}-D_{1n}=\sigma_{\rm f},\quad E_{1t}=E_{2t}
 $$
 
+**导体内部场强**
+
 $$
-\mathbf E_{\rm in}=\mathbf0,\quad \mathbf n_c\cdot\mathbf D_{\rm out}=\sigma_{\rm f},\quad E_{\rm out,t}=0
+\mathbf E_{\rm in}=\mathbf0
+$$
+
+**导体表面法向电位移**
+
+$$
+\mathbf n_c\cdot\mathbf D_{\rm out}=\sigma_{\rm f}
+$$
+
+**导体表面切向场强**
+
+$$
+E_{\rm out,t}=0
 $$
 
 </div>
@@ -232,15 +333,31 @@ $$
 <figcaption>接地导体空腔对内部电荷的屏蔽。来源 <a href="https://drive.google.com/file/d/1-0Y9QZqEck82qhRpZWPDhTrbQ8mDPoyK/view#page=43">课件《静电场（一）》 · PDF 第 43 页</a>。</figcaption>
 </figure>
 
+**均匀极化。** 常矢量 $\mathbf P$ 的散度为零，表面仍可带束缚电荷。若仅材料均匀且极化率恒定，则 $\rho_P=-\chi_e\rho_{\rm f}/(1+\chi_e)$，体自由电荷也会引起体极化电荷。（《静电场（一）》PDF 第 50、53 页）
+
+### 静电场基本方程总表
+
+| 条件 | 微分方程 | 边界或本构 |
+| --- | --- | --- |
+| 真空 | $\nabla\cdot\mathbf E=\rho/\varepsilon_0$ | $\mathbf D=\varepsilon_0\mathbf E$ |
+| 介质 | $\nabla\cdot\mathbf D=\rho_{\rm f}$ | $\mathbf D=\varepsilon_0\mathbf E+\mathbf P$ |
+| 静电平衡导体 | $\mathbf E_{\rm in}=0$ | $E_t=0$，$D_n=\sigma_{\rm f}$ |
+
+各区均满足 $\nabla\times\mathbf E=0$，导体表面取外法向。（《静电场（一）》PDF 第 68–70 页）
+
 ## 1.4 势方程与唯一性
 
 均匀介质中无自由体电荷时，电通量守恒。均匀带电区由高斯定律得到泊松方程。（课件《静电场（一）》PDF 第 73、76 页，《静电场（二）》PDF 第 49 页）
 
 <div class="hl-key hl-formula">
 
+**电位泊松方程**
+
 $$
 \nabla^2\varphi=-\rho_{\rm f}/\varepsilon
 $$
+
+**无源区拉普拉斯方程**
 
 $$
 \nabla\cdot\mathbf E=0,\quad\nabla^2\varphi=0
@@ -260,12 +377,28 @@ $$
 
 <div class="hl-key hl-formula">
 
-$$
-q'=\frac{\varepsilon_1-\varepsilon_2}{\varepsilon_1+\varepsilon_2}q,\quad q''=\frac{2\varepsilon_2 q}{\varepsilon_1+\varepsilon_2}
-$$
+**平面介质镜像电荷**
 
 $$
-b=\frac{R^2}{d},\quad \lvert q'\rvert=\frac Rd\lvert q\rvert
+q'=\frac{\varepsilon_1-\varepsilon_2}{\varepsilon_1+\varepsilon_2}q
+$$
+
+**平面介质透射电荷**
+
+$$
+q''=\frac{2\varepsilon_2 q}{\varepsilon_1+\varepsilon_2}
+$$
+
+**接地球镜像位置**
+
+$$
+b=\frac{R^2}{d}
+$$
+
+**接地球镜像电量大小**
+
+$$
+\lvert q'\rvert=\frac Rd\lvert q\rvert
 $$
 
 </div>
@@ -294,9 +427,13 @@ $$
 
 <div class="hl-key hl-formula">
 
+**电轴反演关系**
+
 $$
 a^2=h^2-b^2=(h+b)(h-b)
 $$
+
+**平面电力线微分方程**
 
 $$
 \frac{\mathrm dy}{\mathrm dx}=\frac{E_y}{E_x}\quad(E_x\ne0)
@@ -335,6 +472,8 @@ $$
 
 <div class="hl-key hl-formula">
 
+**两导体电容定义**
+
 $$
 C=Q/U
 $$
@@ -359,6 +498,19 @@ $$
 <figcaption>双线对地的部分电容网络。来源 <a href="https://drive.google.com/file/d/1dI3VEfCjzcFRUYF29Z_ekv5XEXmBet-1/view#page=30">课件《静电场（二）》 · PDF 第 30 页（图 1.8.4）</a>。</figcaption>
 </figure>
 
+在线性互易介质中，部分电容非负，完全屏蔽的支路可为零。互易性给出 $C_{ij}=C_{ji}$。固定导体形状、相对位置和介质后，改变电位不会改变这些系数。参考导体之外有 $n$ 个导体，每对之间计一次，再加各自对参考点的支路。（《静电场（二）》PDF 第 29 页）
+
+<div class="hl-key hl-formula">
+
+**部分电容的支路总数**
+
+$$
+N_C=\frac{n(n-1)}2+n=\frac{n(n+1)}2
+$$
+
+
+</div>
+
 ## 1.7 静电能与虚位移
 
 计算受力时取外场，排除电荷元自身的场。广义力与共轭坐标增量的乘积为元功。广义力恒定时，功等于广义力与广义坐标变化量的乘积。（课件《静电场（二）》PDF 第 40 页）
@@ -374,17 +526,43 @@ $$
 
 <div class="hl-key hl-formula">
 
+**广义力的机械功**
+
 $$
 \mathrm dW_{\rm mech}=F_g\,\mathrm dg
 $$
 
-$$
-\mathbf f=q\mathbf E,\quad\mathrm d\mathbf f=\mathbf E\,\mathrm dq,\quad\mathbf f=\int\mathbf E\,\mathrm dq
-$$
+**点电荷受力**
 
 $$
-F_g=-\left.\frac{\partial W_e}{\partial g}\right|_Q,\quad F_g=\left.\frac{\partial W_e}{\partial g}\right|_{\varphi}
+\mathbf f=q\mathbf E
 $$
+
+**电荷元受力**
+
+$$
+\mathrm d\mathbf f=\mathbf E\,\mathrm dq
+$$
+
+**连续电荷分布的合力**
+
+$$
+\mathbf f=\int\mathbf E\,\mathrm dq
+$$
+
+**定电荷虚位移力**
+
+$$
+F_g=-\left.\frac{\partial W_e}{\partial g}\right|_Q
+$$
+
+**定电位虚位移力**
+
+$$
+F_g=\left.\frac{\partial W_e}{\partial g}\right|_{\varphi}
+$$
+
+**法拉第通量管单位面积张力**
 
 $$
 f=\tfrac12\mathbf D\cdot\mathbf E
@@ -400,25 +578,43 @@ $$
 
 <div class="hl-key hl-formula">
 
+**体电荷静电能**
+
 $$
 W_e=\tfrac12\int_V\rho\varphi\,\mathrm dV
 $$
+
+**面电荷静电能**
 
 $$
 W_e=\tfrac12\int_S\sigma\varphi\,\mathrm dS
 $$
 
+**线电荷静电能**
+
 $$
 W_e=\tfrac12\int_l\lambda\varphi\,\mathrm dl
 $$
+
+**导体系统静电能**
 
 $$
 W_e=\tfrac12\sum_i Q_i\varphi_i
 $$
 
+**电场能量密度**
+
 $$
-w_e=\tfrac12\mathbf D\cdot\mathbf E,\quad W_e=\int_V w_e\,\mathrm dV
+w_e=\tfrac12\mathbf D\cdot\mathbf E
 $$
+
+**电场储能积分**
+
+$$
+W_e=\int_V w_e\,\mathrm dV
+$$
+
+**电场总储能**
 
 $$
 W_e=\tfrac12\int_V\mathbf D\cdot\mathbf E\,\mathrm dV
